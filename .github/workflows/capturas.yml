@@ -1,7 +1,10 @@
-name: Capturas para el video promocional
+name: Capturas y fotos para el flyer y el video promocional
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['promo/pedir-capturas.txt']
 
 permissions:
   contents: write
@@ -20,6 +23,8 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Tomar capturas del sitio en Netlify
         run: node scripts/capturas.mjs
+      - name: Bajar fotos reales de Shenzhen (Wikimedia Commons)
+        run: python3 scripts/fotos-promo.py
       - name: Guardar en la rama capturas
         run: |
           git config user.name "Robot Vibras Positivas HM"
@@ -30,5 +35,5 @@ jobs:
           rm -rf ./* .github .gitignore 2>/dev/null || true
           mv /tmp/capturas ./capturas
           git add capturas
-          git commit -m "Capturas del sitio $(TZ=America/Bogota date '+%Y-%m-%d %H:%M')"
+          git commit -m "[skip netlify] Capturas y fotos $(TZ=America/Bogota date '+%Y-%m-%d %H:%M')"
           git push -f origin capturas
