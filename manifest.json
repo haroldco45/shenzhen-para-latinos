@@ -1,0 +1,16 @@
+{
+  "name": "Shenzhen para Latinos — Guía de supervivencia",
+  "short_name": "Shenzhen Latinos",
+  "description": "App bilingüe para latinos recién llegados a Shenzhen, China: visa y 30 días sin visa, tránsito de 240 horas, salario mínimo 2026, metro, Alipay y WeChat Pay, salud, emergencias, mandarín con voz, Huaqiangbei, drones, playas y Hong Kong.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050814",
+  "theme_color": "#050814",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
