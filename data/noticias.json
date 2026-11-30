@@ -1,7 +1,133 @@
 {
-  "revisado": "2026-11-30T02:10:41.581Z",
-  "actualizado": "2026-11-30T02:10:41.581Z",
+  "revisado": "2026-11-30T12:12:44.217Z",
+  "actualizado": "2026-11-30T12:12:44.217Z",
   "noticias": [
+    {
+      "titulo": "Shenzhen exchange stops real-time ETF data, making China’s ‘national team’ harder to track: Bloomberg",
+      "medio": "联合早报",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOTJNQ1AxQlhWY0N2TTdWQmxnOWxoV1VjcGh2djJFYURsbVlCQ3hzX3hrMUhoMkVuOTFtbmxUSm81eXNSSm9QLXdGdXdrVVdBY0l4YU1vNF9xQkhldmxDcEtwdlg4OC1pT0tRbzZwd2dKWHhEbjVQLWl0UXNiSXh2XzR3bjg3OURCWDF2Zl94bnlrQW5UN0FRSGc1a0MzVV9FSzFVdFkyZ2ZCRC1EcXlkdTZRYlVBRkRrVHlUQWV3ZjVvQ3FiM0p5QmRxOXo0dw?oc=5",
+      "fecha": "2026-11-30T11:01:07.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China suspende datos en tiempo real de compras estatales en bolsa de Shenzhen",
+      "medio": "Rosario Finanzas",
+      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVjVFSVl2NXduZnkxS1BIaHVpZExyMC1yZl93M25kcUJKNldPMkM0Yzc3SW5kLWNqTTlxeHdGT01fNUVrRHVBY1M4bUdXM0lMWERPdmRKaWoxd0VRS2I2UlljeWthLUg5QU9SZ1czUGFRdDBjbGdnLTV1QlFwMHZYVTJpbHJkQWJibHVsRGctbHIxalJhUElCcDlKck9ldng2OWx3bHJMdVllemNoOHV6MHNIOA?oc=5",
+      "fecha": "2026-11-30T10:32:44.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "The Shenzhen Declaration and International Criminal Jurisdiction: A Legal Reading",
+      "medio": "Opinio Juris",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQkxUUUFYWk9NUXRIX2hOU18tUHNWOWI4YVNKYnFkSWxabGs2eVB1UE9tb2hoU09aUTJBMkUwY3ZxRTRfRXJocTJQNjNoMEh1Zm9ENVJ4MDdJaXYyNHR0NjY0OUhMYmVIdzFuMHRDZWhNYkt1OGNoSEI4cG5KLWhIN2JtcjVzTHV6M3hZNUlyeUFkTDg0V0EwNFJ4Z0dwR1ZNQnd2cGZPcEJNMHFVTk51Vzc3TVdZUXM?oc=5",
+      "fecha": "2026-11-30T10:31:58.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Shenzhen and the New Geometry of Global Power",
+      "medio": "The Jerusalem Strategic Tribune",
+      "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VSGpaY1ZpOWJqNG8zcnZSSzEtNVF1ZWd2Q01yWVRsNkI5TzNWM3BkRnFmX2lJaFREWkszNFBSRWpmVWtzZlFrSldzZ29PWUdxeC1QSkk3blZGaVVPcUtJemlyekxCYW9scFNpbUc4OEFjWTlSRktZ?oc=5",
+      "fecha": "2026-11-30T10:06:16.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China’s Shenzhen Exchange Turned Off Key ETF Flow Data",
+      "medio": "Finimize",
+      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbi0wWElJanJDSEpEcWU2RG1oT3NYOFN1bi1BV2lJN3l5YUlVam1YcXQyZnhKTXFGWVY4R0t1dFBLMmlHN0hKTW1TQWNHbEMyUFZJX1pNR0EwT3ZuWERZVjN3UjdBVVpXUzQ1dUs2VFZNOW9COE9vSlBSVkxaN2F4TWlVcnp2M094ZVE?oc=5",
+      "fecha": "2026-11-30T10:02:54.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Desafío Mundial de Skate de Shenzhen 2026 en Guangdong",
+      "medio": "Xinhua Español",
+      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHVtcUFCd1N4cHFBZ0hTY2YxWkE1OVFoeHZfaHlJNTNPQy1zaENycElvdGZJdV9ER0RqNHhDNUROZXJPY0ZhenAzaGZsUlZLcGFQOE1Ic29WZW10elBSdzZ3bDM0VlllcllHUTdLNlVoQkxRemhXTnlhUExQcjVma29wYVE?oc=5",
+      "fecha": "2026-11-30T08:51:55.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Can Shenzhen’s green ideas travel across the Asia-Pacific?",
+      "medio": "Katoikos",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVnlFa3I2QTZtOVM4amJrQm9yZ0tvMUtOdlJHdGY2RWpKTDljcGVZQ1EyOU4yMnRXNHlNY01CTDJXaXdQYktfdUpIcExkY1liWHZLeUN6MFN3dk1FRV8wajNjM2VuVW9XVTcteW9BX0ptWnNNWktmd2Y2YTE3Nnk5X1NUdzY0Q2p1T3BWOThDYmFDWjBUMEJXZA?oc=5",
+      "fecha": "2026-11-30T08:14:37.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Rokae powers to Shenzhen listing just six months after Hong Kong IPO",
+      "medio": "Bamboo Works",
+      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2J0b3RqU2hqd2hwcFE4alJkeTB0RUdCeV9MelFLOFlRak8yV3hJU2VrZkxUdXdDczVUMjlYeTF6cnJ2S1pxb1g4bzJFbzlwaU5FQXRldkstYW40cVhLMi1oYjRyS1AtQXFQYkhsemUtYk9rdjlOVll2dDZSaWhGczg5b1QwQkRMQWlpM09Qdm54RUE2UmlQdzU3azY?oc=5",
+      "fecha": "2026-11-30T07:52:11.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Second GEO Conference Draws Nearly 600 in Shenzhen",
+      "medio": "shattered.io",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON21QNEhwRUlFNzVWWkcxNHhvYzdRcUZEX1k3MzJUZjY1OGtxaks1RndmbnRqYl9LMmFKVy00MEdBcE1TblFIQTJIejJqRnluR2QtaTZpbHRNeWNja2lwOGRBS285aDczanRKVDZxbWg4OWx4enJrcFZqSTRxdUFaN3dtcHRjT0xEWEJpT01xRmtTWG92bkxBdF81MWlka3IwaGVFTHI4Y3k?oc=5",
+      "fecha": "2026-11-30T07:35:07.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Partnership Without Assurance: What Manila and Shenzhen Mean for India’s Defence Planning",
+      "medio": "Raksha Anirveda",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX05xejVjeGNkQUlUY2NjYmpMSnlPZVp3a1pRdlhwRDhuYXNhNWMtSkRhUmZxaE14VWRoRjFfeHNUQWFNcFl2UFFRWWJFQXhWdWp5c29XYkJNZEdxSzZqb0Z1M3hZU0xGT1FvWGNFRkstcWdOejRpTHJoSFh4TldkNFFCVUtwdFBoTkdrWE82aU03TjRvcUNYTUVpR2t5Vk9fUkl3WG1Nbk1NMTZnN2VqV29xbjByT2M?oc=5",
+      "fecha": "2026-11-30T05:48:39.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "APEC CEO Summit 2026 Gets Underway in Shenzhen",
+      "medio": "ANTARA News",
+      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUFhuNmR2QWhESWN5ZmNGSlh4OGVSS0J3UkxiajlyU0lXUHBQQ3lGZG91NVZXaXpTZGU4SXhONi1KNXBTdm5hV1Q3bnJWdHFFWnJJNFc2dnlUZ2dVX0hXUmdrclhuYjZ2a2xKOUExRFM3ZUlFQ2JiVzFqMlhfdmo1MmRRck1JUXRMQnJtctIBkgFBVV95cUxQRTI0eEVmRzNTVEt3Q0NvaHpRQlduU3JqN2I1b0VsNmRMOG0zaXBJOXpxWmJhQ0FhdDRVa0lPVFczdjU4WW5FVk5QVllvN1dIR3N4eGl4aHBWeTRMajR3SWUtNHRPYzhmakQxck8yZ2wwY3VRSDBma2cxeTYwOHNFSXBYbG55Um0tV2lJUkdVTzJJdw?oc=5",
+      "fecha": "2026-11-30T05:22:43.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Second GEO Conference Concludes in Shenzhen, Bringing Together Nearly 600 Industry Practitioners to Explore Brand Recommendations in the AI Era",
+      "medio": "lincolnjournal.com",
+      "enlace": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPNjNZZmdOcjV1ZFJYSHpjT0F3dnJrSE9Na1AweEtiVVRfTmtYT3dSdWJHeXpIRW0tUGRfOUcwSVhmSHBxTlpkc2I4eGNUZ3pZY3FRYVpkNEwzT3k3ZUdRU3hNcTR3bDl0WV9ILThON3QyNHBvWmQ4bWRfbDlvUDN6X010c01ncHM1VXd4U0VtR3YtczM2WWRRUEFRSm83alVTZlhPM1pPYmNISEJXeWx5VURLQTNrNTd1aDVuWTAzU2hzN0dqZ0N6OTRYVkEtb0JWQmZpdmRfV0dacDNGSzhQc0dTYzV3N25tQUFpbFZsLXNCOTVObGlzZzg5eXRZV05aTUFTODNJek1ldjVGOU92YXVfTThOUF9HRGNSa0JXM1YxQlB0eDlydTJIOVp6N0owMVBkZDJVUkFSS29HQVR6MVFMRl9nZ0U?oc=5",
+      "fecha": "2026-11-30T05:08:25.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Second GEO Conference Concludes in Shenzhen, Bringing",
+      "medio": "GlobeNewswire",
+      "enlace": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQWHZ6alBKQV92OFZfaWFCcjZjdGFTdnllTTBvc1VCd0ZoZjFpNTlkeE03THoxS0R5MnNJbTFuTnZQZE43Nk8ycjZqX194eWw5VWo3Y2lCNjlTeU1DZFpuUDhjMkdHRnUxV205cUVqX0ZPeU1Bcm56SlQ2UGgybHpqRkdWTDQzR1lNQmxzUDNTTVdPVnBvZFQzRWluajRUZ19wemY1cm1hLS1uMEtRR0ZkQno5YmFzZ2VtTzhJZDJYZy1wbkEySjFPV2I1TlQyNG1RLWwteURNLW1sQlBxZ3dybExuWmNTd3Nzb2tIYjRHa0l3bnFrWVczZnRZaWRobUs1SGJhV1ZkNzZVRnZTTEdRbVgxYWlXTzItYnhnZFFHSi1uR2ZqN0QzZXB5UWVtNUFnbjJoTzV0R1MtZw?oc=5",
+      "fecha": "2026-11-30T05:08:25.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Michelin-Selected Zhuo Yue Xuan at Four Seasons Hotel Shenzhen Introduces a Renewed Expression of Cantonese Cuisine",
+      "medio": "The Malaysian Reserve",
+      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPN3BkV3ppRjhaYXE5UWwxUmlvRkVIeThHMVdQbGJuLUFocERWS0ktaTR4S2dQZk1UNEdOMU4zR1A0ZUZkNkVaVGxLZ01FSV9DSnVScUJHc0tVYjFJblJ2NUxCT2RVNE5WN2R6dmxhTTBmSjJZZjB1LTlOcUxhLXFMOVRSYkhRdjh3VnFXdjh4MnhGNUxRRFlYVW00N1ZXSlUzekpuN1k0WGFleURRUDF0d2ZraUMtc3o2MWt1SzFCemV2aGdPQzczRGtxTE41UnlzX0VteG5wNURiVVptNnBONGhLTFV1dWJ5cmx5cWt1SUg?oc=5",
+      "fecha": "2026-11-30T04:30:39.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "309 Overseas Procurement Delegations Pack Shenzhen: CATL Named On Arrival, €500M Procurement Lists Unveiled",
+      "medio": "eu.36kr.com",
+      "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XNl82elF3RnBPM0F4aUc0UXFlWmY5d2NGWHVoRVNWR1B0SXlpX1ZfcnB5Ny1VUFRxUUNCTzQ4UGU0T0oweDRrLVJCTXFTT2JsdzBn?oc=5",
+      "fecha": "2026-11-30T03:42:04.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China Rare Earth Group Showcases Innovations at 28th CHTF in Shenzhen",
+      "medio": "Shanghai Metals Market",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZVZEMlBFbjJ0X0hrVFo2YkNKdGRWVGFDVVJqX3dBVUZLZXNJVGJ2VGtsV1JhU1VRVzlkZUhDQW80NjkyR3lJMm9MeWRoZlRUbFVwVHJ3ZmFhTlNSRlpzbGM5LW4xU2otVzBVLXVwaVhpNzlMYVBMQlY5RFVtMnIxU1pWNU0zS3c3aFptYXhzZWxWRjQ3czBOUXU1SjNLVExTLWhSc0gtaVNOS1JOaFRET3FuS21OSi15NVZISmlJRWhSb09rRnlDVG5IQ3IwdVZEWC0xNG1feHYybHJ6?oc=5",
+      "fecha": "2026-11-30T02:04:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Highlights of World Skate Shenzhen Challenger 2026",
+      "medio": "Global Times",
+      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1heVlhWjcyakxsRlNOME1ENXNyLUZRZDQ2MVUzRmVnNTVCSHg1Ui14UktYOVRvdlNiVzVZWTR2ZXRxUVM5SzVUTkVJWDN2T29yN0xERlhTMnVpRGFhSVYxWFdn?oc=5",
+      "fecha": "2026-11-30T00:27:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Two Very Different Reasons Explain India's Absence From The Shenzhen Summit: One Is Russia, The Other Is India's Slow Progress - OpEd",
+      "medio": "Eurasia Review",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNy03SDJhTi1jQm5WdnRDQXlrSFR3Vm12S2pVVzVHaGN6S1MwaHJFdEhlZFdaYU9LSGlnbF95RlFIWEw5YVhxZzVfR283VHJvRzhTUnJMV2xWNFlWRFhFT2FzaVZaWXgxSjczUHhyYXRWSl9MQnk4dWFhX1A5cmZEeERsbDNZWjJZLS16bmVod2UwWHBFUnpkZVpnOXEzalgzdnNIUTl2bWxtNGRjdG14MG5yemtrUHQwZzB6YTB5clNwVl9uZmw1bUhOejJsSFZwbjBfWHozMXlqYlRnOEFGWlB4TkQ1MW1lVjJmZW05dlozMnc4eW1xWThCdw?oc=5",
+      "fecha": "2026-11-29T23:20:36.000Z",
+      "auto": true
+    },
     {
       "titulo": "Tras el encuentro de Claudia Sheinbaum y Xi Jinping en Shenzhen, China está buscando impulsar con México un nuevo modelo de gobernanza global y concretar inversiones en energía, tecnología e infraestructura sin interferencias de terceros países",
       "medio": "El Imparcial",
@@ -14,6 +140,27 @@
       "medio": "The Guardian",
       "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRTREbUFfdlFZV2VFWGhZVVBDNjg0WHBGblVhcVRhLXh5ZGJPbjhZQ1RwWFV0VlhTQy1mUFk1RWxEZTJvemxDY1RlY3k2RFhEUXROVVU1czlJM2FKeWlHc3ZtQjlMZmtRcE1ERnBCS1RLSFNmUm5nVTJTQXpuUVdBcFVob1NqX1J2eWh6UHpB?oc=5",
       "fecha": "2026-11-29T18:36:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Cumbre trilateral en Shenzhen: más allá del acuerdo",
+      "medio": "El Generacional",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTNReUFDT294SE00MHRKRjA1RUNlTmUxNzdQaWlaMnVZMml2U0JEYjV4eVctd3NiT3NfV2Z0SEdkSHhnZGZjbmVCWDJxV3JvdC1rdFQwSTlVbm5admlhb3hJcUdkdmRGM3RJVTNMQkR0b2tHNldVQ082WnZMb3h6Nl9OV2Nudi1JN3VacGd5YmlnckZzSGhKU25VMXh5bGtPLThtWXlTR3hfUmprTWJfenlMTFN0cEpWZmpkdTdScENlNm9keHdR?oc=5",
+      "fecha": "2026-11-29T14:00:43.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Pacheco: In Shenzhen, Trump gets a hug and Xi gets the win",
+      "medio": "Albuquerque Journal",
+      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0txUGZwLW9XNFctYnhxbkM3aFMyQXVxVnNjTjVKQnlUQWNkM21GWDRVWWl6Q21taEJZbnl3TXJ2clAtaHJDRnJ3NElTSmNUcWFuLW1jNzhWQlBsYUxtUFo5OXd6bjNsVnNIMm5lN3phd2NJTFp0d21zSW94R0xvWVBKaXZ6bVdXQmZQRjI2QlVKbS1PX2ZBQzlhLXVvZ203Tnc?oc=5",
+      "fecha": "2026-11-29T13:15:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "La foto de Shenzhen | Joaquín Rey",
+      "medio": "Perú 21",
+      "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lYVVqVGg0dFEtTExNNzNqaUNlOU9hUjNkLXFTY3BkUk40RTI4eVFhbjRONEE1aWlzeDY1OVpZdEEyRF9lYUR4NGFrS2ptcjlFekotaFVVbGRpbjQwSHloalpvbUdMZ2VtSEHSAW9BVV95cUxQX2JBaFR5MlFJZE5wOGtRNlBUempNeHBlYW9JMDZPQi1uSk5VdVJkMkkxWXFvS1M1YUd2RktiTVpNZGpONnpGM0pWVERLMkhHQlJ4QzlNeUtkR0NNMXluY0wxYWhmSFhjcWlTd0FEQjA?oc=5",
+      "fecha": "2026-11-29T12:05:00.000Z",
       "auto": true
     },
     {
@@ -35,6 +182,13 @@
       "medio": "Asociación Almendrón",
       "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00elg4WV8tZXgxQ1Q1VXozZnFxUmZCTXAzd05lWUdCbC1JYUhLNnBMS1c5aXlWRmZHR0xRWlY0WnZzTVhlenAyQ083QkZwbUJDVlp4eUxXNW5XS2RaSGJZWnhlRTIzMWpqQUhZd1RMUzNhZHpaWWJMb3NQXy1YXzA?oc=5",
       "fecha": "2026-11-29T05:10:22.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China’s Hi-Tech Fair In Shenzhen Expected To Close Deals Valued At US$26 Billion",
+      "medio": "BusinessToday Malaysia",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbHNxdE9penVhX0p0WFNTYTJzMDZ6TDhVdjhzLUJpcG9sNnJudHJ4cDBnanRselVSNjZwLWt2RUJMMFRqU05xb3JkOEZvdzdJYkdrNWFmc1JYcUFWWXV1WGVjdzkweGxEX2p1LTFXVWZCU29YUGZ3VGUyekc0MWEzOXlSZ19pYU5IRHFyOW9qVkJYQUFGSFEtbk5NVHNKZjhRTTFFVWg1SWhnY2t6VTFob3V5cFFNelY0NXRQZnpuWkU?oc=5",
+      "fecha": "2026-11-29T04:27:53.000Z",
       "auto": true
     },
     {
@@ -63,6 +217,13 @@
       "medio": "DangDai",
       "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzF5U0N2bzNldmVsbTEtTEFiSW1CRnhQa1NEakZWU2FuaGRzZHpOSnFJWndSc2oyeXoxcXgwQWlpVW8xODJQcHl1dVc3QlBsNF93N2J3SldtNXREWGFiNEVwVUY3alNtdDdZTklmdFFORGZvaXMzSnB3WTcwVUtfLXNfVXlMR0hFS0FBY2QxRnBtRzlIa25CMUw3a0Y4QQ?oc=5",
       "fecha": "2026-11-28T15:13:29.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "28th China Hi-Tech Fair concludes in Shenzhen",
+      "medio": "巴士的報",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU0JGUjlDYXRQel91SEVTc2pEOW5xNkZSZ0haZWk4RjA5aGdERmRJSzhrVEpVSG50Y1otd29mZEZpTVBJTjJlRjBEVUt2bXZSWFhsUW12ek5nUldrRE83b2xQS1ZKV3ZCRXg3Y3hwTHp4OEs1cDFRVmVNRUZMOF8tQWVHT2dVZXFGM1hDaVEtSE9sdUlQUy1VTUpyYWpYQQ?oc=5",
+      "fecha": "2026-11-28T12:54:00.000Z",
       "auto": true
     },
     {
@@ -126,6 +287,13 @@
       "medio": "ArchDaily",
       "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSUVMRzN5T1FuWFZlczdHTmp1OHN5bDVUdDNfVjlTbGxQVkNxUl9VVzM3QVM1WUYwam1QUlQzbUJYODRkeEIxeGJWeGVBb1dBRjkyQV8xTm0wMmZsZEpMbnZZY1B6RHZfZUc5bVZYSm4xM09qa0NQa1hITHBENE9KdlZLY2oxZGVfTzFoTE9KckhwT19feWc?oc=5",
       "fecha": "2026-11-28T07:00:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "AI-integrated underwater smart devices wow visitors at high-tech fair in Shenzhen",
+      "medio": "巴士的報",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVDBCR0V3S05VOGcxdDN5UEJKM2ZlSlJ3Z0hEUHJON20ySDBERk9iSE96b0RTbmphSEc4TnJoZHd2NDRmSm9UaG1rX1B6aURuYzlQelRLRXBDYVNNVnlvTGQ0aUNuZ1gwa1N2d180U09SZWNDZWVzWTVGV2xTdWFlSG5wQUwxSGczM3RHQmxCQTBUWXRWZFhVZXFsaWg1Vm12RVJUaHRwUU8wWlNUZHRPZVdiQk04ZFkzd3o2Wm1lM0c1dDNyWDNFZ2FxTkJ5dw?oc=5",
+      "fecha": "2026-11-28T05:41:00.000Z",
       "auto": true
     },
     {
@@ -241,10 +409,24 @@
       "auto": true
     },
     {
+      "titulo": "De Shenzhen a Nueva York, la primera prueba de la reforma de la ONU",
+      "medio": "Forbes México",
+      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0U5a3A1OUNTekFBcWpZZnhkQWVETUNGWk1yT1NNR19zOHo0dEJhZmhxV2pzMkMxU2VkY0lfNjlYZk5XbHdkMjMxcE1ZRUlER0lZZ1JTX052RFA5QTc2TEpkakhtY2R3ZjV4ZmxXWG5WNVNRUGVaRlAyR050N3ZPVzFDX1dFNXBNbHplV2Z2ZzRuYWs?oc=5",
+      "fecha": "2026-11-27T13:37:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Shenzhen APEC meeting leaves lasting mark on advancing regional cooperation, experts say",
       "medio": "China Daily",
       "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEWXZfTTZYelR6S3hCM1RUT0hFZjcxRDRyR0w2Z1poa0laa2E3cWxOZmdEMjVldjJYcmhjaFlsaU1SSUpSSzRTQlF0NjRCZk4xNGZJZHRCYzNGTi1MM21xbnRHU3pfNkNMN1AzVFlOX0x4Y2gxNjZmSTV3eGp2Zw?oc=5",
       "fecha": "2026-11-27T12:59:11.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Bao’an: Shenzhen’s Gateway to the World",
+      "medio": "Macau Business",
+      "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zcEpmd1lyNVpJYWJDV1hMaDdOc2w3ZFN6ck9Fck9jS1kyTWFIV2prZ04yRVZRbDJKZW1ma1ktVUlVT1BBczFOU3VranVNREVwREdSdm9jUXFMb1prbXVUY01lZXlIS2paR1dicm1VRTA?oc=5",
+      "fecha": "2026-11-27T11:56:43.000Z",
       "auto": true
     },
     {
@@ -262,10 +444,24 @@
       "auto": true
     },
     {
+      "titulo": "SHENZHEN: EL DIRECTORIO DE TRES Y EL FUNERAL DE LA ONU",
+      "medio": "La Abeja",
+      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVl9xTEJyNlNXVG5vd09ic1NITEQ5ZlVUcVBaT05JOE4wb3QtVEFSUnVxcDZoeUZFVEtQY2thWllwdl9yYmg5ek9KbzNXSVFzNmo3OEs4bDVadnJrUGpsS0VsMkQ2VTV0d3M0bVJzYmJxZXZCNXExU0ZkWXVoQUZSZ3F4Yw?oc=5",
+      "fecha": "2026-11-27T10:02:06.000Z",
+      "auto": true
+    },
+    {
       "titulo": "El trío de Shenzhen por Vladdo",
       "medio": "CAMBIO Colombia",
       "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MVFZLRENoQlUzb3VCSTJmR2lYTVR1MXhVbmhzTVcwOWVjUW9OVjhYZVVJWTZ5VlhfQTdBdlZ5cHREQlBad09RdllMTkdYcGI2N0hDQzFnTURzSFZsVEE0TFpYRmhfdXM1cUE?oc=5",
       "fecha": "2026-11-27T08:00:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Yalta y Shenzhen: una analogía que acomoda a Rusia",
+      "medio": "El Líbero",
+      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbGhFa2YwZkN3ZHI3bUlCRS05UHUzdkpwUTlVMkpZN21TLVNIYjZVRUdjbGRrQTdZZnhva3dpNlZ1OEI3WmF0S3VKdUVJcmlQSVItSlFaVnJsd3J6S0RwTWtpT3hvMmo3Z2RXdmVGS01LaFpMQ2U0dXh2eVdveEw2cDlBSDI?oc=5",
+      "fecha": "2026-11-27T07:25:00.000Z",
       "auto": true
     },
     {
@@ -304,6 +500,13 @@
       "auto": true
     },
     {
+      "titulo": "Implications Of Shenzhen Summit",
+      "medio": "The Rising Nepal",
+      "enlace": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ybjQzZ29JMTM2cmx2VGZud0pIdHZCNDNIT21Pb1ZPOVd5blNCTHNTS3F0Y01VbThzLUtwQXRhMm9jUVRFRmJzaFlROEVqZ25U?oc=5",
+      "fecha": "2026-11-27T02:07:34.000Z",
+      "auto": true
+    },
+    {
       "titulo": "28th China Hi-Tech Fair kicks off in Shenzhen",
       "medio": "Global Times",
       "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PMFhhQ0h0djE2VElfMmhydzFLNXJNTldwT1c1aFpYZnhQaTNmU3F5NHRoejMwT09qSDNVRWtvRWU4bGhqc2tNNWhiQ0tPSUQ2VWtKVmFwTHZtNHpySVVFTHFn?oc=5",
@@ -315,6 +518,13 @@
       "medio": "新华网",
       "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hSEZTU1VuM0VnNmFXR2FOYmRLTERIWG1WQTY4ZTBSMFhYSjFPYWV6ZTlaS3dkajZudjBxOEtzdWhSSWtEd3lKbFpXYXdEQjdLWjZsb01Ic0JNQk5FUUpTSU8tbWNLbEhrLXZvRHRCT2xlQXVzVjBkekNUbWs?oc=5",
       "fecha": "2026-11-26T23:57:05.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Shenzhen Energy Transport books newbuilding to replace 1990s-built bulker",
+      "medio": "TradeWinds News",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHNmWjhPdzRzOVJwMTBaRDNkb0p0bXJFaGxKZVE5LW1uTVJTZ0lYQ3lZMy1SYkJkUWQzUERfUGd0MzRNVGgycVFudFFQRm4wR2dMNHMybWlGeGxzdmlMM3ZfY24zSU53TW5RaFQ5cmdsd1ZBWUFuNGR1ZWs0aFVDNGZHbHdWRFVydnRxNnV2TV9EbnJ2bnE3QW5WTVlHUEUxSjlTNUhFX085cmNlZWNBRF8ybVpMbkJMaWxOUDQ5WFdIQQ?oc=5",
+      "fecha": "2026-11-26T21:39:31.000Z",
       "auto": true
     },
     {
@@ -423,6 +633,13 @@
       "auto": true
     },
     {
+      "titulo": "Shenzhen’s ‘peace declaration’ without Ukraine",
+      "medio": "The Japan Times",
+      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVmFReV85R2hOMTE3UC16Yzl6cmlmajQ1QXhJaGpfUE5TRlNYME9kbTdPZ3RMSDM4TDNLd2h1dXV2UjRiWjZ6VVcyZ0hoMlBYZEVqZEg1N1h4dGRCckYya0tmNkZveGN2NFo4SVZ2elhGaC1OZ1JxVUNDT3UyMUFJemJkdkV6UXRFQnV3ekxickJBU3JMTXJsTlF1VGM?oc=5",
+      "fecha": "2026-11-26T06:10:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Análisis | China convierte la cumbre de Shenzhen en una demostración de liderazgo mundial",
       "medio": "thediplomatinspain.com",
       "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX1dmVElJcHVOVnFyTkN1TWxFMDJIbnVKVXFlRkpycGNlT2hfcEVlQWl2S3A4M0FzRkt3d0xlS2lVV1V2ZFFrdzZBeGs5eUZJeEhReXRZTnJ4UWd4cEhFLU4td0licngyMURQcGF5b2VvVlRPTjhSaVViRVRpeWZfck5WX2dlcmkyblhPUEIwQUYyNzNHWnRYR2JBd0Z4YzZhTXg2RDhvY29VdXQ5dmw2dm13OWdValpPem4wNzNFdmNOendVWng3WkJB0gHKAUFVX3lxTE1fV2ZUSUlwdU5WcXJOQ3VNbEUwMkhudUpVcWVGSnJwY2VPaF9wRWVBaXZLcDgzQXNGS3d3TGVLaVVXVXZkUWt3NkF4azl5Rkl4SFF5dFlOcnhRZ3hwSEUtTi13SWJyeDIxRFBwYXlvZW9WVE9OOFJpVWJFVGl5Zl9yTlZfZ2VyaTJuWE9QQjBBRjI3M0dadFhHYkF3RnhjNmFNeDZEOG9jb1V1dDl2bDZ2bXc5Z1VqWk96bjA3M0V2Y056d1VaeDdaQkE?oc=5",
@@ -444,6 +661,13 @@
       "auto": true
     },
     {
+      "titulo": "Cumbre Trilateral de Shenzhen: ¿El fin del multilateralismo?",
+      "medio": "Medios Públicos",
+      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbW5jVUlxWEtzR0JUVk5tb1A5VEZrYTc4VXBCaXlkYzUwT3owYWI3LWFmWUFnaUltaklrQ3IybGRpZG9RaGF6TUU2dnN5MEVxanZmWjBPWnpwM3FoSVg3TmMtRmRCeGlPaVd2R19vdVB2ZXAtVmd3Y1V3SGIxaWhxb0hkU3lFZHlxMnFVTg?oc=5",
+      "fecha": "2026-11-25T23:32:38.000Z",
+      "auto": true
+    },
+    {
       "titulo": "How Europe Should Respond to the Shenzhen Summit",
       "medio": "The National Interest",
       "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQWs3ajkyUENPdU90TjBrYWJ4VG51X3FhNVYzeGNuS19hNzl4UXlVS0pDa2lvUmdfWTJpYS1RTVZiMmYyNUZDSWw2emY0YlRBV2ZxN2lhcnl2Y2lvLUNXa2x0RnFpSVYyQUUyUk5qQ0Zwbm9WakVXbkQyZlhMdnRtb0FBZzYxYXk4aU5URGhn?oc=5",
@@ -462,6 +686,13 @@
       "medio": "South China Morning Post",
       "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb2Y5Q1lzTFZpSHVjaTY2Q0UzczhoakVKYWxrbkVzM3lyaF9iNFlZemxKMmRUZTBwT0hJQ0J5R0p0aEZrSUFVVlZEdzVMSzVUQXpISmx2WFluWGI4VE1CbGRzZnpiN0ZWZEJhWGppN05faVowM2JONC10eGFQU29Ua05RUGZXVzB4dVN3d1dCTElLUHV6THU4anhjU1BWTXlxNll6cDlRSTV2aFVwaFpTLdIBsAFBVV95cUxNeGl3UEx2R240T2VmNEZDYkY0VnFQZFNFT1hQbWx0V0tlS2NCVEhLalctRldBeXJIQk5TVXdLUmhnZnZLVXR1Q3BpODdWQ3J5VHpWLXRQdndwV193d2tNNDV0ZGd3VmQxTmV1MUo0Wl9taGdlNjk2RlBjNTNXZklRZ2tJWlZVTkhhVkk4aGxKdENCVEpIR0FUczgwem1iYVZZNHJVM0h4TnhHTkg1NWQzcw?oc=5",
       "fecha": "2026-11-25T21:30:08.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Shenzhen, que ha acogido la cumbre de la APEC, es el faro del proyecto chino de modernización socialista",
+      "medio": "El Triangle",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMUI1cWxCVWlUWmZibWNpMndSMGtmQzZ0TFgzZjNJRkQ1ZWJGWGZnZ3IwQm96VDFtVVpCc0dTRGc4b2xjNzVzZ3FaTWhsSThGaGdOU0p3YjNFTWo4dFlxOFJOTTlSdnNXZGxDLW1TLWRDel9SaWlTZFhjZnktZWlsV1A2OGhzd1R5MVJ5dmU2OXFnaTJsemVtX3Y1QUpFcTg2R25OZ3JPb2t0MHhGV0dHTm9kSU1qVExoNEU1RW1IYktnQmJIWnkwbU93bHFVM09telZkWnF4SUxDb3c?oc=5",
+      "fecha": "2026-11-25T21:13:24.000Z",
       "auto": true
     },
     {
@@ -808,248 +1039,17 @@
       "auto": true
     },
     {
+      "titulo": "Benedetta Tagliabue se afianza en China e inaugura el Conservatorio de Música de Shenzhen",
+      "medio": "El Periódico",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU01ZWjBlTThzTk54dXF2RXBBRmZTSkxMVDY1TVgzeEx5eEJ4MFFhTWxmdGRQUUhvWWh4dEVHZVpfQ21HbkdpM1F5VkRWZDJ2c2pGSF9kWWJJYzhPMGNmM1djZHJaSzdqUW1DZFRJLUxVR1U4Qk1ZNHlhUHdoVGU0WHNkeWFDa1FEUlFRWFI4eDFsb0hXb2xUVHdORWxvWjNqWW9qeHNWSElZZFXSAasBQVVfeXFMUENSbTEwMDZKZkI0RTI1OG9jXzdYTVFwOW5LUUxFcnNYN3JWNU1TV3lQdS1WNU9tMUtOeGNxdFhrSkplX3diYV9vU1A3bWFLal8zTHM4NDlMR3dDZnIzbTRYRWRkbUZyMTE1Sm9lNzlsZlBabzFsSnR2ZWpHZEdNbzNzNkpEVVZLZkJHQ3VaeXRabFFya0NIZXEtYkF0eExDTFB2VnctMEtMbFlB?oc=5",
+      "fecha": "2026-11-24T06:00:51.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Philippines Extends Visa-Free Entry for Chinese Tourists Until 2028",
       "medio": "https://safariindia.com/",
       "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6c3FtWFNNalhocWtsc1YwdjctQVpDZGVGTzZlUk5RanRkdW5Ya3NNQk1KTjAzZ1pRc0dfYlUyd2NvaVBTMGtWMEw2UWFTQmc3R3djNFNZZDAxYkFMX255MjA0Tmk0RTRVS3JLcE8tU0V6ZzJ2V2VqV0xWWExZQQ?oc=5",
       "fecha": "2026-11-24T05:31:05.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "‘Precedence over luxury’: what drove Trump’s Shenzhen Apec hotel choice?",
-      "medio": "South China Morning Post",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOGZ4V3ZEM0FPV3RpMFUtQjBzVzdfcURpRFN4QWNoUjJlOVFIYXFmVTNzLWhFVDhraWNObUJLLXFGejdUblJaenc0dWR6OFlyeHA4S3BXV1dKUjVNTk5lc0FBd0ZEa2FwNWVmX0xuUzF2N01aa2tHWEIzOHhyWHZQa2ZiYXRhWktUYnBhUk5nQ25MWkRncFlRVC1xSWNiQU93czU0RUw4YkFmdm1GY3VSaWpQZE9HQk1wM2tzR9IBvAFBVV95cUxPOUVjT2lmaHM2SE5GejhNeHFCSUtIaFppRDE2RjhKV0YxM2tmWXF0WDlSZEsyZkhKY1lUaURrOS1zbndTamM0MmczRmdKSUtaZU4ydGRwZDhOdzlZSmZQMmVPV2JyY2stdk9lbFIxanJEeUxaZTd4TS1yRW1XeUtWN2pzblI1cTNBN2lXLVFkelJzNTFzbnBKejZ4T2Q1X20tVFRZS2pka3pYd2VBaEkxZWJZV0NkNWRKSmpacg?oc=5",
-      "fecha": "2026-11-24T05:00:43.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Visa-free entry for Chinese seen to expand chartered flights into PH",
-      "medio": "Philippine News Agency",
-      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa0dXVVBWN2VaRzNVb0JnUk5ZUWdJS2FtRTlvUU5fWF9oTjhtT09nNXczaGpRdWloLXd4UzA0bXlEOFRWV0JWMDNPTk5JYmhQc3BWVDQ4QkRaZy1VY3ZkUzNZcjNVUHNPZkdBX0NKVlJncG5EZ09OdnpQSTltckxDdldhUFJKZUczSHItM3BKeTUyVW95aGJMUFhfb05PV3BB?oc=5",
-      "fecha": "2026-11-24T04:55:45.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Philippines extends 14-day visa-free entry for Chinese tourists until 2028",
-      "medio": "VnExpress International",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSG92MHhYNm42djVYYWZ0XzcwaEs3RnBoUHE5SzlMb1BFOEFUN0l0dWpNMjREYktESGt0UUlaNXpQX1JXUTNNbnJpX2E5MWpNaERDYVRlckN1dHEza2tDNGdoSTdOcGlHaHJrMVRBWHI3MEl5cm9JX3M3cTh0S3BBUC1Jb0J0S2k5ckk2OHRQRnNQQW11eDlZNkljY2h3MGZsYkFzNDRUZDQyUWkxRS0tcmhnaEhHZXI4WnRYVmMxYncxVWJJQzY4?oc=5",
-      "fecha": "2026-11-24T04:28:49.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen calmante: alivio mundial",
-      "medio": "Hoy Digital",
-      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83b0hyQnk3cXVZUjBWMmZmdy1ZVkVUVWVydTZRMU9uajVnZHlaanlVQkJHWUtuUGl5a0pnVGZtSkpRWFNxSEw3STVmcGx2YWlqWHoxeEIzc2I4emUxQ2ZwT2hDUEROU0F2Z1NIUU1CZzNKcElyeFVPaFI3dDjSAYIBQVVfeXFMUDhUOWhRUG5aY0RBZ2xfMnE1Y0xLVm9zUGFOUGlOWEZiNU51Z051R3haeWE1N1JKdi1nbjJYR28tTklPcktqcks2djJUbU8wXzJfTmlJRDlkdWw0dUlKbFhPbGNfdUd5clpUTUFlTDFhR2hGSnZGLUFXcGk0NEJ1TDV6dw?oc=5",
-      "fecha": "2026-11-24T04:05:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Why the Shenzhen Summit Does Not Mark a New ‘Tripolar’ Order",
-      "medio": "The National Interest",
-      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTENWeG5FTThDQm5rWklDN25UX0c0eWVKa3hBWVZPN1Z2MDVlQzBoTWxyaWpZTmttM3IzbS1JODFWNFlVb0Y1N2gycXdVTmM5TjhxRlBrSUs4dkpCWHZSLTdZU3ppc1pOWG5yUzlfNDR4aDhXNVVNZjBNbk9RNzJ0dDZmNkhrcGlCWjhqZU1SU0NXdExjQ1p0UTA1VQ?oc=5",
-      "fecha": "2026-11-24T03:46:58.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Algo más sobre la cumbre de Shenzhen",
-      "medio": "Huella del Sur",
-      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92R1VRRWhjRzl4NVNUNm56NUlMbU5BeC1WUjZHQWZZb0NhSGgtUG9fcXU2RDFRT0s1RFllSDIta2REajJjZDlQTkNNNnZXbkNGYXJVRHZWZFA1dlAwZXRBZ1U0Z0ZaNDNHU2tKaC1WT2JaSzhuNDB0UTNOcTM?oc=5",
-      "fecha": "2026-11-24T03:25:08.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Tencent Welcomes Asia Pacific Industry Leaders and Global Partners to Shenzhen",
-      "medio": "Tencent",
-      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZsVWFaaTBqR0FQWHhweDNSV2o4NDlGN09icmhMV1ZTTm1Scy13dHNrb1JFN3Bhdm1KMjBxUnFVYnNvY3RsanR0WW9Tb0ozUnN0bUtBUHp6eVpoZ2NhLXN3NmJPSFZtR3kzeHUwWDRvbjV3RERJWnFsSjlHaVJnVVRaWWNKNFBFbmNmWVltSVY0bk5QN3dFbEZ0ckxCR3dOTHVIUkh3?oc=5",
-      "fecha": "2026-11-24T03:05:50.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "The Philippines has extended the 14-day visa-free entry privilege for Chinese nationals for another year, from January 16, 2027 until January 15, 2028, the Department of Foreign Affairs announced on Monday. http://tiny.cc/ca5e101",
-      "medio": "Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVHJTZnU1VGQyUGttbkwzeFFUQzNYNXdRS1hQbU1ZOGZEMzJ0LW9XenRZbHBPTkZ0T1ZtMHg5TGtKcnIwV01NdTRiUmttaEl5QUViOVdnUWJKS0plSG9fLVVtYndjamJhWGY4UDFiMV9Fb0JKWnVtLVNySG5xYUtZOGdkbm5oSGZQRVFTcGVrbjBjNjBtVEs3SzkyVldmdFRBLURqVDlReVUwcHg0LVpiRVZXWk9wS1JlTzdsRDIyTXphTEMzQklpU0ZoYzN6NVYxTkI2Ykp2Vm5xeWUw?oc=5",
-      "fecha": "2026-11-24T02:05:27.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Internacional. Shenzhen: diplomacia tripolar",
-      "medio": "Resumen Latinoamericano -",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2lSb2JFbVpLZDJPald5Ni1yWGlXczI1NFNEUGFiNnVTbkZQbmNQR1pEVzFJVDQ3QmR5N3RJVFdrSFRxSEFvYW9JN1JtS1VRN2QtYkRWSFVQQmlvUlBKUjFLeU1KVml0My13a3BQeUl3dmZ3Y1ZRNlVNbUpTQWhIb0ZVVzc0anluLVhrR2cyQ05senA3azRGSA?oc=5",
-      "fecha": "2026-11-24T00:33:17.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen y el mundo que ya llegó – Por Matías Caciabue",
-      "medio": "www.nodal.am",
-      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYmxhUkNNQVpHdkc2elItak5IZnlyMWVtR0l6ZGd1OUlDTTRfTHpmTTdYd2VCQ1FUVExrcm93NldDSUlPMEtTUTljZUNEZUQ2YlFST2p1cGNzdUttSlo0ck1nd2lxT1E2b2p2Z0NSMUVzQzZsNENUUkRDUFQxMzJnU2pLXzRfSWFsOHc?oc=5",
-      "fecha": "2026-11-23T23:01:35.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Gov’t extends visa-free entry for Chinese travelers",
-      "medio": "Inquirer.net",
-      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGtFeGMwSUpHTVhVdTFHMmxEUHRBRFp2QjhEb0tzZTl1bkQ0TWw4QkViU3NyQk5kVWd4ZThxRl9vWXByNEF0bEVDeGZib3NLVlQ4UW1NMUNmM1d6SkdQTHdaM2loZUNaRXBOYzYwS2ZZaGRwbHAtTVR3NGplTkhaSDlXQXJqaGxvWkhGNWR3eFJmS0FlNHfSAZsBQVVfeXFMT0JFcjRySDdzVnhoVUt1NjR5RUh3eEswdFNGUXNEdDN4Tms1aWk5OVZqV1JSSnJ6SnJEcGxxZGFhTzZWaTdFTm4tN2JoeUdFMzZ0SGliOG1MMVJ4eHFlT1BxaGwzSkJTUkJ2SDZFbTZNOGVoMXpGT1gtSEZqNGNSRTdBU3BGTy0yWmNBZm9iZWNmM2paMkRkWDhsSWs?oc=5",
-      "fecha": "2026-11-23T21:50:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Philippines extends 14-day visa-free entry program for Chinese nationals by one year",
-      "medio": "IAG – Inside Asian Gaming",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSXRtQWlBLVNUOW1nNGg2MUZvQnc5NlIyaGlWTy1PUEZRbWJYMUpvZFVqM1JlQUtxTF9nRmhpcUU1cWIzZWh0RFdWYUkyZ1BOZFRubmJWT0NtY0dRYU1Gck1NVTVHazFPWG1LYXJNc210R2lhbWI5dkNyWGZWeXhqYWlTMWMxaTBmVUlBQlZrSU00VUFxU29ielhHcWt2eG1jeHJaQjNGZDR4RjlRSE5TNHN2ajY?oc=5",
-      "fecha": "2026-11-23T20:29:10.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "While Shenzhen Talked, Berlin Pulled Up a Chair: Europe's Generational Bet on Itself and Ukraine",
-      "medio": "War on the Rocks",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkpnenEzcnROSU5TcG1ZTGdtWnZBWVZWRmdyTFBsMmRIR3JoY0g1a2ppMjNiN2VmaGozZEFZNGp3em9XU3VtQzd2U0M4TTllelhWWTdmNmdQN0NieTFEdzEzbFA3dmJOTHlnYnl5X1Q1T3BrZjBqMnBRQXRoRGNjWThMbXdUREh4ZUxra2Y5bF9YbDljWTRzdUlIMkF4bndsN3dCRWFvbE9jcXF5VV9JQkZOSTFFb2RCZVduQg?oc=5",
-      "fecha": "2026-11-23T19:23:55.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "China Sends Post-Shenzhen Signals to Europe",
-      "medio": "Center for European Policy Analysis (CEPA)",
-      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvZTVOeHFhNTQ3di1mQWNnU1VzNkJjRm9hZFFyTXFpYTNMLTNFcEp4NGRsTHRUc3BsUVNKV0NPS2pTRmhoOWJlZnU4Z3J5VmplYzEzU0d2LXluWm9nQVpMLXVlRGZTaTVtU0FTUTJkSVd0ZkVEMDNIRA?oc=5",
-      "fecha": "2026-11-23T19:13:15.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen no es Yalta: lo que una cumbre histórica entre China, EEUU y Rusia puede y no puede lograr",
-      "medio": "Pressenza - International Press Agency",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTWJWRDlfMVp4WTdXb19iemFlSHRkWGtPd1N3T3Jrd0xBWER6T3BGdERTdGhLVjJHTmp4R3djMC1SdGVzNjRTaVBraUFKUjR2VnhfSmJtWUwxVDB3a0JLelIzU3pqdEtSUThxM3pFdmpjNEIweEJ4anh2NDc4Y0tKM3NOTm9Td2ZRSE9ZSmc1UzBvcTFQYWJOLVBVc0pna1VQTkI3YzZDb1VFQ2Z5bTl0TzIzbTBLU016bFNNNlZ6aDlTYUJHeGxPalRJSGVscWE0?oc=5",
-      "fecha": "2026-11-23T18:17:41.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "China Visa Rules for Americans: Visa-Free Transit, Reciprocity and Limits",
-      "medio": "Diplomacy and Law",
-      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tMFozWUhKdFM1SHJ4OGpQVkxFQTVGbjZsNk5vY0oyVDIyQ0hPWnBnWGhvaDB4RDM3bFJHN295Q1JKT0JCSFRSLU9SZkxFdEV0VDFnVGJOZ21meVd5LXAwc0tpZUU3NlEydTU5NEkxNWV4ZVl6OWc?oc=5",
-      "fecha": "2026-11-23T17:37:57.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Did Xi Jinping block a Trump-Kim meeting in Shenzhen?",
-      "medio": "upi",
-      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IWEpsdjgzV1lYT3NjZGVtWGtUMWlqN241MVUtYl9FZl9nWURmcl9aTEU4bXRSVi1VM0VENWxHMy0tdlJ0dTBXcm8yN0x3dlhDeWx1ZWZjOUd4dnJRaUxMVlZicFVyekxaQ1V4VnNKTDhEUdIBd0FVX3lxTE1nbGwxanQ3cHM2Y253cjFTVGFjdEYzSkNYSmFOemN0TTRFSTZ1WjVpWjY4T2NGbjZwem5MU0NVWGwxRzY5c0RzLTZVX2dDc2hqbHJUME1oSWJtRjByLU15bzRSTE42VThjRGxFWXFPQU0ycXNKTUJr?oc=5",
-      "fecha": "2026-11-23T17:32:52.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Israel rompe las treguas de Líbano y Gaza mientras Shenzhen abre una vía diplomática",
-      "medio": "EcoAvant.com",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYTVxOVlPWjhYR2VPS0NJNmVTLWNBcEN5WWZTVVdMWTViRzVpb1VRYkF2OVJCdnhtdXFPb2c1NzVJMzJuX0ZvYTRnM2hWNzVXRnctUjY5X28waE5XNjc2R2ZWNXQyT0JZMFV2UTI5d2d0Qi11cVp2ZnB4WmhRSl80cVRRdjh4VXIzVkY5MFpNbVJLcGE1ekR5eFBoTzF2VWtCc3dBZlI3UnBFeExZR0V5Ql9NX2psLVpaVUpzY1MxRXlPNGM?oc=5",
-      "fecha": "2026-11-23T17:17:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Phl extends visa-free entry for Chinese",
-      "medio": "Daily Tribune",
-      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByb2FKYjRmcXNpUXdHejhpTUJkYVloUUJrcGF6R3BlTjlUVE10clpsdjUtY3NFWkMxYmtXd2hDdUIwcExTa0xld1NKWllKVkFSQUNNc2lEVWhmcEN2OHVyT2I1TmVwM3pTM1ZsdklWUGM5TGFjYjFYSkZ2QzlNUQ?oc=5",
-      "fecha": "2026-11-23T16:58:44.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Lo que dejó la cumbre de Shenzhen",
-      "medio": "DangDai",
-      "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yV0g3MXJEa1lUZHF6YVhDUXp3TThFVjN2akJ3SWpBbzBFVXFaTHFkWmVlcHpjdExyaWJKRXlXb043bUVaWmlkVk9kOUVyTWdjRnR4QktEX3BZZjNvWjNmVmN6MnNnNUJHWDA1U1lZMG9DWm9ObDZB?oc=5",
-      "fecha": "2026-11-23T16:00:34.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Philippines extends 14-day visa-free privilege for Chinese nationals",
-      "medio": "Philstar.com",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNnJVLUNUbVdVU0NMY3NNSDN5MHFxQU92UWxiU2cybzNWVGZnOHF5bTZTTUtzMUZPN2FYZUp5T2xmUjUzeHBXVHBzekxMODExdVYyUUoxaV9MbjQwZkdwRDctTTE1bTRrb0tDX3NiZ21pUmdvOUJtVi10WDEtTXlHbk1oQVF0OWtDNnhBZkVGTzlRODQtazJ3T0prOWNtblA4VXd6LWpvUkZfcG55N3RfVE9hbERLZjU5VnfSAcABQVVfeXFMTnBVWkVKMlQ5Tm93dzU4RGJqbGVWN2ZUdW54aGRuazhEbTFSWU1XWE1ldHJMYzBSV3JyNUdiRTFNbEFIWUg5LVBlU3pycVhYSGUwc2VXNHJ6dXJ6Q2NjSXhYM3psZ2FIZ3BlcldOaHhiMDExaHE4YUg5Tk1LbE9UdFdfMkZ1YTd6QVpkWXA4QVhJMEcyWGZrNWpBcldUcmVVN1YxVUt2OWtTTFp2UzdNUVBwM3kyRGxXVkhKSy11cmNM?oc=5",
-      "fecha": "2026-11-23T16:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "María Senovilla: \"Nadie en Shenzhen ni en Berlín ha explicado qué pasará con el 20 % de Ucrania ocupado por Rusia\"",
-      "medio": "Atalayar",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMEpxTG1oeml2dC1pNDdnVGg0M2hQQndTaElIaGxxS1NEdFNvZ3kxcVR5OUQ5blhwMU5Fek5JdnhkNVVqanZnbmtqVmR5WHJNSlNZUU5ySFV2cWV6ZTQ2UlRJV3ctYVNvbzJkZkxzcXVnX3BTb3lMQXd3WkJqRXFwUEdCQk5PYjZ2U1lRNDdWS0NsSVRicWFURHVsSkpzMGVjTHJaU21faXczU3BRNG5vQWdEUWgxekRhek9uVzI3SUdCX0ZQUXlXbk5HdWpKWW9SaVRHcngyVUs0bXBOZVNYY1hKWQ?oc=5",
-      "fecha": "2026-11-23T14:32:52.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Los pendientes de Shenzhen",
-      "medio": "El Financiero",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVWl4cmZ5RFd0NXhwWTZJUGprMkdaZnpEdHFBMmJUS3IwVWlLV2Y2aEI1ZFFmZldnMnhqV1hCbG80dnBNR2NGN2F5S3MwekFlNHdNT1R3TFVOLTJoX2dZRmNxa1lNTE1ZeFIzdEl5ZHQ5cXRMQThjUExUVElBS1FhZ3lRUFAybjJtbkQ4SnNGUDNHN0lPYVhEVWc0OW1XMEpRbGc?oc=5",
-      "fecha": "2026-11-23T11:51:28.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen le dio a Putin una foto y no le dio nada a los mercados",
-      "medio": "FXStreet",
-      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWVA0bnFGOE9uXzh3TmZHRVlGcHVEU1VYdVkzUVBTZHN6MXRtLU5NekNDM0o5NEtoV05LSjd4MlM5MWNXcU5rTDFVbUdaS0JuY1hPX0J1TElqWWlDYVh5eDlwckdYYkw5c3dUdElYMDVTZE9uR2hSalRxWW1KLU1LM1F6Y3FLajNqbWE4bGtoR3M5allheTR4SWdhSTFZdDlDTkxfOHZXX0ZkRWllNDVF?oc=5",
-      "fecha": "2026-11-23T10:57:21.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "DOT elated by PBBM's decision to extend visa-free entry for Chinese nationals",
-      "medio": "Manila Bulletin",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWTF1ZjhueG56Q2wwbjFJN2VDd29UN3VmMmptdUE0TEhZUG90RW5nZ25sRGdyLWxoVTU3cDZiWjhwSVc0QmZpVTd1Q3ZNcEY3WkV0OFlSaWpfNUxBSVU4OHdHejFXY1Rwc21PbUZEZ3Z3d1JuSzZEMzF2TkZiLTA3cHVfcW5nOXZ6NlBDZHlvWlN4bEw4cFc0ck9pcHJfeUpvd1ROUnRkY04?oc=5",
-      "fecha": "2026-11-23T10:35:35.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen aspira a convertirse en capital cultural",
-      "medio": "MarketScreener España",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjZ1b2ZiaFlWalpObktJMGs1WW43bUtRSEFvUDdHUkhjYWR0VkRPY1YzaFFlbnJYeFh5MjRhNTV0bUFMZmdOZ2NtQldCeXJodlJWOHNpZEFYcXJ5eGtUSEZWUXZkRzk4eG1BNVZfcWJfUlRGQzR4MHFnVE5ubDkxM0ZZY01xMVhkLUdWcE5UR0R2ckdWTURTYjZQc2xaWWZkaHhsX3J6VE0?oc=5",
-      "fecha": "2026-11-23T09:43:13.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "The Department of Foreign Affairs said it extended for another year a policy allowing Chinese tourists and business visitors to enter the Philippines visa-free and stay for up to 14 days. Link to the full story in the comments section. | via ANC 24/7",
-      "medio": "Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZVY4NmI1d2ZvTUtoYnNqSFVNVUZlWjBRUzNBQTN6Und4UENhRTZZWnBpbzgwZXIxa2ZGQW44QjlQRW5pUTZQUmJkV1RfVWZOeXNhcGtFTFpERWtxZGgtckNtYVlkRXFBSVdrYlloNVJGZXpubmhfeW1pLWZ6cHJBQi1BWkxoaktaV3YtNTY0VDBBalBKeEY0R0dwaUFTNnBRTjFSR1ZyY0k1SHZ2VUQyc3JwMTdUdGdxNUJnQjcxeXhpUHBrcTZiWWdsWDYtV2VPdU5CZHNUbw?oc=5",
-      "fecha": "2026-11-23T09:03:04.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "DOT thanks Pres. Marcos for extending visa-free entry for Chinese nationals",
-      "medio": "Journal News Online",
-      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbVpmbU5nSGE3STRvSkRxOHREYXlIWnZwcGtUNy12c0NJNk1EcFplSVBObXVZaXdWbFZQczF4dGkyNXJNZkwzRmt3eFV6T1d4aEdNNThHWERfelBiSm5kM1M4ZWp1RldXT0ZoaWg5X0tKYjZ5ajluLTZfb1hxYlVGUkN6LVRoX2dvekpGT3FjT3phWWhXa1pwSEZyMy13ekRWVGFHZQ?oc=5",
-      "fecha": "2026-11-23T09:02:16.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "PH extends 14-day visa-free entry for Chinese nationals until January 2028 — DFA",
-      "medio": "GMA Network",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRVJ0QVplY3hrWTFMRFNZaTR0TFdJUFRNbFp5LVdDUDVzdzh5TUY2ZEZuenN0NVl3cHZySjdWRjRCWmJfaHVEQVI5RzVZaUdHVTJSd0MxTndRWG1EQk1WRmtwbXFBcWhBUjlrblNRam9ENVNaYlFtOG5YeFNfZUlZM3QwbmEtWDRvUTZIUjlXWVNvQ201X2UyX3NzbjdlQUljUXh1ZjA2dlphZGRlRm5QdE5uUVJESVloa29aY3Itbm9XTzJaNW1NY0p6dkdBY2N0eDVwQkpMaHFiRG_SAeABQVVfeXFMTmcwX0wtWXV3b3VfR08wQXRQcUE4Y1YxblJPOWZ6eUtWQ2E1VkVuM1hKc2FpemxWM0EwbEtaSTBoWUZMN2ZTNTJYRWVOck9RLUxGeXBKcURCM3NQODIwdUp0QzlzVk5id3ljR2JaM24xMWlvZjBOWFo1ZGhaNWZFMWF0dHhoWmM5bU82SmtaNUhoN2RaM3o1TVRQbFlvOE9nTFVNc3FRc0dmaVVVM1hGRlRwMDBBMHZNUFpVVl8xWTMyQ1RleHVMQjJBTFVQaFB4aWdqWWFwQ2g2N1RabzBITXQ?oc=5",
-      "fecha": "2026-11-23T08:53:11.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "[Perspective] What did Hong Kong miss out on at the Shenzhen APEC summit?",
-      "medio": "联合早报",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOXdObkR2OU04MFVwdEZwZ0NSUkxhRWVoTDV4UVNUX1JOSzM4dUphWnpnaURHR1BWSnNOWkI2Q3FLWi04aUh6TVJ3UEFUXzVhNXJUcm5DS0JnbnpBTjh5Z25lWUpmdW1qTUZ2b0lZdmhXdkdna2NwaFdEMXZkVTVLRXY4SXFON3RDNHZHOUFDZ3p2NHlCa1E5MHpSZjdUSU0zYVE?oc=5",
-      "fecha": "2026-11-23T08:21:35.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "President Donald J. Trump Visits Shenzhen, China",
-      "medio": "U.S. Embassy & Consulates in China",
-      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcjl4ZXB1X00ya3BTMXZMLVFIYWdmd1UzMjN6VGJFOHMzMUM4MTdJM2FRelVrNjJTNkdQeFNMWWttekRoM3VuaDRNTWpZd2tsYkEySG9hM3lvLWJPMVVlOTNfUVZrY2pGZmxlcjl4V2lEQ3JiR0MtVGR2aE55M1JxN0xDTE5YVkd6UzNqeQ?oc=5",
-      "fecha": "2026-11-23T07:16:52.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen: diplomacia tripolar",
-      "medio": "La Jornada",
-      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNanBoVk00SS10OHlUVUtqVjRxbThPbkw2enBwdlV1eU9aZmFMdkgyajd3dVA5bnE1ZlVqRGVBMWdXQk10YnZLdTdnOFRPZy1MUEFpT2oyNWpuUEFodmtPUHNtZGtXMVVPQ2tIOG9ZN18zV000Tl9kcXphdlJ2MVIxYXA3Xzlxa1piZWc?oc=5",
-      "fecha": "2026-11-23T06:04:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Visa-free travel helps China-Thailand passenger traffic at Kunming airport top 1 million",
-      "medio": "联合早报",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRmlIWEQ0dk9YY3hqck9wb295QmtISXpwdHllbWlnZ0ZxTDdVdUNTWjdxbnAwdVIybnBOUmFhb2ZENHl5NWtLZjVEWHVQWEx3NXFJNTJqandnbXVaLWtfS19WMEhheElrWno1c2x0WHNLUkpzekg2aVViTlhXd21PWEZ1MkdEajgwT3RrUjhpVWt3WEFmQ3FNdU9wNG1xbDk2V0FDRXRqTmZuclNNNVJUQWRNMVE0Y2FvWHpSYXZFQW9HTFU?oc=5",
-      "fecha": "2026-11-23T05:30:01.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Philippines Extends Visa-Free Entry for Chinese Nationals",
-      "medio": "Politiko.com.ph",
-      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlpMaHI5X2puczZFTHFNdkxXWVM4YXhOWWFCdllXXzI5bEZ2bEhMajl1Zkh2YjE3WkhheGZiS3JCejc0QjJYWG5WNmRqV0QxS0RTS2gzdGVIZERBLTVvdWVBaG1YYUZLRnZONjAtZ3NMdEZOUkozZVZnelg4RHpZOXcxMlJLNTNsdUE?oc=5",
-      "fecha": "2026-11-23T04:59:59.000Z",
       "auto": true
     }
   ]
