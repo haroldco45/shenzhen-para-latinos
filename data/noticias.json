@@ -1,7 +1,203 @@
 {
-  "revisado": "2026-12-01T20:54:06.095Z",
-  "actualizado": "2026-12-01T20:54:06.095Z",
+  "revisado": "2026-12-02T16:44:58.015Z",
+  "actualizado": "2026-12-02T16:44:58.015Z",
   "noticias": [
+    {
+      "titulo": "Pensamiento Crítico. Shenzhen y la larga marcha del maoísmo mexicano",
+      "medio": "Resumen Latinoamericano -",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmRIV3NuUENfSXUzM2dDeVhVLVAzeV8xYTVWTGxaS1Bqc0RVa0pueXJTd3QxUHVJM1c3Rmx4LTFiY0RxcWY3RV96RXF0T1RPbzlFb18tdkdtNlpfSlgyV0Y2Q2FJYi1uOFp4SmlIRXUwQ1JRQVlnT1hFVVM0UzBISkVXQzNjN2hVZkZYS2x5SGVlYnBfSnF3MkJSU1hsTnJKSjJucUllc0xzeE13ZHFXMDFlSnh3bFBiMlE?oc=5",
+      "fecha": "2026-12-02T16:31:57.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Letter from Manila and Shenzhen",
+      "medio": "The Wire China",
+      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YLXF4QjBzU1I3ejJQTmR6WUlobk1Jdm5QWDY4RVZjR25YOWN1dk1kNUFUQktSZ0VLaVBrM1pDdFg3WFRTNm53WU9sSURocWF6ZUdpeVozSlU4QzhSQVI1ZXRGRXlXNHJtZXo0c1pJdEtSTUd1dFE2VFUxV3E?oc=5",
+      "fecha": "2026-12-02T16:11:23.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China extends visa-free access to end of 2028",
+      "medio": "Business Travel News Europe",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRVYtX2FRaHZOM3dYaXdtRmlTOF9zcVNfZjdSaXV4UXNJQnRTY2x6RFdiQ3BCTVh1cnNnVFFhY0xJSU40VDR2cjBmZkJBU0ttZXAyRlB0REtZZDlfX3NFcXBRX1RXcFhNMy0zUGVndXJWdXliVjR1ZGducWtHS096aG5uUWpyamYxcGsydER2SEo5UlFmQWJHR0hVbDNtZw?oc=5",
+      "fecha": "2026-12-02T13:06:51.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China Extends Visa-Free Travel for Canadians Through 2028",
+      "medio": "TravelPulse Canada",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMkFRUmZvYmhwd3ZOYWFUS3hSOExsUVdsc1pvNkhIdFRROUUtamg4alNORGdLWFR6MFlGbUVYby1vQnFoWE9aaGJVaVg2VWJlQkZfNVE3R3ZTN0E4LWF6aE1WNGQ3SF9MRGdoVk9sR3gwWWVDMU5tRTFLa2VONlZsSWdnQUtxZGFLZHd4aGN6WDFTVFBMV1lVajFNb0Jsc0kyVXNSUkFObGdGdw?oc=5",
+      "fecha": "2026-12-02T12:13:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China extends visa-free travel for UK travellers until end of 2028",
+      "medio": "The Independent",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ3kteFcxdC1vSnNPb21zYjkyalh2SDFIN0VuUHlDTkF3Vm1zNF80VDM2LXFKb0stZ1JVRHJuSy1sOG9yVXhUOGtpMnBJYU8wY0o0clBmaU1MUjNMS2RqbHNqU21ud1NJV25KVlFuN1Vsa2UtbDI5YkVTSm5WdUF4M2M4ODRveDhJaU5vY0NpNV9HSWFsR2VSRWI1Y2duUQ?oc=5",
+      "fecha": "2026-12-02T11:12:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China extends visa-free travel for Nordic citizens through 2028",
+      "medio": "Scandasia",
+      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaTVkcDBJdWtNNmphU3dJYnlvTHBvX0Y1RUZXUHk3eUFpbGFTQWxKTlBkbG42ek5iNjJzeUxmMUx1eVlHRnFlWGJGTWtwNUtYSGlqNTg1SGM2bW9GOWt6d0VIM2xxcVZJRGZVaFB6alo2YkJDOW4yLWpyMV9PMG1pRWVUbk1NMTMycEdnSWZQOA?oc=5",
+      "fecha": "2026-12-02T10:23:03.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "[Policy Spotlight] China Extends Visa-Free Entry for 49 Countries Through 2028",
+      "medio": "SHINE",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdTEtMXRSU2FUMDE1V3pTaUMwaWRCSWpkUnk5ckZpTXNxRWZ0LVctUnd3SlUxTDlUNXBweU01WFY5TFk5LTlXd25GZ25JTVpMNi03VjdpMHp0OXVJSmI4OWI2NVhHYk90RU5VWlcxOV9JelRGYnk1RlluWkdFclI4V01UaU9vRklPdW1vUWVoMWUyZEhuS2o3ekZOUEtkUUl2UXNRUGZGQU54Y1VMSWpEVTgtc2VZcnNaOHJVTkhEOGJEVlF3anFWREl1LUYwNFRaR0VJVW0zaHhud1NjWjNoa19WSU4yTjNWeDlSQg?oc=5",
+      "fecha": "2026-12-02T09:31:50.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Brazil extends visa-free travel for Chinese citizens through December 31, 2028",
+      "medio": "VisasNews",
+      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0ZEZU9wVGQ5TUI3akhLV2h2cEQ5WHNIbnVfMDlIRmctUUJWZ05wQ002dXN6eUk2bWNUR3g5dEV5VlQxOUZDRkhlYkdWVG9oTFNUYTJoWFVFb3dzRXJ1Z2NITnIxb0lIamFkRlc1OURnWnBnbzE4YS1SUE9iZTZlNE5uM1FIOHI2eGZpUUg1RHpOdFV2Qk5wa19pWGQxMm1vQ2ZaWDl3?oc=5",
+      "fecha": "2026-12-02T09:08:09.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China Extends Visa-Free Entry for Greece and 48 Other Countries Through 2028",
+      "medio": "GTP Headlines",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmFDa0diTUN6a2JHRHFscVlNM3ZNcVdZYlo1emhLYWZVRDRHUy1WYWxPa0otUXczQTd5SEhkSjZzdndnaWFGTzdMVE5scEZaOTdfQzQ5ZzdSUEdWOGUwNmVlNHVXeWU0M3VLVzN2OTJIOTlaQS1NTlBXTDlaTDlMQjRxU1V2NmN5SG1wZERDRUpwTjktS3pDdlFHTU1hOUdtNVg5Z2h2MS1GTTYz?oc=5",
+      "fecha": "2026-12-02T08:20:57.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "274 mn person-times! Shenzhen checkpoint traffic already exceeds last year's full-year total",
+      "medio": "點新聞",
+      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wOXJ6Sk1DeUgwMmJMSW53S21OTFJ6Y0pYZlF2ZC1zTEtwRjNQZ2ZmQ1o0MDc0U1NWc3BVOVZ4SlpsTEJjejlESUdVblBIT3htcC0tZWpNZjNCTno4Y0g2UldRQjhZYW1QYWN0VF9Tb3AwZUE4bDI0RVpHRXVyOVU?oc=5",
+      "fecha": "2026-12-02T08:15:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China Extends Visa-Free Entry For 49 Countries Until End-2028",
+      "medio": "BusinessToday Malaysia",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcFc2Wnh1LVVCNkZ3LWc4RndXMjV5UndyWW05SXo2NS1BUGVRdS1iLWdMb1VVVFJ2OFlLZ0g5NEgzM1NTRUdKMEFScVJLV3RsYzA5MFotRTZjUEx5V0JvUVZtSjFET09fdVFPbzF3VzQ1bU9oRUEtZEpRV2pTWHJMVkpKdjdsWmw3dWJwWWw4VEQxY1ZpTFh1MTg1UUR1aEpvdHJtSlJwTFhDUQ?oc=5",
+      "fecha": "2026-12-02T07:26:19.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China extends visa-free policy until the end of 2028",
+      "medio": "CNA",
+      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHRmeWlxSTUtcHBLUHJqNTg4RUg2dDlMcHVlVkVERUk0cTZ5bzRfbmtUMG93a21QTEx0WTk4azdIVDFDY3JObnpFcnNxbTFzSmstTE56XzBCOU5mcEdFTWdNOUE1Zkx1bUpsbEI3SXJHMzdtLTJGcVJCUUk2ajYzbGZTWHgwbDBfZ0ZGN1NRRlh2cnc?oc=5",
+      "fecha": "2026-12-02T07:08:12.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China's Visa-Free Policy Gets A Two-Year Extension: Full List Of 49 Countries",
+      "medio": "Travel and Leisure Asia",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTE5lY1VOWDVaY2ZvNFU4UExjTk9WajlPWHl4azJ2SzAxenV2UXZGblZhTVdvcXQycUtrQjFIQkdZU090eXFoTmUzMV8wc3FUYkdIQ09zZmt4OXVhX1NsRmVMWWtISVdld3RpTnNDWHo5MS1PVHBkcTJYMkVaRVRINGFnU3FFeDR5eWppUW9zMGdyZEVETlFZTnFmMWNIeWVidjNPRndSbk1HNFhtSzMxVTI2UGtUWTdXVjE5ai130gHDAUFVX3lxTE1GekFOMmNVSWVKdm00MTROaGNCTkVrcDUyQXctOGpkcVg3UDJFOFZ0RFpxQnZTM0d2RENrd1ZCQ3U4aDI4QzljZVpyX0JKM0lfQ1hLcnZJa21ZNURwQnN5S0c2bW1ldzNrWTZRVWJTV0wtak9Va1laUGhFZGRCdGRoNEdUMy1qMURlNE55Z09VWURsNzNRc3c5anN4WTVXRFNUSm9HQldUcHpOVmdBclZxTlFGZWo1ZmlSOWNTTDRUZUZLdw?oc=5",
+      "fecha": "2026-12-02T07:03:46.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China's visa-free extension fuels Korean interest in diverse trips",
+      "medio": "Chosunbiz",
+      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaklaVGxzeVhTTUFtTnpyREU5UEV5OWQwWVVJN21lVzNsVEE1NkdFVEstUFczTXAtQ1lYZWk1THVKVjRFd2hYajZFNTF2dC0xMzdpVFk1M1R4OFJUeVJEbG5BS05rbm51cm8wVW9jTXpjYVN0S0ZJNm9HU2JyaWpaZUMwRFYwOVpwV1hRWmw5aGJBVldD0gGUAUFVX3lxTE1qSVpUbHN5WFNNQW1OenJERTlQRXk5ZDBZVUk3bWVXM2xUQTU2R0VUSy1QVzNNcC1DWVhlaTVMdUpWNEV3aFhqNkU1MXZ0LTEzN2lUWTUzVHg4UlR5UkRsbkFLTmtubnVybzBVb2NNemNhU3RLRkk2b0dTYnJpalplQzBEVjA5WnBXWFFabDloYkFWV0M?oc=5",
+      "fecha": "2026-12-02T06:46:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "How visa-free travel is bringing China and the world closer",
+      "medio": "CGTN",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlpwUDB1LUc1QmZteXhYVnczR2s2SmppUWhDN2tvcHdTLThHTnlOay1Ga0ZkTVlvc1BZVkVNc1FVSV9IekxDZTBZYnd0WGgxTGJ3Nk1McFJXNVhiWjIxbml4NnZPdUI2ZUpNWUt2TVpxVFdMNnJHMDM4QlY0VjNodU9JY0lVejBud0hhdXg1V09uV1VUcHR4WkItUmQ3THUtekVBcmtIYTBGdnRham50WV91bFE4WDg?oc=5",
+      "fecha": "2026-12-02T05:41:38.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Brazil and Russia extend visa-free policies for Chinese citizens",
+      "medio": "联合早报",
+      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb0R3X2pmbnlhUERKT2s4U19OOVR4TGxoMjB3c3laNDZyWHVkc3RtbEg5cTZqOFcxb0taclo2Zml5UzZxZGlvZGN3NmJWbTFGMTQyRldLSXEtQmttQmdRS2pLSHFMdEVXZm9iRFIzWHB5Q3l4SEhsQy1tYUVsYVlhUTZDdFVUcng1RDN6RGg2RV9SQVZYeEl1b2xrUFFkV2M2ekE?oc=5",
+      "fecha": "2026-12-02T05:40:17.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "TVB Unveils New Headquarters in Shenzhen",
+      "medio": "Wisevoter",
+      "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcjd2Nnl5YVZES3RkdDYybUxQb1ROZ2dENjMxc1ByalZfWDU3a1ZxVkViNHNObVNnZWZWekVCdHhnQkpTZjl5YzUzZ0FDUzg0QU55OWlKUGctbVVCMGJjU2c4NWM4OXVLMVY0dlVqQlJwSUpIZjgxekZXZVpnUWNRRk93?oc=5",
+      "fecha": "2026-12-02T04:54:59.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "More TVB dramas in Shenzhen, Guangzhou from new Qianhai base",
+      "medio": "chinadailyhk",
+      "enlace": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PUGxBZXVCQWJoSDFKQlFlYlZFSnA2aXE4RmZBUG96ck9FSkhmRmNpdDJrSFNSYnplamN5MEp4MEhKbmtuTXRTQkRCWGVmbW9yQWdOLTFaNkw?oc=5",
+      "fecha": "2026-12-02T04:27:25.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China extends visa-free travel for Koreans through 2028",
+      "medio": "The Korea Post",
+      "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PY2o3NURjM2h0dXRhRDVmeWwzR1VTMG4zdGVmX05sNk5PVkN4VF9CcFRoX3FrVXJQQkNGTmwyVDRmMU5VYy1iRmxMc3BfQVNuakxiSTMxRWliN3VCMjgzZXVyS29DOUJWVG45OUNR0gFuQVVfeXFMTU9jajc1RGMzaHR1dGFENWZ5bDNHVVMwbjN0ZWZfTmw2Tk9WQ3hUX0JwVGhfcWtVclBCQ0ZObDJUNGYxTlVjLWJGbExzcF9BU25qTGJJMzFFaWI3dUIyODNldXJLb0M5QlZUbjk5Q1E?oc=5",
+      "fecha": "2026-12-02T03:49:58.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Brazil extends visa-free entry for Chinese travelers until 2028",
+      "medio": "chinadailyhk",
+      "enlace": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBS3FFM3JsckN6THpWdFo0QmhlcnlndEF1TUEwc0FQQ3VOckFmaHYzak9sNjNxTU5SM1lBbDZwTDV2VjBrbXVxUFRsRDJwUU1yWVoxLTZmd3g?oc=5",
+      "fecha": "2026-12-02T03:37:23.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "South Korea, Japan among 49 countries granted China's visa-free access until 2028",
+      "medio": "VnExpress International",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUE9UbUpHSEw4VXM2M20wRVpPM2tVZ2VjYnVDbngyclBRaVFCamF1MDhkbmEtWDVmMlU1LTJubHNXeTcwUTlReVlXSjNJVjhMVklDQzVuaTFzNWdFalZfSndqNFhSTHd0MmtVSXU5dGFZYmZsZDNmZk1pU2Z6d3E0NnVRQnh4Mm92b1loOTRJemV0bUE4OExtMGJrRWF1WDlnX09XUi11QXFDRGVWY2lxclVnMTZtVkpOektRM081cTA2eXgxUWdUcmNtR3RMbDQ?oc=5",
+      "fecha": "2026-12-02T03:14:59.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "In reciprocal move, Brazil extends visa-free entry for Chinese travelers through end of 2028",
+      "medio": "Global Times",
+      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52c3E0SzNaMzNrYzB4Znl4a00xX2tCZDA1UUQxV1VZN2FaT09yaG85QmhGSllEVU13NjgtSVhVN25ud3JkUmZERTMxcDB4cjF6Tk1MLUlWdDQ2TGlBWWlIS3pn?oc=5",
+      "fecha": "2026-12-02T02:54:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Malaysia’s visa-free travel rules for India and China started out the same in 2023. So why are they changing now?",
+      "medio": "Malay Mail",
+      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPREM2SHZUbnp6Ym5FbVowNFp4dHhGMUNmTkhBTnN4cU9Yb3dxVS1zUjdZX0l4S2dPZU9OZnAxTC1IQkdEU1Fya0hTSE5DeTBUWFJPczdQWFZndkFzLVJ6bnd5akEtUXJ2VUhzb0Z4dUNWUDVIVVozRWY5cFRLWk1IOXIwaTNyUjB4bC05dEhTbVZvSE9GQWdMUHJuZV85cmwzUEdDQ2xhVzNDd1ZLUGYwdFI2MFhvR0hxTGhTeHNCY1pEa0hadTJmd1JxY1BYZ1Zpb0M0ZmprLVZ0dlhmTTBZazR2Rmc5LXMtQkNzQW94aUV2N3YtcjA3LVBqbVfSAYICQVVfeXFMUE1KTF9UMkMyWGpxSWZiN0tyOVV2cXBROFdlakJrNHJHRFhzUDRZUlhIQXhwSFVrSllIUHp0UVZQOWpBbjlxM2RXdlVLMHFqc1RKNmlrZDl2ZTZUU21JMF9ZMWFwdEM3WTRuM0NSajgzYm94elRqM191R3Z1aEZ2ZlRsWnJ4MDJDZHN4YmFlS2ttVHZHaWFyZ0ItRmZuUWswWnNFbHg3OWhPZ0tmUEZiZjdpWnlaMWdtRGYzM29BS3J6OFJGa3lTbUFweTZldkxpU2dlaGN3Q2pJNTBiQmNmb1BEaElQUTRIMVZ5Z1c0UUkxMFNncEU5VkxYZ19Lem1QRnR3?oc=5",
+      "fecha": "2026-12-01T23:04:46.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China extends visa-free travel to Canadians, others until end of 2028",
+      "medio": "CTV News",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYkphVXZqWHh2RGRQanhRN2FKTnZ3WDlhQ3o4SGt3U0JxRi12V05PR3VibEloTFBaUlFXQjIwbFRtY21hR2xBaU04XzVFb3dfZ1RMRFVjWno2Zm5QeDdxOVdDY1RrdkkyOWRBRVVCMWxteFI2MDNnSDVXSmk5WkxyajZGZi1CeklxZWRyY3FzblhvTUhJSXlBU1h3ZEk5WV84V0VBeDZfcUVSOTg?oc=5",
+      "fecha": "2026-12-01T21:51:14.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Travel: Visa-free entry for Germans until the end of 2028",
+      "medio": "Table.Briefings",
+      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ3dkOUNScXRCdUlXdHdxQXN4UVY4YVlhb2VkTXc2dXg0b3NxWkptWG10Y1hqTzZwcHd1a3JPS3FhaF81VU04Zm4xdzVpSWVCcWt6X2xxVm94bE5TemMxdzJxVlhmVU9jaERCTTd1elVOSTVyRllhU0t4YWMtSk1TYTY4UXktRk4xWGFKLUNjbkZJTVBK?oc=5",
+      "fecha": "2026-12-01T21:43:56.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China extends 30-day visa-free policy for two years",
+      "medio": "RNZ",
+      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVUZfNzdRR3ZveW0xaFdkUzdWYjRqMXB0QzN6azZEZmJzaVRzMGhqaTlXLXFiTVJNNE9Dd0RtRjIzRDYtZmR0Wlg1b0VkUmdZMm5FLVkybXgwdXRkUThqR1lZc2t0SElDOF9IbS1sV1E2cVBTN0JzY0ZJa0h6ckhUQ0ZaNEs1VlpoS2Nvc0pKdHdtbU91SUlkcUozZVJoN2phaWhCWQ?oc=5",
+      "fecha": "2026-12-01T21:14:23.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Visa-free China until 2028: Guangzhou luxury hotels",
+      "medio": "La Revue des Hôtels",
+      "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdmMyYklPRmdhcmI5SG1BRmdUYmxoTHlvMkxYR1N2SHVDZGZxR0NNSEFYTmJsY0dQYjd1bjU3d2JtTVcyT01uTDMta2otZWJHdlNoWVQwRnZzYnVQNU11S05KZllZZjFwcExOUWlJczVBU2NHTEtJZi1LbXZNcmg5Nk5R?oc=5",
+      "fecha": "2026-12-01T21:03:07.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China extends visa-free travel for Russian citizens until 2028",
+      "medio": "TV BRICS",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS19BNkFwTjVBRHhWX0MxSXl0MTRlRW9sbUxFczZmVlRWdUp0TGxqYjNVVmpJX2VJcnpESGlTd21VOWxEYnp4bGpWOS12WUp1SDhxQ0hsSS1vbHFlVHFoaGI3M1dUazE5N25zR01YNWM3NnZXMFp4NGtPdHZRTDlfUHlNTnUwbW9wMV92bDdsOHpOM0JGTmc?oc=5",
+      "fecha": "2026-12-01T21:00:00.000Z",
+      "auto": true
+    },
     {
       "titulo": "China Extends Visa-Free Entry for Japan and 48 Other Countries",
       "medio": "News On Japan",
@@ -262,6 +458,13 @@
       "auto": true
     },
     {
+      "titulo": "China extends visa-free travel for NZ and 48 other countries",
+      "medio": "NZ Herald",
+      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTnhPd3dxekJEZkRQNm9BOGlQcWtydm83QlJ0MFRBN0JPSThHNDNZa3hoMFpzejNxV25ubEIza3ZXYmF3TV9FNmY2VWhvOTZvTVZCTGJtWEpwM3ZzS1dOTDhKZUFNa1Q4RTYxUVBOVU5vajlsNnN2WThQWEZvNlJTVS1NSjIycXF1dkQzNU04WnZkOTl5VENQS3YxRDJXMk5xTldBY1h5TDQ3eEd2THZEMGZRbnVZRWs1emFrM2dCSE1TNTE3enFKalp6UEFHdmNReVdDRWJwbFFjck85R1hORA?oc=5",
+      "fecha": "2026-12-01T09:58:38.000Z",
+      "auto": true
+    },
+    {
       "titulo": "China extends visa-free entry for Koreans, allowing 30-day stays through end of 2028",
       "medio": "Korea JoongAng Daily",
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVHpqQVFfa3U3dnJtVm55Qk9LbE5KUGtPZjRwWlpaNjVEVHk0QVdpRXZKYlpyQ1plSFM0cnV1bml0cGE3a0h2S3hxSFdnLS1TdVNfR3RYNng1M2U1YlJFaHRYSHhyOV9JUl9OQ041dG5EU3FmSUlFX3VlWG16V1pMUHVYS3pWQjFJdHowWEN2REhneDYzb1JGWU94NXN3aXJrOFdudWZXQ3dzYTBjRXNrYkZYZXo4dm1QdVZCRGZ3NmMxaUVNSlN2blV6OA?oc=5",
@@ -325,6 +528,13 @@
       "auto": true
     },
     {
+      "titulo": "China extends visa-free travel policy for 49 countries until 2028",
+      "medio": "Inquirer.net",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS293RWVINTlxV2FlRXdRRDBCWDZiVE5jRGdKSWxvcHBjN3FKcXBvQ3JCazdxemVuXzNkRVBrOVhET2h3WTM4dnFoZmZWUk1TOEdYNW5kQ2Z3VmZnUXUwdHZzM0FKa25UUHRkVExhUENmS0VSU0ZEbkVXMU9CbkhlNG1HdF8wVWNkWnppTkhkMzV2ZW54dDEwNVZQQ3NkQmhkRnlGMFpQcWZVdmc1MHhz0gGvAUFVX3lxTE9Lb3dFZUg1OXFXYWVFd1FEMEJYNmJUTmNEZ0pJbG9wcGM3cUpxcG9DckJrN3F6ZW5fM2RFUGs5WERPaHdZMzh2cWhmZlZSTVM4R1g1bmRDZndWZmdRdTB0dnMzQUprblRQdGRUTGFQQ2ZLRVJTRkRuRVcxT0JuSGU0bUd0XzBVY2RaemlOSGQzNXZlbnh0MTA1VlBDc2RCaGRGeUYwWlBxZlV2ZzUweHM?oc=5",
+      "fecha": "2026-12-01T09:12:03.000Z",
+      "auto": true
+    },
+    {
       "titulo": "China extends visa-free entry for 49 countries through December 31, 2028",
       "medio": "VisasNews",
       "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT2tqV1lWNElWUmlFdEJhVmVKMkxYVE1XRmhYanc4RVZZWl9ucEZwOVU5SnpxUzlwanJtNjZ6LTJWZU1FeTlXMVByWWVlMm5CY0lheDFELVRtcXRrVzhLY09PaFBLeUVTUlA4WUphX1dydjVPcEYtajFIWTNsWDFSMENmaWN1ZzBjV1cxNkJOLXZKZGctVlRNN1ZmZkRBQQ?oc=5",
@@ -367,6 +577,13 @@
       "auto": true
     },
     {
+      "titulo": "China extends visa-free policy for 49 countries, including Germany",
+      "medio": "Yahoo News UK",
+      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCLUhxX2toZW1uYkdnOGxTcWtwTFBPVHYtOTZONko2Y0k0Mkl6dlF5ZTM2V0J5LXl3R1d1MnRNNWV0Vi0xUlJNNjVfbFZzUzBUeGhrV3B1T2UwaklfcDlkSElTbUNOQkRYb1VCdUxWZmttRzdyUnUyWHFtRQ?oc=5",
+      "fecha": "2026-12-01T08:29:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "China Extends Visa-Free Entry for Korea, 48 Others to End-2028",
       "medio": "Seoul Economic Daily",
       "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZEd0NsdXdTMjJNS1h3dXE2dnVYU0daR1lkRnBZczVRcnlzLW9GN1pCaTVMZ1k5TVlJalhiYVhoWWVsZXAtcjZyOXJoTkhtWjdhVENyczN5T1gyNWc2SE9GWTE0SUJhZUE3QzdQOFV3VGhQbW8tTkc2OFNaQkhtQmVueWpCQUNYdWpsdzVnQ09RTWpiQkVZbUtRMHpCbHc?oc=5",
@@ -406,6 +623,13 @@
       "medio": "联合早报",
       "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUtObE1QcEtJV3ZCZHlEeGlTb2ZPS3Z3Z3k3bTY0RTRaekNHLW85Zm9OZ3gzZHU1RmZsSEN5N3o0T0dIUE83bWFqUmZDckxXQ2x1RkI5eGlWVXVCQklMdFdfbkxkVlg2SXBaajB5eVluSHJMZnJTaUlReDh2NFQySHo2c2g3Q1prek5lQlBFdnNNTWd3blQzVnRmbUE4azNFYUJfdVJPaS1ZNzBkaHc?oc=5",
       "fecha": "2026-12-01T08:01:28.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China extends 30-day visa-free entry for Canadians through 2028",
+      "medio": "Pax News",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXVrOFZtQTJaOFBLc2ppRHYza3hoU01iNzlKU3pxRU53ZVJwMUNNMjIycmpLNUh2NEg1LWJEQkR1REIzcC16U1hUNWNhdk5nOXlJUlU0Y0lER09LX3ZUNnhqMk5qRjQ2TFhISzNrVGlNbTZXb1J3VmR0QnRrR0M5UjlOb0ViMG9GM2FTUGFKUkwxblRWRzlaYmxsdGNpeVZ6bDVJdTZxMzdzczZfREo1ZTU0OC0?oc=5",
+      "fecha": "2026-12-01T08:00:00.000Z",
       "auto": true
     },
     {
@@ -826,230 +1050,6 @@
       "medio": "Ambito",
       "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeENxdHZ6emxDaVpmMkVNOVlPdEdPUjlvVy14V1VOVkNpNG1lTGk0bFIzVUpCOTVFS0pFdmgxYk1Ia1hDZDhyNE85ZGs3eTBzV3phT2pVYnZqdDJyR2lfQUFnczVRNFRmTnNSeldjTUlpdTBiMlhDb3ZQamRjU2NvQVFzekMzNFluT3N4WmlkT0JyNXE2VFNxUTh3aTh1ak1ocXJvOTBzVlVCNG5OdzV30gG0AUFVX3lxTE5aQ01uaTEwU2NUWVdzWkdGTENDQzFhdG1xM2wtWGY1SXZIcXhfRHhjNlZweEpqRWtROEFhTTlPMjVnRDJhMjJDeGt2UUVtdlBKRXBsZ1ctY2x0aXpmY01wX2dJV1NYMGRMUklVcWZDZEphdko0Tlhad19LSUlTVjhSa24wTm05WW9QVWhqblVEYm84NjQ0dDVnWmVKWFZ2Y3A5amN0WTM5X1duNXdzR1BkY2lvNA?oc=5",
       "fecha": "2026-11-28T03:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen, and the Asia-Pacific it points to",
-      "medio": "China Daily",
-      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6M1Z1QkJKQ052anNHdjQxTnRFZXgzTEFJb1JQT1Iya1JlM1dNR01iOFh1VnpJN2RzcHhYOWVaaFhmNjMwbUVzQmZSdDZIbzJwd3Y2TzRJSWNXWEJuY1NNbVpFYVowRGx3TmhpT3pObmNxcmpXeWZ0d3czV2tlZw?oc=5",
-      "fecha": "2026-11-28T02:17:43.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen: La paz de las potencias, la incertidumbre de las naciones",
-      "medio": "Diario Las Américas",
-      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUFJV052eU5yZ3puSi15ZFFkSDJPODJiXzdzNmp5ejVFOU15UklkX2hYMnZPS0Y1N3prYVhzWnM1ZTRWZWtXRDZ0WXByNy1Bd21HWmRaUzRnZHpGUHNuUkVCUWhHelc2aEUzX1doY3FYd0RtOVpFbldheVZIbXRVbTgxT3dKbEVmU0NmU2xRRGhuUjNEdGRGcDNQVWJQam43TEtpUWd2X2Q0OUNrNzdn0gG0AUFVX3lxTFBtNS02d0V1ZktiY1lJY3o4Qm9EWXhtOTU1Vl9CV0dSNXB3UzdwRTVZMS1LTnVOQkpwOWpVclJBUHpnbjBqZFlhMDQ5Q3gyYnNMMEwwMWxudkIwRXNLczBPaVduU0pac3Zha2c0RHFpLUtWTkNXSmg5QWVVVVl5YkFtVlpqNThSWDQ0Nlh4Rml6NGFsOHBvR21aYVpxRnFhelFNT0RsLUIwSlhNb096ckNySGlWMA?oc=5",
-      "fecha": "2026-11-27T21:20:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Export-banned NVIDIA B300 servers are reportedly selling in Shenzhen for up to $3.4 million, 5x their US price",
-      "medio": "TweakTown",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNb18teEhXNFAxVVRHN1c0bk5TMExqcFFLY2t4SUwzUmJvOTkwQ3JjT0lqYmhCb1FvWUtqM2d6ZlV0cC03MnBDT0FsZkZrSFcxcXhSWWQxX2ViRWQ4WHVXSVgzbzBGRUhVWXFnOVVuWWRFYUp5cVQtM1UtQmlLSUp2NHNpTHh3d3NPTjFhS1luOW80elFaNUFqWGdobXVza3JnSlZjYkRXcFNheWNlNnpNT0Q2TGEzc3Bibnl2SDV1VkFBRHBmX0w5OFloYnA4dDhGOWZqZ19Ja01tREhfbzdwZHZkSVhMTmMyWWhKZGtLUC1sS1k3VmNj?oc=5",
-      "fecha": "2026-11-27T18:32:01.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "APEC’s Shenzhen summit and the changing architecture of global trade",
-      "medio": "The Hindu",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRlg0NDJhdWVTQXdtM3FYVVlvTHRJbkREOGRjMzVUWHkwMGJCemNsSDd0a1J1QUlVbGF6Y1NuRnZQSXRtRkNYeXY0TUJzZkRYWVdQbXdmalYxcjR5NERLZUxLSUtQQXpxcmtaYmF2Y2NlYXctajFiWWdiaFRxZkQ1ZjkyN1N6dkFPSDk3OU9rczlHb296N05KRTRFTGRyUGdCSlpILUotbTAyajNlajBEc01pUm52OEhNdGg1RE5xY2YxOUFn0gHLAUFVX3lxTE0wTlBMX3ZxQkJFRzlIbHo5TlpSaWpCZkpmeFBsb09tOHg4b2l4MkZPYnRudXFKaFVGa2laYmZmSWJ2SEo4blY4bGhTa2pibktrMFJndXVIX043bk9HRGpiVVVkNGZiUEhlVG5lbTRha0xBQWZqQ0RTUXptaVR5STYydkdTRkozX1lTRGVCem9wUUR6TFVrS0pQSDVZZnpON3RXWm1kT2I0TzhaMjdQRGRlcHJWTm80RWpNRmFGZVZjdHNON0l2eTBwaTBZ?oc=5",
-      "fecha": "2026-11-27T18:31:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen Xunce Technology Co To Repurchase H Shares For Up To HK$500 Million Within Six Months",
-      "medio": "TradingView",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVF1M1FMOUt6dmRoNTROLWs0akNBZE52dlI4RktYODhmSWlqTU10eE5lYlYyXzNFN1NSOHpSeHZJamxOdWF1WWRtQk1FT3JIdHljNmdQd0hWdkRZa1kyMExkOFQ3SGd5cmcyaW55M0JvU2pEcU9Ha0p3WHUyNnY4N01ZQllQWjNZTl9lYm43eE5ySjY0cXNzdGY2dkNEWHBBbXJ3Sk54NXBZcVNlZE1XMm1tcVFtd3JDa2dsZHExM2pESF9HM3JjMFh3eV8zNmYzWW9yOXA2ZEhXaXZXVmxFRlBpUXVITTZpb2pPUzVpYTdKc09XMkFr?oc=5",
-      "fecha": "2026-11-27T17:39:45.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "US entrepreneurs flocking to Shenzhen does not mean Silicon Valley has 'lost': Global Times editorial",
-      "medio": "Global Times",
-      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mX3pIc0tlVXNLc3dGQzNCM2VMd2NudFlLeGtjdU90dzVDbXlfRkZ1bXFiZllFb2h4dDJLMFJmUmhqMXpKNzhlRXVyZy1KazFndEFUYzF5Nk03UHA3Z0Jydm5n?oc=5",
-      "fecha": "2026-11-27T15:44:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Huaqiangbei Vendors in Shenzhen Quote CNY 20 Million for B300 Servers; US Reporter Criticized for \"Sting That Backfired\" After Failing to Inspect Goods",
-      "medio": "BigGo Finance",
-      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5bjhBQWVWWXh2aEhXVUR4R0t6Rm5mV0JoOGo2WTJWSEpXaFRfX2d2LWJham1DeU9UVnNabjlCSjV4Z2tCc0ZQUFExZVViZXlIQVA2c3E1cnVRaEVEblFwSlpELTdUcFRDZjRpZ21XNmxNLU81MkE?oc=5",
-      "fecha": "2026-11-27T15:25:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Huaqiangbei: The global AI hardware hub_Videos-Shenzhen Government Online",
-      "medio": "深圳政府在线",
-      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBZE14Nk9iQkUxNTIzRmZHYkNWZDMxa2Q5cDZPVC1PVmxPRGV0cEFHMWpnMHJ2bW5COF9YSWJTaDZQTnhEOUpWai1rMHJvRUpkdUNfUURSUkItSlRvVlhmTXFMWEFBQXg5aXk1Z2Z6Mk1xUFl2RDBDTEZiWng?oc=5",
-      "fecha": "2026-11-27T15:11:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen Creality 3D Technology Says Vice Chairman Buys 273,000 H Shares Of Co",
-      "medio": "TradingView",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUlRPMVBfVmxoUTJFb2ZxencyZHh2cGFicVF4SURxZ1ZFSWluVkNFTzBvUUlzX3Uwb203WV9lZEJsbDFWMklYdTNyN1hhNmNkZkM4NERhT3YxbXZwZTJoZmxUd3U4Z01EME56Y19RWkJKa0xlc1ZtMklDSXVsUHo2bWpTNk9URS11aVZhcTdKNXczSmtXR0pxdFBDT3ZXTWIwNFZXV1QyLXZ3RXN4dVg5anRySGM2SUpFdTJYX3ozVl8xd3daVFNHUFBSRi0yakp3OXRQOVJxOWFZdUhDTWJmblJ3?oc=5",
-      "fecha": "2026-11-27T15:10:15.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Jabari Parker Set To Sign With Shenzhen In China",
-      "medio": "RealGM",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORldmQ2tlWkVhU1F1MVVHTnFBUFNxWEJaclJxMVZQVmkwaWdOOFBvbXFrLTRld0ZDUDVxZGVOX2Q5MzNSM1UtSExTOFppekpDcFlqWnd4d3N1bVlZblVFclZoamZuanRtR2I3MGN6enp0dnV6b1U2VUFubWlFTTJMcXdkaVBuOEdUZzNVeEFlaEpaN2x5eFJ4bA?oc=5",
-      "fecha": "2026-11-27T14:28:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Lasting aroma at Shenzhen APEC banquet offers a glimpse into China’s Cantonese culinary traditions",
-      "medio": "Global Times",
-      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rWm9JSUxEVWdKclB1THNyQTJ0bC1JbTBudU5YVFp1XzA0S3FFempuUmJ2amQ4SjYyVEl5NTJFYTMtR1JOMm1WSm51VkFZYTNoLVc4Xy03LXBweDNyWWc2QS1n?oc=5",
-      "fecha": "2026-11-27T13:52:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "De Shenzhen a Nueva York, la primera prueba de la reforma de la ONU",
-      "medio": "Forbes México",
-      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0U5a3A1OUNTekFBcWpZZnhkQWVETUNGWk1yT1NNR19zOHo0dEJhZmhxV2pzMkMxU2VkY0lfNjlYZk5XbHdkMjMxcE1ZRUlER0lZZ1JTX052RFA5QTc2TEpkakhtY2R3ZjV4ZmxXWG5WNVNRUGVaRlAyR050N3ZPVzFDX1dFNXBNbHplV2Z2ZzRuYWs?oc=5",
-      "fecha": "2026-11-27T13:37:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen APEC meeting leaves lasting mark on advancing regional cooperation, experts say",
-      "medio": "China Daily",
-      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEWXZfTTZYelR6S3hCM1RUT0hFZjcxRDRyR0w2Z1poa0laa2E3cWxOZmdEMjVldjJYcmhjaFlsaU1SSUpSSzRTQlF0NjRCZk4xNGZJZHRCYzNGTi1MM21xbnRHU3pfNkNMN1AzVFlOX0x4Y2gxNjZmSTV3eGp2Zw?oc=5",
-      "fecha": "2026-11-27T12:59:11.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Bao’an: Shenzhen’s Gateway to the World",
-      "medio": "Macau Business",
-      "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zcEpmd1lyNVpJYWJDV1hMaDdOc2w3ZFN6ck9Fck9jS1kyTWFIV2prZ04yRVZRbDJKZW1ma1ktVUlVT1BBczFOU3VranVNREVwREdSdm9jUXFMb1prbXVUY01lZXlIS2paR1dicm1VRTA?oc=5",
-      "fecha": "2026-11-27T11:56:43.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "The Shenzhen Summit: Where Does That Leave Latin America?",
-      "medio": "Connectas",
-      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRDVNUkIzZ2NzVFlyeTlZczVWVU9KaEIxY01jU011OURwU0xGcDhRbGJ4akhkSU95ZGNtWXVNNExwY2JnMWp5Y2RpTnJRZlAyMlJYRXdaV3ZNMUhsUFZ5S3FDQV9XX21WTFEyakZtWlFjTDI0bWd5aGxHdm9icnhyY2FIUmJ0SDAtc1E?oc=5",
-      "fecha": "2026-11-27T11:08:24.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen vendors quote $3M+ for banned Nvidia B300 servers, Post finds",
-      "medio": "MLQ.ai",
-      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXVzOGtOTzAyV1B1UVJkWHYwYmllSzF0T2F6QWtiY1VFbXdOdU02TkdFTVhNOGdiTC1oYnR2aFlyZFpQUWhjczRMcDEzR0RPVnd3VHNXWWNhWHdHWWd0UXZ4Q2J4VWZVdFNGWmtZYlRqQndKNl92ZE4yQy1DT3JuLWRFUjFjUzFFTDltdlhUd2NQZw?oc=5",
-      "fecha": "2026-11-27T10:09:46.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "SHENZHEN: EL DIRECTORIO DE TRES Y EL FUNERAL DE LA ONU",
-      "medio": "La Abeja",
-      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVl9xTEJyNlNXVG5vd09ic1NITEQ5ZlVUcVBaT05JOE4wb3QtVEFSUnVxcDZoeUZFVEtQY2thWllwdl9yYmg5ek9KbzNXSVFzNmo3OEs4bDVadnJrUGpsS0VsMkQ2VTV0d3M0bVJzYmJxZXZCNXExU0ZkWXVoQUZSZ3F4Yw?oc=5",
-      "fecha": "2026-11-27T10:02:06.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El trío de Shenzhen por Vladdo",
-      "medio": "CAMBIO Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MVFZLRENoQlUzb3VCSTJmR2lYTVR1MXhVbmhzTVcwOWVjUW9OVjhYZVVJWTZ5VlhfQTdBdlZ5cHREQlBad09RdllMTkdYcGI2N0hDQzFnTURzSFZsVEE0TFpYRmhfdXM1cUE?oc=5",
-      "fecha": "2026-11-27T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Yalta y Shenzhen: una analogía que acomoda a Rusia",
-      "medio": "El Líbero",
-      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbGhFa2YwZkN3ZHI3bUlCRS05UHUzdkpwUTlVMkpZN21TLVNIYjZVRUdjbGRrQTdZZnhva3dpNlZ1OEI3WmF0S3VKdUVJcmlQSVItSlFaVnJsd3J6S0RwTWtpT3hvMmo3Z2RXdmVGS01LaFpMQ2U0dXh2eVdveEw2cDlBSDI?oc=5",
-      "fecha": "2026-11-27T07:25:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "How Chinese tech firms can leverage Qianhai and Hong Kong’s advantages to achieve growth",
-      "medio": "South China Morning Post",
-      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOV2dBeEVCSlBmTnlWeW9qbXBoTEJ3anFhSnZUa3FrUy1IaHdxRHlpQ2JiMTgzNGNkdTZPcUF5YVRCeFJLQ0dkM1I5c1dTaGFEdlhfclU3M3o0VU5LODNpTDFKTzRhMWZobmpYaUxBcEFIcFhUTF9MazJXZnBFZkhYVUtTdzdBTExiUmJ5bTNiVFBZRWpyQklXNFhLM0RfTFBTXzh6aFdJTFdTRXRGajVJTWt0WVdqNDJ4S0xwQmhORXc0WDJQQUxRUExsSDk0c3pvdUdsUFYtWVdnczJZSmQxclg3SEp2UGtaVTlIYk16a3g1Sk1Ib3RVaFhlZ1pZcUk?oc=5",
-      "fecha": "2026-11-27T07:00:13.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Nvidia B300 still sold in Shenzhen despite U.S. curbs, at more than 5 times U.S. price",
-      "medio": "디지털투데이",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSlcxQUlkSzdkU3lPT21TdG1OVEt1X2daYlZfR3BUeV9pWXg5SUttZVR5b19oNUZfc0FnVFcydkNCWTNxWVQ2M3dodnBRMXVQZV9QY010cnhVLXEtOWNzcko0eVF2bzlzQUFlMjZ4VjEyRFNNTzJhMHM5WURRWGRlSDF5WjNDWnBNNHV4VjA1S24tdHVvbjNCWFdIM3dYWE9tYUt2LTJkVHR0bjJyT0xOWFB0aXlnWnRHejdHcVNaSVB3a1E?oc=5",
-      "fecha": "2026-11-27T05:14:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "What Did Xi Jinping Get From the Shenzhen Summit?",
-      "medio": "Asociación Almendrón",
-      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdmF3SHZ4UVJUaVhyNFhRUm9kQjNpMVZnYjFEWnRFLV9NVGNwTlZOclV6MFZXREpvamZKa0ZOUVlGMEt2YS14c1Y2WTZGd1Z0RThDb3lJbDlDZ2pvWURwU0NyN3ZxR1p6d1JxNS1PaUtJMl9pN3Y0WThua0Ntd0hQU2dqMG1maUhTRC0w?oc=5",
-      "fecha": "2026-11-27T05:10:35.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Why Shenzhen’s Huaqiangbei electronics hub is attracting more foreign visitors",
-      "medio": "South China Morning Post",
-      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUdwX2JfdGxpcjItX194TElwckJPZ0UzVzlkQjFUcGw4b193UzhpTWJ2MUU1NjVyWGpPQVVFMUF0MGc4N0t0eEJLeWg5azMwVDE4WV8zWFZVQnJBSHV3dUhINWZJcGZRR19TT1FvRG91NjN3TFQtNUlWcnVWT0RmeUp6empHcnliRzlSeWNTMFR2ZGxsczkyOXJoMllva2JZLWVOa05ISDZaRzktUldhYUNUMm5pWDBGRlNyRGhMLWwxOGl0VlVNXzBFX1pTQkc2d2UtX3BR0gHWAUFVX3lxTE5BNzZuVkV6SWVoRFppM1pMSWVqUVFYRkNpYVd6MFdnYTNqemJyQjltclVoMTJiUkdldzRneUZ1X2JhU1JOSnZxOVRQS2VHc1VsZTBzaTg0RnpaSUhSa3EyWUdKRnZjSV9oZDB3azlQb0FhWXM0QXZKM1Vtai1mcHgxdnVLbDZWQlJMVzhpRTlybWl6NWZJQUtJYmYwQlptd19xeXFzT0VGckhMekFQdU5GUnZjdDlnRUtTZEpjWVdpbHBnUnNmWXppdFJPVFFHTi1JWkRpaUE?oc=5",
-      "fecha": "2026-11-27T03:30:10.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Deep dive: From humanoids to eVTOLs, what the 2026 China Hi-Tech Fair in Shenzhen says about Chinese tech",
-      "medio": "CEO Economy",
-      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWczOVZSZGtONFVZLU1mdG5kNElueHRqRVFXT2JiOXFiOGNPMWllYXpyaUtlOUt2YzA1ZUJqUDc4ZVc2V2NnTEZjczVsZEFBWm5BamxNci10SHRpaENxS3drZE9rY2JSX0ZEUkZCcDVlY0hCZkM4YVVSWXdwTWQtZVE3V1A?oc=5",
-      "fecha": "2026-11-27T03:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Implications Of Shenzhen Summit",
-      "medio": "The Rising Nepal",
-      "enlace": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ybjQzZ29JMTM2cmx2VGZud0pIdHZCNDNIT21Pb1ZPOVd5blNCTHNTS3F0Y01VbThzLUtwQXRhMm9jUVRFRmJzaFlROEVqZ25U?oc=5",
-      "fecha": "2026-11-27T02:07:34.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "28th China Hi-Tech Fair kicks off in Shenzhen",
-      "medio": "Global Times",
-      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PMFhhQ0h0djE2VElfMmhydzFLNXJNTldwT1c1aFpYZnhQaTNmU3F5NHRoejMwT09qSDNVRWtvRWU4bGhqc2tNNWhiQ0tPSUQ2VWtKVmFwTHZtNHpySVVFTHFn?oc=5",
-      "fecha": "2026-11-27T01:44:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "La 28 Feria de Alta Tecnología de China comienza en Shenzhen",
-      "medio": "新华网",
-      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hSEZTU1VuM0VnNmFXR2FOYmRLTERIWG1WQTY4ZTBSMFhYSjFPYWV6ZTlaS3dkajZudjBxOEtzdWhSSWtEd3lKbFpXYXdEQjdLWjZsb01Ic0JNQk5FUUpTSU8tbWNLbEhrLXZvRHRCT2xlQXVzVjBkekNUbWs?oc=5",
-      "fecha": "2026-11-26T23:57:05.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen Energy Transport books newbuilding to replace 1990s-built bulker",
-      "medio": "TradeWinds News",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHNmWjhPdzRzOVJwMTBaRDNkb0p0bXJFaGxKZVE5LW1uTVJTZ0lYQ3lZMy1SYkJkUWQzUERfUGd0MzRNVGgycVFudFFQRm4wR2dMNHMybWlGeGxzdmlMM3ZfY24zSU53TW5RaFQ5cmdsd1ZBWUFuNGR1ZWs0aFVDNGZHbHdWRFVydnRxNnV2TV9EbnJ2bnE3QW5WTVlHUEUxSjlTNUhFX085cmNlZWNBRF8ybVpMbkJMaWxOUDQ5WFdIQQ?oc=5",
-      "fecha": "2026-11-26T21:39:31.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Trump sale al paso de las críticas de complicidad con Putin durante la cumbre de Shenzhen e insiste en que defiende a Europa",
-      "medio": "El Periódico",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLTZjMkxZdWxtX0w3Q0wxN1h4TS1uN1ZZWGhDVnVsTVlPc3pFNzN0ZHNKTzlJOFhUWFp0Z2E1d3pKZFd5Ukt6R05PeUVsTGd6SldZWi1OQzYyMnNDaENtMXJmNWJaaTdTRVF6ZFNjWDVHcG9EY2tpN0d6MHRLRkxnM0VrQmhWTTlYRjJoV0phVUc5ZG9KVzREejN6TG9jWXlZZWfSAaIBQVVfeXFMT2tTNTVFaDlibzJuM1lfakNLQ2FBQWREX05la2tGZG5UYkc5UUc4aTk5YU9IMHg5Q2ZXT3lPeGlOZ2taR3d3bWNmT0xkN3BpTEUwcWZ5Wnp0bG90R0YxdFZrbWpNRmNwOEYzb0JhSTBIWWotbFAzWkJPbWVIVGNIbnpBOWRuQ2tMTk84amk2cTN0TVNnNlVqTHFaSUJvb01HV2hn?oc=5",
-      "fecha": "2026-11-26T17:49:01.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "China’s nuclear arsenal and the Shenzhen Declaration",
-      "medio": "AsiaNews",
-      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQl9xY213OUpCdFBwZjBxdzdIQnZoazNVUVNVQ0daZy00dEY5SFIybS1Qb3pzQjRDM1F5VnAzU2dhbXZQUHEwZDVNRE5nVzF4SFk2aHAtVExNN1dnRDhsbDh5aVhjX3dNOVVJUUlISUc4T043dDV3V2pFR240UGJoeFhfeUlYUjdacExhbzJsek5wUXhEaVQ5OHFpbw?oc=5",
-      "fecha": "2026-11-26T17:38:14.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El arsenal nuclear chino y la declaración de Shenzhen",
-      "medio": "AsiaNews",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb1BRenFjbEREbG1iVE1wMjNzQ3dMdDZDMDY5RmRleDEzUjE4ZmtTWnBIZ0ZQNm5BRHdjR21KM3NvalJOOGtONHBOQVVVZG1SY0s5TGpPRjVQR3F1Y3QybTA1RzF6MC1qSjRVWG9ZeGhFYm5xUUFUMEhfOW93RlhTUk5oZHR2d1I3ckxXbkVjdXlaM0ZjaEdKUEtmYVpwOENLMXc?oc=5",
-      "fecha": "2026-11-26T16:09:19.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El ministro de Comercio Exterior y Turismo del Perú visita en Shenzhen la sede global de HONOR, patrocinador oficial de APEC China 2026",
-      "medio": "Business Empresarial",
-      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOeHZwTTNyU0RfWG1mQ3lNeHF2Zmo5MjJ3RlJZdGFMUXBHdFhWZlVyUTNQQzRILU13aTJvR3FuRE9BNlg4Qm80S05YdC1wZUltcllFQkJ2RVNhUFBFR1RSaEhTLVhWQzJTa1NLZmh1UDRVbURVckRwVjVWZVlIZnZpNzNXcHdqckNrN1pZQm5kSHg4TmJobkMyQ1h5Rnk1MkdTclR3NkM3blFfTl9JN09hc1F1VHhYRU1OQ3Q5ZDZkaWcwNDlFX0VBOUtWakxXdWZvN3l1MXNyTnZGWEFwOUZncWVzZ0x0ZXNXdFNQc2NkVFh2QndabWx4UFk3Z3cxNWlVVWNyMQ?oc=5",
-      "fecha": "2026-11-26T13:36:51.000Z",
       "auto": true
     }
   ]
