@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-04T18:56:55.509Z",
-  "actualizado": "2026-12-04T18:56:55.509Z",
+  "revisado": "2026-12-05T01:43:18.101Z",
+  "actualizado": "2026-12-05T01:43:18.101Z",
   "noticias": [
     {
       "titulo": "La cumbre de Shenzhen y la pulseada por la gobernanza de la IA",
@@ -105,6 +105,13 @@
       "medio": "Xinhua",
       "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45a1ZxUlp5Y0dOeDRGTUpKbkpnb1N2WjNwV2Q1Vm8zYkNwandCYzB4eUptSWNKdXE3LVNHU1hsNzQ5TjJYSnFtRERncVQ5MGlGaTlVNE92aF9OZ1oxYWNiNU1hLTA4Tk56MGFZb015b1RvdEE1eFdjU0hNTUE?oc=5",
       "fecha": "2026-12-04T06:50:32.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China extends visa-free entry for 49 countries until the end of 2028",
+      "medio": "Aviation.Direct",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQkVoNy1qZWpIcE93TFlTcGVLTVNiNnFQQUY5SmxDX0lBUGduSV9IMG1qaFllSXdjcnIxNm5BSjQ3SFVXMlZHU1JiY18zRGVNRnZrbzRTYmZzbnpKS2ZTankxaWhfUEhfTmtHekp6ZFc4Sm11WkRQNllYRklhdnhfVElIRkVQcnJTUWJxNDhsM29fNEVrRldGVg?oc=5",
+      "fecha": "2026-12-04T05:52:37.000Z",
       "auto": true
     },
     {
@@ -927,6 +934,13 @@
       "auto": true
     },
     {
+      "titulo": "China Extends Visa-Free Entry for Japanese and Other Nationals Through 2028",
+      "medio": "TRAICY Global",
+      "enlace": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yZEFCeS1qTm1BaXllMndGYno1d0V1VGY3Z0FReXo1SFVBcThKaWdwd2ZFbUstY0VseEl2WlhDVGQ4Q1kzRGtGSEQ0NjUzY3dCMlhidA?oc=5",
+      "fecha": "2026-12-01T15:13:08.000Z",
+      "auto": true
+    },
+    {
       "titulo": "China Extends Visa-Free Policy for Japan amid Tensions",
       "medio": "Tempo.co English",
       "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd3kzUWZLd0x6OUI2UXNlRzdKUkduWkx2MHM1RHE1RjZBTDZobzZ6VEpZMXdRaDJqZ0wwc2xkLVdxQV9jei1JXy02R002bFN3R21Ndy1oaC16NHUtMHZxQ2Q3dzZTUlJKLXQ2ZlQ1R3lXY2F5TXRKUmVuZTZCTldYUFhkRlhuXzBEaGR5aVZQUUs?oc=5",
@@ -1036,20 +1050,6 @@
       "medio": "Travel Weekly - Home",
       "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYWliR1F6a1VhTFJpbkN5TjktajZTU2lBRG5KTGlpRkRudl9xV3JHZHdlQmtpRlZZanBCOTBZbjQzXzRsNDJSWmFsRXZGMUJCUEdRbGpYbTg1S1hYb0lrbWxxY1pmWlV0LWdqNlQ1eTBaZDh1QUotNjVlamNLRjFMSUtHX216b2FrcVI2OEg4RHdIN1lrZ3g5NW9SMGxSZw?oc=5",
       "fecha": "2026-12-01T11:57:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "China gives its 49-country visa waiver two more years",
-      "medio": "Digg",
-      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BQnNkWE14dEJrYjJzRGFhWTJZVEtuZUZOb2QwMzBkejlxdWtDYXdKMHdFY1YwR3ZGUmh2Q21jX3otZ1BoU2FlZHRMNVNucEJ4Rnc?oc=5",
-      "fecha": "2026-12-01T11:55:53.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "China extends visa-free policy for 49 nations by two more years",
-      "medio": "Daily Observer",
-      "enlace": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NLXg5cTB2dXJuYVc5QXY0MHVJUVU3VTBhZW0wRzNaZjR4ZXV3U1F5cDg0a3g1YV9qaEhoZWNvdGJoQl9VTXFiUzB3?oc=5",
-      "fecha": "2026-12-01T11:43:28.000Z",
       "auto": true
     }
   ]
