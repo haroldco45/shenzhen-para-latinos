@@ -1,7 +1,14 @@
 {
-  "revisado": "2026-12-05T18:55:06.645Z",
-  "actualizado": "2026-12-05T18:55:06.645Z",
+  "revisado": "2026-12-06T00:54:31.964Z",
+  "actualizado": "2026-12-06T00:54:31.964Z",
   "noticias": [
+    {
+      "titulo": "China Extends Its 30-Day Visa Waiver for 49 Countries Through 2028",
+      "medio": "deeparrival.com",
+      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzRyVlludUlWQngwamdNNGRJcHdqQXI5Y1lqVjQ5VzZkeXN4WFMzR1ROR1NvLU8zOXd5Xy1mUGREN3R1UUV5dkJSWk5tSGJKVFNrNFQtUC1qLW5md3B2YzFpZWVBM2FLUmRQSUZmd2otNnczbmNtOFJMZ0JvUmJtajJoU3h6SEFiYWFnZENsVFNTY016d3lMdmtn?oc=5",
+      "fecha": "2026-12-05T18:51:39.000Z",
+      "auto": true
+    },
     {
       "titulo": "Visa-Free Entry to China for Saudis Extended Until End of 2028",
       "medio": "CairoScene",
@@ -21,6 +28,20 @@
       "medio": "TradingView",
       "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWmhjQTE0d0VocUYybWFKdWVaUTBNMFo3S3VMSGFkclBycGYxSGZxSEtPX0hkeVlpMTZabHdnbGRBS3lxaGxpNklMVFhVM0FqdWNmTVRLN3ZmUmNndzlCbzNUZUVZZ3I5cG8wZmlVOEtmQ1JtMXQtTTBzcnRTdWhtb283N3NOWlJETG92U2o0SW5MamY4RDNEclpJYTJwWGFtZ2FBcDhQTQ?oc=5",
       "fecha": "2026-12-05T01:40:37.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Conferencia Global de Promoción de Inversiones de Shenzhen 2026",
+      "medio": "Xinhua Español",
+      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYzhBbGpXbzBUVUZ5TzV6QjZXMEhEUkVPaXhRcmllLTlfV3k4NXh1TUlwSHlHMUtzVTV6OWdHT2NjUFVramxLX1JGNFd4VTAxWkxLQ25WVnNmd1RBSVNUZ2VQVlRmbFQwRTBWZkZMcThlVDRiZW9fODBTT1d0amZFMHJTZkQ?oc=5",
+      "fecha": "2026-12-05T00:49:22.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Ingresos netos de Shenzhen HFC Co., Ltd. Class A – SZSE:301716",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFhhVlp6N3dWbS1MRjBOT2pIYzVUOW9mck9NSTVweEV1dFFQWEoyaGo3MnpDX3YxZE1vSENoRk9yWVFxMHd0RDBTdlNiZFkyaWRTV3NvRF82d0dFR3VrdlZYekNxQWdiTVlxMHIxRllLSUh5b2stLXVtdjRwdUJFUTVsN0RBeWdsd2ZVWHFEVQ?oc=5",
+      "fecha": "2026-12-04T22:02:45.000Z",
       "auto": true
     },
     {
@@ -63,6 +84,13 @@
       "medio": "BigGo Finance",
       "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxZnlmUnp5MmZNdERlaXhqYnRWa1N4d3UzVlNJWmtHNFFGbTl0Si0wNkY1VU9vWUNkaE9OcnQxMi1zcEdNLWJENU9BcUtEbW5vVUZvQ2pZbUwzMmxWdE1WVkVHM0JSMDh1MWdpZE1UeFZVODh5Tnc?oc=5",
       "fecha": "2026-12-04T13:05:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China Extends 30-Day Visa-Free Policy Until 2028: Countries That Qualify",
+      "medio": "Outlook Traveller",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0NWUkRMcTRQVWRaTDVBdVpxZWxFOTg3TG01Yk81aUtQR2lLZ2tVYUt1ZmRVTzd2NEFKSU5wX0NTSWlpb2Z2OUpudUVRVmNlNVdBMDllTEhCeVp4bl8zSGJrOURVaEowRWJFWFk3Ukl1cUNBalM3M2ZkWlE4c292SVFEXzNmWVR5MnlGaEtVRG1mU3pnZkhnb1l6WThLMUg4S1hESGdUOU0xbndf?oc=5",
+      "fecha": "2026-12-04T12:30:00.000Z",
       "auto": true
     },
     {
@@ -1022,34 +1050,6 @@
       "medio": "TVB",
       "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd05Ebng1TUt0VkJMYVZNVUFndUNrc0ZHZVpSM2FENncwYzBTWk9lc1BvQ1JOakZNYWdycGtXSFFONEx0YkhMZTJ5RmV1VXloMTlFYW9RNmp1cXIwQnVvVkNzNWhmazBpNEI0OTV3SGdCUG1OSDRmcC1mZUQyaktON3RINHBJeXdP?oc=5",
       "fecha": "2026-12-01T13:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "China Extends 30-Day Visa-Free Entry Policy Until the End of 2028",
-      "medio": "SmartShanghai",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3l0bHlsem11RmhjOXlKX3BOTnlDTi1Uc2hFSFJ0UWZHUGN2bFhnRGt5WXRjZWpHZklSMTVUMHBONmN3X1FKRlhIdHhQRzY5TkM0eGZNblhaa1ZoVmpqQmtGcm5XUm9FdEpldVNoZjFVcmtyVFpCSnVKM1FZay01dGc2RmxrSncyVTNqTWtEbGVOeHdKY0w4d3JtREV3eERvNHppX09LUXlnZ3RudFRrUlJReFFMbVktZ0E?oc=5",
-      "fecha": "2026-12-01T12:58:45.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "TVB opens Qianhai headquarters in Shenzhen, targets Greater Bay Area viewers",
-      "medio": "China Labour Bulletin",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUjktbUVYcmg0ZDg0WUZaeXJGaVVNcW1WQ3FxaGstREpaWUUzTjJPeGRBVFJIdk1ndzZYcG5jRERLYTFGRmRLc1J6RFF1d1JicFBGRm5BS25EWjJJWjhhRWpuYU52d0haajZ6ZmNkNVFCejNGd19qY2xfUnh5RmNvR1o5NjVSbVpqRm5CUTBrM3BldXZGVTAxR2pHU1l4aEU?oc=5",
-      "fecha": "2026-12-01T12:53:24.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "TVB opens Qianhai headquarters in Shenzhen",
-      "medio": "The Standard (HK)",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzhkZ2tVU0dTTkpaVGtQaUsweml3Vk83V0RtR3IwRjIySTZyNVVHd3NzMnlXZU5Nem1YakFvR3k5SWN2cEVqZm5WdVFFLXByN1hGMjhRc1RsZ04zSWlDcC01d0FYN1didGJLdmxWRjQyVU83LXJWU3JMMkVvcUE3TmNEY2NTZnpZX2VRczh6WUxhckNhcC1xbw?oc=5",
-      "fecha": "2026-12-01T12:53:24.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Why is Shenzhen Dobot stock declining today?",
-      "medio": "Investing.com",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVdhbnVkQWcwanVIeGhMZkFJLTNUZ3gtWU95RnB5N0owUmZoUzNiYlZvOUh6UUFPcXB2TGVPY0lqVnlndUZ2ejZlZzlBTkZUYUhNLUltcHA2Z3hUMFJSdzI3Qkd0eG9QQXFsQk9DOFpxOFhvVWhCVjRocjZud3otSmQtcjJxRHVxcE94cG91SFdKeDNNaU5MTlZvWE5oY2ZVMDdjdlZPRGk?oc=5",
-      "fecha": "2026-12-01T12:51:45.000Z",
       "auto": true
     }
   ]
