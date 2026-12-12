@@ -1,6 +1,15 @@
 {
-  "revisado": "2026-12-11T17:59:15.412Z",
+  "revisado": "2026-12-12T09:25:05.144Z",
   "videos": [
+    {
+      "id": "6jgGUMiENjA",
+      "titulo": "Una mirada al interior de Shenzhen, el \"Silicon Valley\" de China",
+      "canal": "TODAY",
+      "hace": "hace 3 sem.",
+      "duracion": "3:06",
+      "tema": "Shenzhen",
+      "visto": "2026-12-12T09:25:01.257Z"
+    },
     {
       "id": "Q9JKqsWfeuQ",
       "titulo": "Top 10 Best Things to do in Shenzhen, China [Shenzhen Travel Guide 2026]",
@@ -8,16 +17,7 @@
       "hace": "hace 1 m",
       "duracion": "8:33",
       "tema": "Shenzhen",
-      "visto": "2026-12-11T17:59:10.951Z"
-    },
-    {
-      "id": "1iEJiWrfYlM",
-      "titulo": "Descubre la CAPITAL TECNOLÓGICA de China y su IMPRESIONANTE horizonte urbano – Explora SHENZHEN",
-      "canal": "ChinaVista",
-      "hace": "hace 3 sem.",
-      "duracion": "3:34:13",
-      "tema": "Shenzhen",
-      "visto": "2026-12-11T17:59:10.951Z"
+      "visto": "2026-12-12T09:25:01.257Z"
     },
     {
       "id": "1iFGAGWDIps",
@@ -26,25 +26,25 @@
       "hace": "hace 8 m",
       "duracion": "23:02",
       "tema": "Shenzhen",
-      "visto": "2026-12-11T17:59:10.951Z"
+      "visto": "2026-12-12T09:25:01.257Z"
     },
     {
-      "id": "IuVr8hqWG0o",
-      "titulo": "Me fui de Estados Unidos a Shenzhen, China: esto es lo que me costó.",
-      "canal": "CNBC Make It",
-      "hace": "hace 7 m",
-      "duracion": "11:04",
-      "tema": "Shenzhen",
-      "visto": "2026-12-11T17:59:10.951Z"
-    },
-    {
-      "id": "6jgGUMiENjA",
-      "titulo": "Una mirada al interior de Shenzhen, el \"Silicon Valley\" de China",
-      "canal": "TODAY",
+      "id": "1iEJiWrfYlM",
+      "titulo": "Descubre la CAPITAL TECNOLÓGICA de China y su IMPRESIONANTE horizonte urbano – Explora SHENZHEN",
+      "canal": "ChinaVista",
       "hace": "hace 3 sem.",
-      "duracion": "3:06",
+      "duracion": "3:34:13",
       "tema": "Shenzhen",
-      "visto": "2026-12-11T17:59:10.951Z"
+      "visto": "2026-12-12T09:25:01.257Z"
+    },
+    {
+      "id": "c4E1yuds-HM",
+      "titulo": "Shenzhen: Inside ‘China’s Silicon Valley’ • FRANCE 24 English",
+      "canal": "FRANCE 24 English",
+      "hace": "hace 3 sem.",
+      "duracion": "1:53",
+      "tema": "Shenzhen",
+      "visto": "2026-12-12T09:25:01.257Z"
     },
     {
       "id": "_pZ9xXY9JjE",
@@ -53,16 +53,25 @@
       "hace": "hace 2 sem.",
       "duracion": "27:45",
       "tema": "Shenzhen",
-      "visto": "2026-12-11T17:59:10.951Z"
+      "visto": "2026-12-12T09:25:01.257Z"
     },
     {
-      "id": "MGRs9MiiskQ",
-      "titulo": "Visité la CIUDAD más FUTURISTA del MUNDO 🇨🇳 Shenzhen China",
-      "canal": "Tío Frank",
+      "id": "stRIywlw1N0",
+      "titulo": "Nadie quiere a las mujeres sobrantes. Lloran desesperadas. Shenzhen se convierte en la ciudad de ...",
+      "canal": "China Deep Dive",
       "hace": "hace 1 a",
-      "duracion": "38:07",
-      "tema": "Shenzhen China vlog español",
-      "visto": "2026-12-11T17:59:11.747Z"
+      "duracion": "15:55",
+      "tema": "Shenzhen",
+      "visto": "2026-12-12T09:25:01.257Z"
+    },
+    {
+      "id": "IuVr8hqWG0o",
+      "titulo": "Me fui de Estados Unidos a Shenzhen, China: esto es lo que me costó.",
+      "canal": "CNBC Make It",
+      "hace": "hace 7 m",
+      "duracion": "11:04",
+      "tema": "Shenzhen",
+      "visto": "2026-12-12T09:25:01.257Z"
     },
     {
       "id": "_RyDfU-wCk4",
@@ -71,7 +80,7 @@
       "hace": "hace 1 a",
       "duracion": "23:28",
       "tema": "Shenzhen China vlog español",
-      "visto": "2026-12-11T17:59:11.747Z"
+      "visto": "2026-12-12T09:25:01.959Z"
     },
     {
       "id": "sYQm_O3Vycg",
@@ -80,7 +89,16 @@
       "hace": "hace 6 m",
       "duracion": "27:33",
       "tema": "Shenzhen China vlog español",
-      "visto": "2026-12-11T17:59:11.747Z"
+      "visto": "2026-12-12T09:25:01.959Z"
+    },
+    {
+      "id": "MGRs9MiiskQ",
+      "titulo": "Visité la CIUDAD más FUTURISTA del MUNDO 🇨🇳 Shenzhen China",
+      "canal": "Tío Frank",
+      "hace": "hace 1 a",
+      "duracion": "38:07",
+      "tema": "Shenzhen China vlog español",
+      "visto": "2026-12-12T09:25:01.959Z"
     },
     {
       "id": "ID5EHg0nUmI",
@@ -89,7 +107,7 @@
       "hace": "hace 1 a",
       "duracion": "33:40",
       "tema": "Shenzhen China vlog español",
-      "visto": "2026-12-11T17:59:11.747Z"
+      "visto": "2026-12-12T09:25:01.959Z"
     },
     {
       "id": "yzl4JH8y5fg",
@@ -98,25 +116,25 @@
       "hace": "hace 1 m",
       "duracion": "1:00:32",
       "tema": "Shenzhen China vlog español",
-      "visto": "2026-12-11T17:59:11.747Z"
+      "visto": "2026-12-12T09:25:01.959Z"
     },
     {
       "id": "IrMJquP59MU",
       "titulo": "Así es Shenzhen: La ciudad más TECNOLÓGICA del MUNDO | China 🇨🇳",
       "canal": "Un Topo por el Mundo",
-      "hace": "hace 4 sem.",
+      "hace": "hace 1 m",
       "duracion": "36:09",
       "tema": "Shenzhen China vlog español",
-      "visto": "2026-12-11T17:59:11.747Z"
+      "visto": "2026-12-12T09:25:01.959Z"
     },
     {
-      "id": "_uWwqrBirA0",
-      "titulo": "Esta ciudad VIVE EN EL FUTURO | Shenzhen",
-      "canal": "Un Chino y Medio",
-      "hace": "hace 9 m",
-      "duracion": "25:56",
+      "id": "-FVw5QUMql0",
+      "titulo": "2 dias en SHENZHEN | La ciudad del futuro #shenzhen #shenzhenchina",
+      "canal": "Botera en China",
+      "hace": "hace 1 a",
+      "duracion": "15:36",
       "tema": "Shenzhen China vlog español",
-      "visto": "2026-12-11T17:59:11.747Z"
+      "visto": "2026-12-12T09:25:01.959Z"
     },
     {
       "id": "vx2gwUZ4pko",
@@ -125,16 +143,7 @@
       "hace": "hace 1 m",
       "duracion": "1:00:49",
       "tema": "Shenzhen ciudad del futuro",
-      "visto": "2026-12-11T17:59:12.461Z"
-    },
-    {
-      "id": "9VGyvSVTd8A",
-      "titulo": "China ya vive en 2050 pero ¿A qué precio? | Así es Shenzhen, la ciudad del futuro",
-      "canal": "Sekaivlog",
-      "hace": "hace 1 a",
-      "duracion": "24:05",
-      "tema": "Shenzhen ciudad del futuro",
-      "visto": "2026-12-11T17:59:12.461Z"
+      "visto": "2026-12-12T09:25:02.604Z"
     },
     {
       "id": "z6FerbFmtpk",
@@ -143,16 +152,25 @@
       "hace": "hace 1 a",
       "duracion": "14:27",
       "tema": "Shenzhen ciudad del futuro",
-      "visto": "2026-12-11T17:59:12.461Z"
+      "visto": "2026-12-12T09:25:02.604Z"
     },
     {
-      "id": "oBp58bA7wn4",
-      "titulo": "5 RAZONES para VIVIR en SHENZHEN 😎  La CIUDAD CHINA más MODERNA",
-      "canal": "El Gato Chino",
-      "hace": "hace 5 a",
-      "duracion": "7:09",
+      "id": "9VGyvSVTd8A",
+      "titulo": "China ya vive en 2050 pero ¿A qué precio? | Así es Shenzhen, la ciudad del futuro",
+      "canal": "Sekaivlog",
+      "hace": "hace 1 a",
+      "duracion": "24:05",
+      "tema": "Shenzhen ciudad del futuro",
+      "visto": "2026-12-12T09:25:02.604Z"
+    },
+    {
+      "id": "_uWwqrBirA0",
+      "titulo": "Esta ciudad VIVE EN EL FUTURO | Shenzhen",
+      "canal": "Un Chino y Medio",
+      "hace": "hace 9 m",
+      "duracion": "25:56",
       "tema": "vivir en Shenzhen",
-      "visto": "2026-12-11T17:59:13.077Z"
+      "visto": "2026-12-12T09:25:03.238Z"
     },
     {
       "id": "3B6h8MaJJTY",
@@ -161,7 +179,16 @@
       "hace": "hace 4 m",
       "duracion": "10:15",
       "tema": "vivir en Shenzhen",
-      "visto": "2026-12-11T17:59:13.077Z"
+      "visto": "2026-12-12T09:25:03.238Z"
+    },
+    {
+      "id": "oBp58bA7wn4",
+      "titulo": "5 RAZONES para VIVIR en SHENZHEN 😎  La CIUDAD CHINA más MODERNA",
+      "canal": "El Gato Chino",
+      "hace": "hace 5 a",
+      "duracion": "7:09",
+      "tema": "vivir en Shenzhen",
+      "visto": "2026-12-12T09:25:03.238Z"
     },
     {
       "id": "tp0NNcNUbcw",
@@ -170,16 +197,16 @@
       "hace": "hace 1 a",
       "duracion": "13:32",
       "tema": "vivir en Shenzhen",
-      "visto": "2026-12-11T17:59:13.077Z"
+      "visto": "2026-12-12T09:25:03.238Z"
     },
     {
-      "id": "L4f1HZmLoKY",
-      "titulo": "¿CÓMO VIVIR EN CHINA? Así acabé en SHENZHEN 🇨🇳",
-      "canal": "Lamber",
-      "hace": "hace 3 m",
-      "duracion": "11:39",
+      "id": "eLofyyGZm_A",
+      "titulo": "Así es vivir en la CIUDAD MÁS FUTURISTA del MUNDO 🇨🇳🫤 Shenzhen, China",
+      "canal": "VUELTALMUN",
+      "hace": "hace 4 días",
+      "duracion": "23:24",
       "tema": "vivir en Shenzhen",
-      "visto": "2026-12-11T17:59:13.077Z"
+      "visto": "2026-12-12T09:25:03.238Z"
     },
     {
       "id": "V2rI32vL9bw",
@@ -188,34 +215,7 @@
       "hace": "hace 1 m",
       "duracion": "35:37",
       "tema": "Huaqiangbei",
-      "visto": "2026-12-11T17:59:13.768Z"
-    },
-    {
-      "id": "Uw29ZFyR3BU",
-      "titulo": "The BIGGEST Electronics Market in the World | Huaqiangbei Shenzhen, China",
-      "canal": "Barrett",
-      "hace": "hace 1 a",
-      "duracion": "48:56",
-      "tema": "Huaqiangbei",
-      "visto": "2026-12-11T17:59:13.768Z"
-    },
-    {
-      "id": "ObaRA3HMZQI",
-      "titulo": "Dentro del mercado de electrónica más GRANDE del mundo | Tour por la fábrica de hardware de Shenzhen",
-      "canal": "Walk China Wonders",
-      "hace": "hace 7 m",
-      "duracion": "45:41",
-      "tema": "Huaqiangbei",
-      "visto": "2026-12-11T17:59:13.768Z"
-    },
-    {
-      "id": "xIm_PzPT3n0",
-      "titulo": "Centro electrónico de Shenzhen",
-      "canal": "Ben",
-      "hace": "hace 3 m",
-      "duracion": "23:56",
-      "tema": "Huaqiangbei",
-      "visto": "2026-12-11T17:59:13.768Z"
+      "visto": "2026-12-12T09:25:03.766Z"
     }
   ]
 }
