@@ -1,7 +1,14 @@
 {
-  "revisado": "2026-12-18T19:40:37.444Z",
-  "actualizado": "2026-12-18T19:40:37.444Z",
+  "revisado": "2026-12-18T23:35:09.461Z",
+  "actualizado": "2026-12-18T23:35:09.461Z",
   "noticias": [
+    {
+      "titulo": "Shenzhen Salubris Pharmaceuticals describes new TNF-α inhibitors",
+      "medio": "BioWorld News",
+      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMlpnMENuYzZPUElXOVZONUlrMGZRTlpJWktpeWxrckdvUW42bDJRdjVSTEoyQm1uUXNPWENLcWdnY1JrQmZRQlc1SU9sUVUxcXk1RGg1RUFLX3QweDdEVGRvSGxfWnFCaDRFaDFXNElFSVFwOXB6NXg1OXdtc0MxMHBYeFlybXFrNjdlRHNrOG1zRFA3cWE0YlFucWxWZHY3MktZem1n?oc=5",
+      "fecha": "2026-12-18T13:00:00.000Z",
+      "auto": true
+    },
     {
       "titulo": "China extends visa-free access to 20 countries across Europe, America and 3 African nations, opening its $113 billion island to more international visitors",
       "medio": "Business Insider Africa",
@@ -91,6 +98,13 @@
       "medio": "chinadailyhk",
       "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HX0tncm1sZEM3dVJ1QUhRZEgyTDZzaFVXc09ISVcxT3NVRlZLRHlXRlB5NmVEWVpGZEFtTmE0dXo5eWNGZHJXQ3lrM3kxQnBlcFkySWs0bVdWQQ?oc=5",
       "fecha": "2026-12-17T10:42:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "La Facultad de Ciencias Naturales y la Escuela de Posgrado de la Universidad de Tsinghua - Campus de Shenzhen intercambiaron puntos de vista sobre las líneas de cooperación en la formación e investigación de posgrado.",
+      "medio": "Vietnam.vn",
+      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT1lnR19KWi1VMnUteTh0a1hqZFEzS3BoNWtvR0lleDRiMlo3djZhM1ZfU1JhY1dsdkFGdFgtazNPc0RodlZsUVdoUy1jdFNRQndyakZTSjFScm5kNzd0T3dKRmloU2pjMWQxaF96aU92X0RfWng1UWN6OXlib3djN0hJZGwydXhReXZMZmtfaTQ1Q1NpOTZDTVFrNVlOTjVBMDdzVG1VaFEzbFhqZzY5V2Z6QWhkOWNvclUyRlAzNGZFakRNeHdEbV84dFljRWg5MHdRSzNoRzdRYzBVN2FjTmFQVjVEMWxhNU9lVmJYQjJBMXptX0psT3gyY3N5OTZDNUhUYUhEUGo?oc=5",
+      "fecha": "2026-12-17T09:37:00.000Z",
       "auto": true
     },
     {
@@ -1036,20 +1050,6 @@
       "medio": "https://www.engine.online/",
       "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWwwRVdrcWJuSGxINHQ2SWVIcEJxVmJrbHNld0JhT0F2eEROai1HU0N5elRjNnRHLTJiRkhNY3c0SEhIWXM1WG9ySURydzBtX2p5dzlrVmtfbEpYZ1g2bTd0aHJiV1E2RlkzTmJMX09qWHZTQXNObmlBTXFCSUh5TEJMUTdpM0NIbk5XcmZ4X2RsWExYWXcwbHBn?oc=5",
       "fecha": "2026-12-03T08:05:52.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Australian visa-free travel to China extended for two more years",
-      "medio": "News24",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORGFaZlFfSzFJYm9hZk9POEtNb2NBS3FKWHNaQVBhamg5MDBCS3BYSnhlcS03TTQ4TG12NEp2dGdQZ2NPUlZ3ZjhzUUdrRWp4T2tjaUtpTTlSZjhiZlUyemFCVFpJV2JJWVB0enpzUU1JcHFZVlZCTllzZnhBNnB5dVlEVFRnV1JLX3ppNkxhTnNrZEhwQUIydVZUY1RCTjZ1WmRON3FJUUgwbDhRdjA2aVBrQWVfdkoySXpNSmZEMktBd2VwZWpqc3JUUWlUMkpJVUJ5cnF4OWpxOXozcjFYNkJHNzJ6c2NKTWM4MEhGZHBxZ2N3em1N0gH8AUFVX3lxTE41MFdON0hMVUNMbzZGTEFHZDlMVmlsdndpME1hU2NENmNtbFo0Z2tzZVpTMlVuZzROUHhVang1RExOSWhvNW5iRmJNQTRtd2ktWUtJN3J3ZkpfemQ1c3htZnZ5UFAxSVExWC1tdUFDdFMwSTgzVEZFRXdLQk5KbU5teTB5OHRFaFdqWG13VlFGaDFSc1YyazduOG1lN3FMeXZJVTEwd2d2WEQzd21EMDgyTFFGd2prRm1vUnRCMEdkb3diRnZSOGZRQWEzVlZCNWRyNlRrYUdxNGxmUjBBS0ZwZEktcW5TSHVsV3pLZU5PNkxhdzJ2WTRIV1NLLQ?oc=5",
-      "fecha": "2026-12-03T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen summit of rivals: three global powers, one fragile peace",
-      "medio": "Asia Times",
-      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3BLY081X2VROVFZUGxqMzhMN1RoSXRwdndSeWRra0FzRWZaZE96d08xNnRrVV92aTNvc0FQZ0ZQUnFfWmxxMmJDRVlfelFJSU5zLUVfWWd4dWhLQUhaZjB5cUEyTlhBT21qN2lZQ2liU2RlSzQyRFZaUmF4c0dGdVFwdnhXcHQ3ekZybklVQnM2RlAwZE9UbjFB?oc=5",
-      "fecha": "2026-12-03T08:00:00.000Z",
       "auto": true
     }
   ]
