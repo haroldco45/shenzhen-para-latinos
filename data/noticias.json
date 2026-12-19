@@ -1,7 +1,14 @@
 {
-  "revisado": "2026-12-19T19:04:16.469Z",
-  "actualizado": "2026-12-19T19:04:16.469Z",
+  "revisado": "2026-12-19T22:01:41.400Z",
+  "actualizado": "2026-12-19T22:01:41.400Z",
   "noticias": [
+    {
+      "titulo": "Chinese Embassy: Visa-free visit to Hainan open to Filipinos",
+      "medio": "Inquirer.net",
+      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeTdwN1ZoeUNBbE9HZWRWZzBPb2U0VzM4NWI4MjZ5enItcUx6ei16ckZSM2lDV0dtRWU4YWFDcnlhOUYwZ1V3SHYyaU8xNmpDZVFEVGdLSUpSd1dGTmN2V0UtbFMyd0VfRVRQMkV6ZVZnTTI2VFQ5Wk15N3dqQ19OVUZub0lOUzJKSUkyTE9LSU5yNE1KVTJDcUlSUjBLZExvLVHSAacBQVVfeXFMUENJT2ZnenVPRkNSVjRfblBqUFdBUnlrQ2JUbDAzM0pSaUNWRzdJX1Z5a0g2Q2JGY0lYdkM0ODZkYTV1a1VDWTEwWVVQZjVucjBlY0VUZG9JYkVhaUlFQWV4Wm9oMnk3TTRGV1U0MjAzc21kVDlOQUpsZWdYeFZBNnBISlZyQWFNbWRMZTB2R3RiWUtsQWIweHNQemV5UklIcDk2dHJoOWs?oc=5",
+      "fecha": "2026-12-19T21:40:00.000Z",
+      "auto": true
+    },
     {
       "titulo": "JW Marriott Shenzhen Snow World: esquí todo el año en China",
       "medio": "La Revue des Hôtels",
@@ -91,6 +98,13 @@
       "medio": "ABS-CBN",
       "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbjdLVFRfcC1ZOF9YckNkd2FwQVpxQ29ta1V1MkRZdGNxRVFnY2xIaTNSOW5WMkhQODRabEotdXAyczEyWEVrdWw3R1ZsN0tYOWpWd0E1LWRhZTlFX1VzLTJFcWRPbnYzR2lZS1BOd1BSWTVmbnQwcFpZMGp1b25UeG9DOHFsMXFsQ2ZZUmtRSi14WGZ3eFNGR09ya0NtMnZUeXk0enlBbmtQQQ?oc=5",
       "fecha": "2026-12-18T08:01:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Shenzhen Airport November Passenger Throughput Down 12.6% Y/Y",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYXJpYzhhZzNQaE1zUl9TYUNKQWtDZ0pVWVZSTXI2RzRrVmxLRjJZX19Vd3BGTG9sOHhQVXgtcHh6QkZJb21qZ3BJNUhGWEJGTW16T0h6Tk00ZFJ5OWF3aXE3UHMta09FZjB5MWVDdlBRaDJFYXpEMzNjR1hXNVZxcEtXYkJWRXRqN3p2aGVUaGdOOGwtZ21sNHhrbDVoN1pmUHpGOWRkSUNaZlE5TmNuVTh4bmYwV29FVklUNXNJd2VWQlEyYXBnLQ?oc=5",
+      "fecha": "2026-12-18T07:54:00.000Z",
       "auto": true
     },
     {
@@ -1036,20 +1050,6 @@
       "medio": "TradingView",
       "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUhJNWVkZmJucTJ2RjZ1cjBNZFFBQWpHeVpPSnVmcW1JTDh3ZEpPUHBBZDMzaTJMTl9tM09YQ2M0YUJyU0NpVmJaWEhUWlp6dmlGTC1QdXhKZTNLZ0dWOWNIY3VVcVBFa3NONm0tM0dPdGpLTlNXbDZMUFpBN3ZXQjZ6OXc5RFhJaEVV?oc=5",
       "fecha": "2026-12-03T16:38:11.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "China has extended visa-free entry for Australians until the end of 2028",
-      "medio": "Time Out Worldwide",
-      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFlkYk5VcVR1aVZnRFRSNllCMWdqb1kyUmlKUG5qU19rXzJWX0EtS29JTUtNejZNQXVYNEIyTzd6MC16SFowc3FCVlNOQzQ0YVVWRXpucTJWUDA3bFBJNkwyUVZMN1B1S1lCWDBvMzAzMWVUZVlJYlQydWdFN0h0cmV6cExfZnV0TDl4eQ?oc=5",
-      "fecha": "2026-12-03T16:31:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Chuanglian Says Shenzhen Ruilian Xingchen Technology Co Enters Joint Venture Agreement",
-      "medio": "TradingView",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeV9qUXBXZFlGbDNXbllSQ0VqeXFjbHE2NXB1eFJ5WDRjQXk5U1dGeVQ0MWh6dzloSnVBRkJPMlBGZnJBbWEtSW05WkFPMzJDb2pQcmpZZkNBVXlEanR1dkJnYU5rQThsQWhNdEhwWXFyelEyd2piZFRvR1hrWVc0b3RMRHlZRFY4b0p0eEN0LXhuNFFMaDd2V21yZ1NXREx2QXVfb21LdkFqSDlwRXVWODYta093Z240cU1xZGhsaTY4RmdCNUhhSjY5WkloNTRqU0gzXzRfNElxc2lyNndGdXpRR0NnMTRGLWRiXw?oc=5",
-      "fecha": "2026-12-03T16:02:36.000Z",
       "auto": true
     }
   ]
