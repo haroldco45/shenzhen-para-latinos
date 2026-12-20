@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-20T00:48:23.402Z",
-  "actualizado": "2026-12-20T00:48:23.402Z",
+  "revisado": "2026-12-20T06:07:47.659Z",
+  "actualizado": "2026-12-20T06:07:47.659Z",
   "noticias": [
     {
       "titulo": "Visa-free access expanded on 1st anniversary of island-wide independent customs operation",
@@ -28,6 +28,13 @@
       "medio": "La Revue des Hôtels",
       "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeUhVOW9Id0dYWHhhMTZTX3pFeTZTcDFQYUtTb3AtdnB0dkxIVzVBZVpqdVZWRC1LbWo2eHJlaTdSY1JSVS1Gc3dWTmJYRlkxODkyb3lXLUl1ZFVkRHhXZDJnNVhHX1hiT3FYTThPNFFWT0x3dGNaRXBZRDczekRMa1FaZw?oc=5",
       "fecha": "2026-12-19T12:22:19.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Kazakhstan secures longer visa-free stays in Hong Kong and Macao",
+      "medio": "Qazinform",
+      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS241OTBfbkdaQkxVLTlKcjBKRDFGQ1lldVdmbjRXMTFfaHJvd04yeVZhM3ZLbWVwRTZ5Z0RPOUhqcm9zbmRZRG8zT0tpQnA1TnJkYk1xWVA2Y1pvRWtFOU9TWEgtc2ZJdURUa0w3bnRiaGkyNDhrV0NnN01YV1JyMGUxNEtIZF8xbjVuRkRXdHR2TmVmZTBUVjNVNUVqNFHSAZ8BQVVfeXFMUE9uQmJJOVdXVTktUXlQWmZLemN1bzNsQS1mZXBiMUVjZy1JSktOUElhUHBjSE45X21mVlRtdmRscXdZWFZoeUhkQTJmZnY2d3pFUlpGdXc2TGZER0NfQmJoSERfM1FQR0libVV4ZDRDN1hsSUFWbDc0STd2VUhLbHpXQ1NaQzZZRFJ1T0E2SVV2SkdTUkc0QS1NMmNfM0Fj?oc=5",
+      "fecha": "2026-12-19T11:50:38.000Z",
       "auto": true
     },
     {
@@ -675,6 +682,13 @@
       "auto": true
     },
     {
+      "titulo": "Shenzhen International Holdings (SEHK:152) Stock May Look Reasonable On Longhua Land Transfer Approval",
+      "medio": "Yahoo Finance",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU2lhUEt5SjF3U1V0YThka2EyVFZZckQ1NXN6WGdfb2M5allCMml2WFFVbF9ublBhMExKUHN3T0tfbTZOVGdRbXlCTldNTWdNWE5GTXJtT0FDUUYzMUNiTnpqQXJIUGl1eXByVzdYdEV6TU9JVHZ2b0ZfaVByeUZfaW5WSTNDaTByVHhmUk5yQTF5SnlBeWF6N293bk5LcnFsSHhqYkhlREo?oc=5",
+      "fecha": "2026-12-07T08:00:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "China’s para athlete Huang Zengli breaks world record at Shenzhen Marathon",
       "medio": "South China Morning Post",
       "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMlQ2czdyN1k1bmhXN00tSHI4dDBxQWl3WDAzVkw1SnVmNzg5c2hWanFJaVB2NWZ6dmpDVmNVcm5RN0FrR000aHY4Smc5UF9Xbm1BWWtDQV9LTUlTNk14REhMMVpvMDVVUUNrakdHcldESnJYQ0hiU2l4bFhVV0VPX08tOFc1TEZYbkFHVmd2Q2lOanBaTGdjbk1UZHBuUVRuc2E3ZTRMVkJtNWdEV2tJb1FiempWMjFHTlhfVjZtLUdweWgt0gHEAUFVX3lxTE41TnhsVHFlN1FNRjRMM2s2ZFlmYnBRWUkyeE1DTFpWdVlnTTY0d1BCVXNxU1FRaHNuanhkbGI5ckJmdW84YnFyN0c0NjlUcXpWNlR4eEROSFRPSkRJaGtjdGlMZEZsZ0FsQTFOc1pHdVRvZWcwVGJGdHkteTZwRE9KMERVSlVVZGx3a29HQ2VpeVdldWlSUi1IcjRLaUxOYllMaWNWLW9OT0c5anZxNjhJS0JwbDE4YjQxZHJhRFB2bW9WWGE?oc=5",
@@ -1036,20 +1050,6 @@
       "medio": "CIC News",
       "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3F2MnBZdWpMdHFoMWFvRThRenlDREtQM0lDcGl0Q1RLNTRVQklLU2pTN1BmSVJYeUhpS1VOcEFMbGdnWlE1ZlNua0hVY0F5Ry1nVWV6cEZCbFpzWktxZnQtTTQ4UEwxemlpQngtRVg0M3pRdlpBMUJQUXpSRHRpaktJTC00c3pYVWlvV0FXVUFFQTJHT3Ayc1pkME1nVzczSmVDMzRXSGNUa2x5WktyatIBtgFBVV95cUxPTGRpenlzNXFjVDV0aEpsZWJqUGxaaWNXbENwOENmcThqME1XWVFrWkNYYklWYkIySmpINmRTOTRjZG1KNU1adkV2TFhrallVUl9lVVFYWnF5RHZ6UVlqUkF6WnZtVWFDM2lrdzRuOGU0b294RmZLTDdzYnBuV0dRRk14T2p6U2tRTHpOTGxESTFQbXRiaWc4aDloMFFVSzNfTkNoREEtMC1PLXJmNjEyN21obzM2UQ?oc=5",
       "fecha": "2026-12-03T22:07:14.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Will Shenzhen’s ‘League of Three Emperors’ Last?",
-      "medio": "Center for European Policy Analysis (CEPA)",
-      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vVFBrYnI2MGFGTmdpLXRnc3pOWHYxc0tNWFZzdGpweENFanJDR0FwMVBEWV9vQTlZZlcwZXFQTUNUOFlmQWV3c3Q1TDVtVTF0eGNaWGJBWEdPSjBBb2E3UGl6UnIyYmlIZ0M3X3lQVTM5dkl3N3FQb1Z3?oc=5",
-      "fecha": "2026-12-03T18:55:02.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Conclusiones de la cumbre de la Apec de 2026 en Shenzhen",
-      "medio": "IPS Agencia de Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUdnY0s3ZzB2Zkt2anp6V2EyMzVVS2M2cUhiUHJkVjlUR1BzZGtZRlBqNTdlVWRaa3VWd1ZYUzEzWHVSWUg2aENGS2M3UTNpcU1PQnc5LS15eTN2U1RmejBhRUtKTDBfNnQyaFd6UjFQRWFQbUZvRkFBb0RuUkF6NWZfSWtJSG1rMUNlLUkwbWdxREk?oc=5",
-      "fecha": "2026-12-03T17:47:18.000Z",
       "auto": true
     }
   ]
