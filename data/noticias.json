@@ -1,7 +1,56 @@
 {
-  "revisado": "2026-12-23T07:06:18.530Z",
-  "actualizado": "2026-12-23T07:06:18.530Z",
+  "revisado": "2026-12-23T14:49:50.550Z",
+  "actualizado": "2026-12-23T14:49:50.550Z",
   "noticias": [
+    {
+      "titulo": "Shenzhen’s Mangrove Wetland Museum brings nature into the urban landscape",
+      "medio": "Blooloop",
+      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNd2w1d19LUUVRbGk0YTBjSzhkYXpHbnZKQU5OWGdQQ0VnSU50YzhrelNOXzBFUjBIU3lSSDhORHNJeTkxZWlKSjh2bnRCYVlIMlE3Ry00c25weHhiV21BWHBVdWtiSFNDLS0tT2tVdFFnQ0xEVnRrZ0dIbw?oc=5",
+      "fecha": "2026-12-23T12:56:30.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "'Shenzhen cycle' reflects China’s innovation benefiting world: spokesman",
+      "medio": "巴士的報",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaFR4d0pReFZlelJYOV85eTNHRlBRY0ZJZXpJbkFPX0ZDckJwTld5WTZpSGRjenQ1UlA1Q0F5d2FUSU5lVm1sT1hiaFVsX2d0dHhma2dlRmxwMlVqMjRxcEE3LWVxYVlNQzdhZHByckhib1J2S3lTTWsxYXF4UDg2eFhQVG5HeXg1Z1U2VEo2bjBKWi1sdkQzZWt3N0JrSml1LWZzRW1ac1lPbnpoTW5LYWQtekI2NXFQWDFKRg?oc=5",
+      "fecha": "2026-12-23T10:55:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Lift Thor’s Hammer, Buy His Steak at Shenzhen’s Avengers: Doomsday Walmart",
+      "medio": "Lifestyle Asia Hong Kong",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNjNmcUh3ek5FZTZ6UXJvYjVXV3pYODhIT1lYcFhZOXhidnNIV2JpN3ctR3F5M29rZzFVb2kya2pSc3RrRUVONUJ1NGpqUlhzaUtFREFwNHM2OTQ5NEN1a19HbkFteDRnZWNQUGJzVnd3Y0EyN2Q0bVdsNzBxbU51eVliXzB3Z2ZaZ1VtdndyUFhRemZqdTBVStIBngFBVV95cUxPOC01S1U0N3pIejJveXlJMHpYNnFrUzhpaUctSDJyQkxIblRtR0p5cm83dWJWVkk3VXRna3lSZUc3TWZOYVMzdTNpQ0lCLVpXbXVrOEVUZERNd0Z0T3ZocGJLVnpPTnE1MF9aeXlZQllnNDVIWHNHXzRyWUU0UDFNRnJNXzZjMzBOTGU4UU42VVZETUt6YXZTQWh4ZU5mdw?oc=5",
+      "fecha": "2026-12-23T09:28:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Visa-free policy opens doors for young Slovaks to discover China",
+      "medio": "巴士的報",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeXQwYjkwUUU2SlhCVkRqc0F6TUliVHhMOEdhUUlCRFFBbENxTTZQOG5pYlhYSlpPOUZWYWNaSU5EUUhCd05DTXpSWEF4VXVHUjlRcHNIS0h5M3pEdGFMOGpiX1k4NWlZejZLUkFxSkNTYmtaSlBGVEZBNEZ2S0ZvMDlXc1NnM2ZlUHYxd1otakctUlBfZUxoRFZpUGk3VllZaUF1TjdBNnp4YzVhbmlNaHg2SG5pQzA?oc=5",
+      "fecha": "2026-12-23T09:18:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "La demanda de suscripción de la salida a bolsa de Shenzhen CVA Innovation Co., Ltd. con financiación de margen alcanza 1,122 veces las acciones disponibles",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44QXNhWjQ4MTljc2dCUmVpR19MTVdzeTJyZGdMMnQza1dPNGp0dmJ4TTFXQUt3M0xlNWRHX2pCYXFpWHBiRWxsN3F1d3RHcEJLOGNFWF9EOHYxZVNuZzV1c2Z1NFB2c0dZTWNuMA?oc=5",
+      "fecha": "2026-12-23T08:05:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Shenzhen CVA Innovation Co., Ltd. IPO Margin Financing Subscription Reaches 1,122x",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVnhmUllteWJxbmJHS05pRDZ1U24xOHdEQ0xMQktJUmxfcGJRLVRoRU5UN1FZR0VubjdlMDNCNVktaFJmMkJJWjZDQW02dlZCSTNfSThkd1EtOXpNcEFqc1BPU0ZBWUJjZG4yNUlUenNLd1B6bHpGT19RYVBEaVltQmo4eThELVBRMGI0SXpCRE1keV9rZ3RtbXdfQlRORDdSbEJya1ZVYmZGbnBHcFNtRDczbUdpX3BRU19uekVlRHJoZHZzN2ZQV1lMWnc1d1FqMU9yUXRNb2U?oc=5",
+      "fecha": "2026-12-23T08:05:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "24-hour Shenzhen spa, quirky Cebu resort: 9 top travel stories of 2026",
+      "medio": "South China Morning Post",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWm1iV2hlWGl4aXZ6bmhOVGdDcVpRd3VjbDdGak0xNHFzb1FSV2RNYzlzYUdxeTJVMU5fM1V5bjBFWnNDTTRjSVo4dkZXeGpSQmZxQ3ZoWUE2aG5yVTJMeldXSkFENnBlN3JCamg5Tkdyd2lLSjZMZ1JlTXBhWHl1b1R2aDdEVUxxWlJBZ1lFZENLcEVIc0szZV9iNWtnSUMyYWFjMGdpY1hwMkpDSGlpek5xMG56TGNyUFVES3JJU0t0OXF5X3fSAcYBQVVfeXFMT1ptYldoZVhpeGl2em5oTlRnQ3FaUXd1Y2w3RmpNMTRxc29RUldkTWM5c2FHcXkyVTFOXzNVeW4wRVpzQ000Y0laOHZGV3hqUkJmcUN2aFlBNmhuclUyTHpXV0pBRDZwZTdyQmpoOU5HcndpS0o2TGdSZU1wYVh5dW9Udmg3RFVMcVpSQWdZRWRDS3BFSHNLM2VfYjVrZ0lDMmFhYzBnaWNYcDJKQ0hpaXpOcTBuekxjclBVREtySVNLdDlxeV93?oc=5",
+      "fecha": "2026-12-23T04:45:07.000Z",
+      "auto": true
+    },
     {
       "titulo": "9 top travel stories of 2026, from a 24-hour Shenzhen spa to quirky Cebu resort",
       "medio": "South China Morning Post",
@@ -336,6 +385,13 @@
       "medio": "Indiablooms",
       "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVW15UGpuMnp5b2pUYTl4SVFrTmduYmp0Uk1lWUtDYUpfSkRIZ3FMdmRnNklScTVSZTR3MWxkVndKSkpSdUFoQTRtWWZYWVM5Zjh2V0tXQTdmYWlxQXd0VHMweS1QR192RDZBOHpuWGh4Q1JMVDNTWnpFUkNtMktPcjRZWDJNNDhJQW5pcGRPTTJoUTl1ZHNLZmdKS091OGU4R2VJUXQxck9WaERBNmc1U0V4VWhKWS1wdGNWZ3p3?oc=5",
       "fecha": "2026-12-20T13:55:46.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "The Shenzhen Summit Was Not Yalta",
+      "medio": "Atalayar",
+      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX3QtQVBJWDlfOWVQUlp1RHdhWGs3dGhBMXhzWkVBUzM3azdJTEF2YjNDbGlfbHNBckhOczJVcElXUjNraU1uMUF1YURmblhLTjEtb19WalpzQlVjYXdZNXZOaU9PTjhUT1BHdVhaOGNCQjNwdVRfUkh4QlV6SWVMMGp5ci1HTHVkVzhWbnZuUUhYY3pEZV9qY3l3TDNleXRMLWZiRFF4N0NlLTlISEEwUEF5VQ?oc=5",
+      "fecha": "2026-12-20T10:54:55.000Z",
       "auto": true
     },
     {
@@ -787,6 +843,13 @@
       "auto": true
     },
     {
+      "titulo": "Shenzhen Investment Holdings Bay Area Development Says Guangdong Lulutong Enters Digital Transformation Construction Works Agreement",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNRXVFYzdIQnE5Rklfa1RIa1cwTGlmQVBZQ1dUWFRTNW5vWlhHeEZJUkJNNFBfS1g5S010d3dCa3d4cms5R0ZDV0dwbnlIV0dkazlTUDJ1MVY4RVpER2x0YlNwbjk4VDBaTUh0ajg3b0FIVTEwR0UtYVJKdjdVa0JQdE5CU2pVSUFkcmNRNlhUVFV1SXN1Nkc5UGs5eVBHVXdSbmx5M2pYTXdEdU9RR0F3YnhWYWpQR084eFV3LWxVZkgtNVFkLUsxdUJZRXJXTkhqVmZHY3pUOWVfaVkzTWNua2xrY3JPYjhzbE5reHpPNlRjSXF3WVdTWXFTd2NSNU1taWJEMDRXTGFCVl9wcUw5ZlV6cHE3Rm1mX2FkZldCcFlqUFpEejUxQWJn?oc=5",
+      "fecha": "2026-12-15T10:20:45.000Z",
+      "auto": true
+    },
+    {
       "titulo": "China Everbright Environment Group (SEHK:257) Could Be 40% Undervalued After Shenzhen Listing Steps",
       "medio": "Yahoo Finance",
       "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0J4dzB2RlpQUmdwcWV5T3gzOGxyOTFzalBrXzYyUUZDN0t5YXpVSzQyTlNyVmc3eVlPRkVqRkF5RzhaVDFXXzZoVmszUFI2aEd2Y29WTzFhQTFTbXIzdENqc0Z3Sll1a3VPTDkzTDBBdzZfQXU1MHRfOFdkN1JJekFNZUdnYkxRS0VQUnQ3SldYeVVpRHpOQnRvUlkySlJqcUEzRmVMMA?oc=5",
@@ -987,69 +1050,6 @@
       "medio": "South China Morning Post",
       "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNHhZMTdIOVdvbEJDRGQ1RnZZME5iOURNUzZLdVozZnM1VlNUWWRwY1ZvblJHMWVEcVhmRTR3cGlHTmdqcmRhQmRxdVA3SVZnTy1OSm5iNzlfWTdydHNXQm04aDJoNzhNOWFRcEdDRjZqZzAwT2FwejNlTVFRcEZ0SEl4V2IyLXZDQVc1TGljemJGSnQtanZVSnRONXlMd1kxdzg4YVlITDJMQzRsV3ZVNGNZcHd2b2_SAbcBQVVfeXFMUHYyejAtVnZEbmhXcV8xb1Fld1BpSFV0bzhUWTRzVVpVTk1Fd25Za2lUWWlBMVItMElQZ280bUlPWVdvQk9CSlc2NHNZdFhqU1RuWWdfNUdVQjRrOU1wZmRJeGpOMlJ4TGpTZE9nNV9LMHl2SEdKUzhrZEprMmNqTmhoQzJ0NzdSZDh5aktFTFBiTDQ4MzMyaHNfVGJIak0zZ0FrM0tjUHN6R2JLQWJDQ0RNX18ta2E0?oc=5",
       "fecha": "2026-12-12T21:30:06.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "From Tidal Flats to the \"Special Zone Within a Special Zone\": Shenzhen's Qianhai Grows into a Model of Regional Cooperation",
-      "medio": "SME & Entrepreneurship Magazine",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS2Zla1g1UlRKdXlRMUZSNXNNaGYzQmdIX29xQy1jTkdsMVVzOWl3di1HSUoyUjdhX2JCQ2kwSHdyT1owSjMwUDVsNmJUTDhyWFJpTkVWa2ZBWDNjaUhud28zQXBuWUtmVkM0LTlSN21TNEtaWElycmNwT0JXcVMzSlhxUjhXSDZISmh2aG5mVXQtRTlVS3JDQ3JnTC1Lc2tlZ3Q4UGZrSnZYcHFYV0dGSW9PSlJVMHlaR2NLNkNpQ2Z1SkZMa2dmR0cyWEtyZnNGcVRZ?oc=5",
-      "fecha": "2026-12-12T13:35:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Trump got his Yalta moment in Shenzhen. Now he needs a Truman Doctrine for Putin",
-      "medio": "Fortune",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSTJtZHp4ZVlhTW5BTkJ5ZXFCWF9jZGRUUXd5eERzNjRjTHRHUUJNdVFyX0QzMmdDeUFJNEVRZnlEdm1QUW9wVWNhc05SMlF2SkpoaDVzR01HZWFkc05DbENJZUN3Q0ZhV3E1UGZBQmFURkZWX1F3VHNIYU5oMU1qY2dCTnJQc3hOdUlpZG52QUNLd0EzY0U3MnpMSUktaXc?oc=5",
-      "fecha": "2026-12-12T11:30:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Is Shenzhen Camsense Technologies (SEHK:6802) Priced For Perfection On Sales?",
-      "medio": "Yahoo Finance",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWdqampydi1tTG5xWFg4WC1lWlYzcmVueVVJQjhISFdvMnlSN0d0SXM4eVFkdHpBTDZscjF1Z3R4Z29xVlljZzJRb2YwcV9TTmhNRF85SEw0THdMeXpxQk1VR2pod21teDV2NDZFYnE5QXJSeTB5cVdWOHRNbURQcnl5bjZjNG1yNENPclRpbG8yVzZRWWtndlRFeVcyNXIxbW51dFM3WGI?oc=5",
-      "fecha": "2026-12-12T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Los taxis sin conductor, robots y tecnológicas en Shenzhen reflejan las ambiciones de China",
-      "medio": "Los Angeles Times",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZHNtN1pRUFpyQlJ1blNPSEl5cDZpNnJHd25Uc2FQYU1yNHQ0RTRKNDRXMW4xWFUwU0I2VGsxa2x2NW53S1FIZXEyY0NTWlBFUnRvR2lKenJZbXVwWjkwNHFfUVgyd3NkS2htYXBvNnJtN0NzbUg1bjhSLVgxczFISzM0bzVNbmhLeHkyOXlQQW9Yc0JONlRiWGh5WlZsUzBpcWZtNUFnTGJCLUtlS05iYk1Ud1I0U1RlTVhKQnNfTzNWWm9YdzQwVERmV0tzVWd5OEJUV1R2dE52ejVndTRrMjctXzdneUs5WTZfcw?oc=5",
-      "fecha": "2026-12-12T07:57:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen Reveals the Everyday Beauty Behind Its Global Appeal",
-      "medio": "StreetInsider",
-      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDJCWGZlaFREMWYxOC14Q0RiRll0dUkzZzcwcnl6RXlUSlU0VWhteGF0SFJQSzM4amFhVUhYQ2J3a1QtcVRyRmZVVjFiaHpEYWVkTEx3TEoyTktmLU9hblAwNEVKbFZLZDlveXdsR0RxZXk0UFJ5YUtRNHEyOVliWDd5UGhFNk8yZzBoaXMwTzVxcW1jWm5WalgxaG5IaFV0bkhUekd0SEhjZTk5ZmRyUTNNZw?oc=5",
-      "fecha": "2026-12-12T07:46:27.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "ASEAN-China GBA forum unveils cross-border AI and data platforms in Shenzhen",
-      "medio": "scanx.trade",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaXB2UHZoanFsZVBsdzl0dXhCR3I1Q0lvbGVLMzcta0ktVV96YVd5UGxRZ0tDaHlIN0xHV09uZWFVWGxQNy1xNzNNUk5rVDdfSWxIQUFabGJwRFc3cnFJRnZTVDhKMjFjZXNUaXBwUUd2dWZRVGRvb3owazczcHdoX0FKTVIxQkpRSkNINUJyNGdudXRCVVhzbk9nVndGQmRBZkpEOHVMWmx4VU5VYXZMcDUxNzQwR3FTbWg3VXdSc0I?oc=5",
-      "fecha": "2026-12-12T03:41:58.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Hong Kong gazettes cross-border rail scheme linking Hung Shui Kiu to Shenzhen’s Qianhai by 2035",
-      "medio": "Hong Kong Free Press HKFP",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTTRsdmRrdEQwOTU2UjJFU29RaUxnOTNNMzFLUnhacjZwbGprYWNVM1J2Zmo5N1hUYlZmTjdRYTFxcGUzVU5ZRHNfMjdXUnUzdkRtajdrX241Y3RrZnVkRVEtb2RFbkI4S1pfNm1SaEZDVFYyQUtnamF3N3NRVVdOOVF0Y2ZUYUV0SjNaU2ZpeWdfa2Z1bTEzdWFlWm5lVzJyQTIyVHR1M2JNblpJN0pwa1c1a1o0S0hhc1F2VXhhcUxNd3BIellfSQ?oc=5",
-      "fecha": "2026-12-12T00:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "China Extends Visa-Free Policy for 4 Middle Eastern Countries and Gives Deadline",
-      "medio": "Legit.ng",
-      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2dseS1COEIyaUtnNkQybGQzeVdJM1Z1U2NFbnFqaThqb0JLeFdtcVlxWkpSdWJmY2lhcHFpNmwyNXVpYlF4UkptRF9qV054OEY0NmN4aktHSkdRZVNoQW1PTGVCTkstcFRzaHRpejZXN18yeHJQeTVCOFZ5aW41ZzU2V1NXemJRSmdBZ1YxNkhIOW43YW1LYzZ4UWlHZ2JBWXBmTg?oc=5",
-      "fecha": "2026-12-11T16:52:44.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen Forum Unveils China-ASEAN AI Initiatives",
-      "medio": "BernamaBiz",
-      "enlace": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uSGlWZEZobG1FZ1NaakwyTXI1MU5MRTBCSlNuMFFiY1hzSTZOcjB6YlotMlA5QTA2U1JQZG1RbGZ1MGx3QUJQMk10TDcyZjhfeDFEVg?oc=5",
-      "fecha": "2026-12-11T16:44:26.000Z",
       "auto": true
     }
   ]
