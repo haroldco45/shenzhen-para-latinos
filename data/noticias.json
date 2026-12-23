@@ -1,7 +1,35 @@
 {
-  "revisado": "2026-12-23T14:49:50.550Z",
-  "actualizado": "2026-12-23T14:49:50.550Z",
+  "revisado": "2026-12-23T20:35:12.043Z",
+  "actualizado": "2026-12-23T20:35:12.043Z",
   "noticias": [
+    {
+      "titulo": "Gustavo A. Madero firma acuerdo tecnológico en Shenzhen",
+      "medio": "Robotto.mx",
+      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPalA4ZENUZWhkRU9mUkVWZjBJSW9WVjd1MWhjbjJzMDhDeXpST3FxNXZPZC1Rb1Y4UURlbnV1VXRuSFNoVlRrWmRQdjl4TWRPeFowWEFNdnpUR1p4VVlhQnU1VlE0eFFmQnA0RlB2QUdtQlEyaFZiVlN6Vjc2dVByWFkyS3FPMlNpd292cHN3?oc=5",
+      "fecha": "2026-12-23T19:10:04.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Alcaldía Gustavo A. Madero firma convenio tecnológico en Shenzhen, China",
+      "medio": "Imagen Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZDJEeUNpUm5RR1pOajhhTEEtX2xDdGVFZXdSYVRlWGNLZFlydmNYR1I4bTVoWDBWbW4zNFE0S3ZuTWRaMWNOdkU2Vlh5b29VemlTUFNWQ0xwRkJMRHNXZ1EwS0tmeGd4Y2c1dzY5NUphUExHc2dfZzdhQ1dfMFNYYkxXYWUtNm1pNXZ1Z2VseGhYY3ZvOXRLN0xmUnRJQmxabWF2NXdoV0JwYThTZWlVblBB0gG3AUFVX3lxTE9kMnVoSHBXVVZsZXRfLXNwZkNKcjJnM0FVZlJOUzBiWnM0Q29URzJSaDFidkotMGhqdDZTaGN0YTZTb1RzNGx0a0E3UlJnMzI4dUQ1cE9VLU1QTHJBanVsXy1taE9LM2xCcWNIU2V2N1pRaTloVmJkMmpxRVcxQU1wWTRCTV9VZjUzeXVGVlJmb2FyLXo3bTBPaGJlcE8zN0czTDEwT0NmbjhQRU9kUmxMQmtrOEhqZw?oc=5",
+      "fecha": "2026-12-23T15:44:04.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Título: Alcaldía Gustavo A. Madero firma convenio tecnológico en Shenzhen, China",
+      "medio": "Excélsior",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1NnY2hhS05PdWVPbkJZMDMxNEZRT19kdGJoV0pwamhqdHp5UkdiUkJtYlRKMjI4bmNodk9kbjZ4d195V2R1Uy1kNC0wcmMyY3ExRWt2ZnRubVNnTzVjRmJxU09MUGd6emEwYVhWMk03TE5ncHRVbFctZVFEVlBQeEhaTFpVMThBR011U1NMUmJJMUEzT21UTWRaN2VxbnVaSkd6cVFaVDA0TnNJdVBB0gG0AUFVX3lxTFBNZ3lxdXBQbjU2dzF6S2VyeVJxczl6dW9peThsMG1Kb0YwSERDTjNOa1N4clVJbTdVcmk5NjJ3Umo3R1lXMElpdGlkemJDeEh0Y2I0S1pSZkpOME1iT3VPLXdNdjJYMmFsZUZGbDlCNlUzcEFSbS1BTnRqaURaYW51MGYxbmYtVDdoUlJUSTNpaWdhYWJUcmVaTmdwbGNOTnpxZnFmZnRCd19QWl90b2ZpX0QyMA?oc=5",
+      "fecha": "2026-12-23T15:41:08.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Shenzhen integró cifrado cuántico a su red OTN para asegurar el suministro eléctrico",
+      "medio": "Revista Mercado",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa2EyRWZFVWVzWFM3M3RLSGJGNWN6M2h3WmZXdkFScExrbG9yaG5ueW4wZmNwSmJHeGVaR3pjTThESHR6WmZtVnFVdi0tajdCMWlVZHFrQ1k0YW0zTzFZWjVrLURQMjZHZFhYazhncFlidk9JV1plbG1hYzk2MTR4NlNQX1FzTm02R0duczJHcVY2WTZZNEllVjdaYk5IU1Y3VTBfSDBmNk40VVFxWi1sN0RDZUttNGZIMlE?oc=5",
+      "fecha": "2026-12-23T13:09:36.000Z",
+      "auto": true
+    },
     {
       "titulo": "Shenzhen’s Mangrove Wetland Museum brings nature into the urban landscape",
       "medio": "Blooloop",
@@ -63,6 +91,13 @@
       "medio": "MarketScreener España",
       "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTzdveXFfRGw1c1F4QllHMzBiRDJHcEdzRjZfNXEzQ0VhRHhPRGlWdWthT292TDBXcy1GSHVLSzN1LXZhSzM0LV9NQ0tVcG1kOGxLR2EyeEtheXd4dTZVZTVXazA4a0ducjNwUkg4YlNIMGRNTU1OQlMxdkpSOFZLX1Z6ck1kZGZQSmhScGdwcEZwY2thSFdUVWMzYk1jT0ZhMGJVSjFqQWtuNUQxcXBJTkp0WXUzaXdaYWpkTkluRUc1cy1jVFUw?oc=5",
       "fecha": "2026-12-23T01:29:12.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Capitalización bursátil de Shenzhen Investment Limited: HKEX:604",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yOVdJLUtRZjBQaTl2bEtvbkN2bXF2enFZWlVyVW1Kbnl5SW8tWlhuMjNhTXpGakZoVEJ0NERhV043QXItSDN0Tlp3a053ajJLR01maWlPTXJscmZEWW5IajFEVUlHeGFxZm1JaERqTS1OMEVs?oc=5",
+      "fecha": "2026-12-22T18:52:45.000Z",
       "auto": true
     },
     {
@@ -133,6 +168,13 @@
       "medio": "TradingView",
       "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xcDhuNzllWWJ4amtLT2xtUjFrc1dsdkM1STg2eFV6WFN1NWFlQ1VxY1p6ZmROaktRMVlMclZpQkoxMTJVV0JLcHpaUVVXVzVldVZqLUxhbWtsZ25qQllURnE5N0l2RUR3VEI0NXVLQkhmc0o0OEE?oc=5",
       "fecha": "2026-12-22T12:46:14.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Capitalización bursátil de Shenzhen New Land Tool Planning & Architectural Design Co., Ltd. Class A: SZSE:300778",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzZzMwdlNpaURNbHlJcjF2VzhzQVZZd0c1Z0s3Z19sZmFPUHd5Zzg0d0xFcTFYcnlEMVUzSnNfeEIyaEEzeDFPLWNUTTZ1MXNlWmdpTXlFQ0JPcF92R1ZRdjB4UzhPenhINXpMX1dzSFprRmVlVTQtbg?oc=5",
+      "fecha": "2026-12-22T12:43:55.000Z",
       "auto": true
     },
     {
@@ -1008,48 +1050,6 @@
       "medio": "thenational.co.za",
       "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdTJEd1loczJlMHZfZTBVUFZMa3A4Z0NnVVFXbG5neHBUandxQVRGd2tTM0ZuNEhBVzBrVDZGU1B1OFJySWgycVQ1OVJTOGhxNHFVOHl3X0hoR3Fjc2o1cGlVMWd2dGZpdVMwa1JLSXlpZzRBYWlFTW1nSnpxVVlDcmVkZ2FoUXIzYTlVaUJfZ0JlSkxsY1F3b2hmd2ZlZw?oc=5",
       "fecha": "2026-12-13T13:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Vision Of The Future: Inside Shenzhen's Robotics Ecosystem",
-      "medio": "CGTN",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZkxiR1VjVVJ5WnJuRXpPbGlGR0NDTHZZUmdoZE5RY1d6YV9FX181Zl93LVpMUjFtN1NsMzR5dHNwSVJteG9OenNoUzZSNlBHU3FXTHpjRUdEaFJEV1J6MGVIZjFzVjNjQVZXTnhSZjQ1NGphdXVrRGM3QXNUOVJrcTQ5SzFiLWRiOURiUjdVMDlOR2pubXFQaTZlUHJISVkwSW9PTlRQUWRpazhNaWsxSkRYaEY?oc=5",
-      "fecha": "2026-12-13T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Shenzhen Leopards – Flying Tigers: marcadores y pronósticos",
-      "medio": "Sofascore",
-      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRDN5YkZYVk5ybDl4LVl3bUJlbzFDS1BYM0FneERCR0lyMkswb2c0ZnhkVWFRYkVZUmpTSGpZNnpzZ0RZNVptZzdvNFJ5bVZJN1Z3ZWY4b3U1ZmpFa2RxdXJ6QnBPNXFJb1NSUm42X1hkME9yclc0bFBjY180UDNQM3pwVDJjVDhjeFVaU0g2TWdMRUpVY25XMmRGWEg?oc=5",
-      "fecha": "2026-12-13T02:35:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Why A Us China Visa Waiver Is Harder Than Miami Diplomats Th",
-      "medio": "ИФЗ РАН",
-      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xVkZqb243cnE3bDhYWUdaN2NzMUctM0V3bGhOSVN2MnJBNUlJMXlmTVQxT3VCWUUwQkd3QmNpMjB1aWdOZWFFTWVlYTliclA2UGN1bDFGZm8tTU5Xdk5aYXhQeW1iUzNKYU5LbTRBR3NUckhpeWRJOGl2ZGZNbFU?oc=5",
-      "fecha": "2026-12-12T23:37:27.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "A transformed Shenzhen becomes a favorite destination for Hong Kongers",
-      "medio": "Le Monde.fr",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ3QxODg4WkFYdGItMXhtcC1abHJxVE1YWjVBeW9xd1BhUUZUd3dFWHFWcVpPam5JQXdUNHpZUUhOVTBkUTdRZFRIZ3RyQ3dqQWgwYnpYVUUxUmtUVmd3YThXdVJtVHQxLVRnRFhJZGR3SlZQT3hFVkhOdFZYUWdEUW4wWE5yc0QwOXZhdnRJNkhJZTB6TndQZEhEY1JhYXgyTmhzWkYxUHBpSjhjbnlTbzlvd2pMMjB3X0pxUTY2VFl4LW9aWXpjbjkzNmFJWEZhUmNKcy1lbkRsMDhSM3RwZTVn?oc=5",
-      "fecha": "2026-12-12T22:53:59.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "A transformed Shenzhen becomes a favorite destination for Hong Kong residents",
-      "medio": "Le Monde.fr",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ3QxODg4WkFYdGItMXhtcC1abHJxVE1YWjVBeW9xd1BhUUZUd3dFWHFWcVpPam5JQXdUNHpZUUhOVTBkUTdRZFRIZ3RyQ3dqQWgwYnpYVUUxUmtUVmd3YThXdVJtVHQxLVRnRFhJZGR3SlZQT3hFVkhOdFZYUWdEUW4wWE5yc0QwOXZhdnRJNkhJZTB6TndQZEhEY1JhYXgyTmhzWkYxUHBpSjhjbnlTbzlvd2pMMjB3X0pxUTY2VFl4LW9aWXpjbjkzNmFJWEZhUmNKcy1lbkRsMDhSM3RwZTVn?oc=5",
-      "fecha": "2026-12-12T22:53:59.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Opinion | What Xi should take to Miami to boost US-China ties: a visa waiver",
-      "medio": "South China Morning Post",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNHhZMTdIOVdvbEJDRGQ1RnZZME5iOURNUzZLdVozZnM1VlNUWWRwY1ZvblJHMWVEcVhmRTR3cGlHTmdqcmRhQmRxdVA3SVZnTy1OSm5iNzlfWTdydHNXQm04aDJoNzhNOWFRcEdDRjZqZzAwT2FwejNlTVFRcEZ0SEl4V2IyLXZDQVc1TGljemJGSnQtanZVSnRONXlMd1kxdzg4YVlITDJMQzRsV3ZVNGNZcHd2b2_SAbcBQVVfeXFMUHYyejAtVnZEbmhXcV8xb1Fld1BpSFV0bzhUWTRzVVpVTk1Fd25Za2lUWWlBMVItMElQZ280bUlPWVdvQk9CSlc2NHNZdFhqU1RuWWdfNUdVQjRrOU1wZmRJeGpOMlJ4TGpTZE9nNV9LMHl2SEdKUzhrZEprMmNqTmhoQzJ0NzdSZDh5aktFTFBiTDQ4MzMyaHNfVGJIak0zZ0FrM0tjUHN6R2JLQWJDQ0RNX18ta2E0?oc=5",
-      "fecha": "2026-12-12T21:30:06.000Z",
       "auto": true
     }
   ]
