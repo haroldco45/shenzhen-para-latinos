@@ -1,12 +1,40 @@
 {
-  "revisado": "2026-12-25T00:42:01.119Z",
-  "actualizado": "2026-12-25T00:42:01.119Z",
+  "revisado": "2026-12-25T07:35:53.991Z",
+  "actualizado": "2026-12-25T07:35:53.991Z",
   "noticias": [
+    {
+      "titulo": "China's Huaqiangbei memory prices swing at highs: building a PC still costs about 1,000 yuan more than last year's low",
+      "medio": "BigGo Finance",
+      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04TFZvalhyZExlTDhDSm8yN2hYWUhwV2VycTRZaWdybF9YYmluNU52dW1GZGZpN25CTlRseHdvdWtvckVMMkpnV1dsbjdHWl96Y1FTck9scTNfbng2SlcwSV9ZUHBKMDdZZHJYWGlpQWVtam9mSlE?oc=5",
+      "fecha": "2026-12-25T02:05:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "China's Visa-Free Extension Highlights Predictability as a Dividend of Opening-Up",
+      "medio": "Alwihda Info",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdTBlLUV3bmlRNWQxV202MXBoQV9ubXRQV0lWV2RCWGtQY2lEc1BRLUJ3MkpXbnFzZk8ycXQ0SmJQcVVqU3lic0FPRmlJVGt1cC1IVnRhYTFXeXNjbUtfSnJoQlhQYVN1TFlhazdYay1fVnctNHNmZkpuV2pNcEZpVmlMNWIzX2ZOS3BfY1FOMHNiX0JGYWtNVi1kVFhYQm5OXzVqR1dMN0VaYjZqNVE?oc=5",
+      "fecha": "2026-12-25T01:16:35.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Capitalización bursátil de Shenzhen JT Automation Equipment Co Ltd Class A: SZSE:300400",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wNlQ2S2EtQUt1Yy1ncTdaLWZfbXdOd2hHQUMyM2dqaGRJZWRMeC16X1JvMmRONHdpbldjYWIxWUhoaGRldDVpbVFPdmo4MG9LamVvWVVsa2ZabDN5M25RMGlCLVN6NVRISjdZZ245QzB2N0llQlYyRQ?oc=5",
+      "fecha": "2026-12-24T22:26:16.000Z",
+      "auto": true
+    },
     {
       "titulo": "Capitalización bursátil de Shenzhen Keanda Electronic Technology Corp., Ltd. Class A: SZSE:002972",
       "medio": "TradingView",
       "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QSjJ3YXdkNG5mc1lFQ2FHenpSdDA2YUY1RXBnM1p1LXlRaUlFclh6T0I4a0hGNjJPa29XM2RNMUVJeHJmRkV2YVFPTXRLZXdEQUxnaHF6Tmk4Y2RqQmc1N2dIWWpMMXp3Umc3YkhaeldwUzBmMW11TA?oc=5",
       "fecha": "2026-12-24T22:13:57.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Capitalización bursátil de Shenzhen SDMC Technology Co., Ltd. Class H: HKEX:901",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBUWNqX0htelpJbGpLRVMwODlrME5lOXdTVFN0UExDSWVydTljQWFwdFF3X3dZNVJ5S2cxQzhmU0lmeEQtdnVBbVhKenlnMnFEUzd5MmxLbnJLem9BeXhNdkw0TVZoZXFxYXBQa3c4NnFpOUhq?oc=5",
+      "fecha": "2026-12-24T21:07:31.000Z",
       "auto": true
     },
     {
@@ -59,10 +87,24 @@
       "auto": true
     },
     {
+      "titulo": "El Shenzhen Composite Index cierra con un alza del 0,5% en 2.003,47 puntos",
+      "medio": "MarketScreener España",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQUVnNTNjbEZhWHFyWW5iVm1KdkdlNEw2THM4alZUbldGN0M3dWR2SlQ0Qlc3SDFlSHdXVTZqZkZGajdVMUFDUVhhdHkzZTh2YTdxVzR0Nm1uTnUwNEoxRE8yTm5zWDVST1dodjU4Q0NDTE0xWEd5SXRCa3ByQVU5VXh5WjVucmxmMFh5X3V6eFNTeFVvM3Z6MDJ3WXlKNXFEdGNreWxnNm9ubmRkY19kZGhodFBlTnYyWlZFN0J0dE11cVBPNk9NYg?oc=5",
+      "fecha": "2026-12-24T07:05:46.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Capitalización bursátil de Shenzhen SOFARSOLAR Co., Ltd.: SZSE:301658",
       "medio": "TradingView",
       "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xdXlQYy11Y200dEJJdGRxallJeTRZa1IzTWQ2MlFSSVlXc0h2ZmVuZHU4U2M3akF6UkF3d3lHbzhKTTZLbWl5aDBoVXFVR1lVSzFyTUxidVlDY3ZWQjEySGJVNDhXaXlqazltcUxLMnhrX2U0LVNYNw?oc=5",
       "fecha": "2026-12-24T06:57:04.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Capitalización bursátil de Shenzhen Quanxinhao Co., Ltd Class A: SZSE:000007",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KNWk1SV9nX2RzR0o0YTVFbkVYWElEdXB4TV9tc0Z2V2RRdFhJUDhMT1NGdUJWcFdUWGl5aVVsaXdIR3JLM3ZVWnoweFRhQVBOenpDSjl4RlBWRjVVSjFiM0RNUTd0NVZybDdmanVRTUpiS2hCQkJzRw?oc=5",
+      "fecha": "2026-12-24T05:57:23.000Z",
       "auto": true
     },
     {
@@ -101,6 +143,13 @@
       "auto": true
     },
     {
+      "titulo": "Capitalización bursátil de Shenzhen Strongteam Decoration Engineering Co., Ltd. Class A: SZSE:002989",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6N0pUQVpEekFEdVlGT1A4RkhPeHliVGo1TXhfSmlkVDZiazVCUVhXUEFWX1B0emJhaV90RXJ1aUlCTktPcjNkVnVBamg4UmU5dWtXME91TVRZcmZVQmRuYTM3STZQc0ZBc3E3eEtGY0VDdjZ1WnNXRg?oc=5",
+      "fecha": "2026-12-24T01:31:38.000Z",
+      "auto": true
+    },
+    {
       "titulo": "El Shenzhen Composite Index abre con un alza del 0,3% en 1.999,77 puntos",
       "medio": "MarketScreener España",
       "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTThzYW9ONmpWb1ExSFYxaElCdXhCTktSWWhIR3FxQjFFVUNfUGtFSm5aR0FRQm8tczNpanpSWUVLTjFSVnFROEVYX2xKaFV3X3huTEF4dmNHaTV5Z2s1SmhJX1QtM2d3QU1NTVVhNHd6bmlieFlSOGkwQ212a1J1cDhxdkZTWXZPbUhTWFctWUVSUURqZTV6SnpWNXg5aVBlQkxDMUpUWS1vUWNENS1wZDFpMWV5SXZYVnpkZkNWVElmUEtBcVE?oc=5",
@@ -126,6 +175,13 @@
       "medio": "TradingView",
       "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9haF9nOVZIODFwNFlCWXdJV0pJSVI3UkhEYV9UU1pYZ0N1M2liaVhiY0hUdlY1MWlGZ0s5MnBSU0JZbGdPRzJZMTJwVW94MjdtNmlBN29NNkhwUXpWREJMN3pMOVZtQjdxQlpUeGt0Q1BjdEh2LTlmQQ?oc=5",
       "fecha": "2026-12-23T18:34:46.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Capitalización bursátil de Shenzhen Bauing Construction Holding Group Co. Ltd. Class A: SZSE:002047",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzSVhvZHAwRDF0UWNtbWpoY0pfX0ZIM0xZckR4eU9OZEc0QzNLdVJEWHhCbXBHS2lZTV9QNmNsX214eE5CaEIzM18wa3gxMFRycTBRdDYyUnJHWGh2Y1YzVlBvdHQxclltR3JoUEJqM2lWYW5MNHRkeQ?oc=5",
+      "fecha": "2026-12-23T16:08:51.000Z",
       "auto": true
     },
     {
@@ -308,6 +364,13 @@
       "medio": "TradingView",
       "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sczBrWl9JeGx0ckpDb2l1akxYeUpQYUhaRFFVcTl3VkhIWnNKb3RrOWJhR2xBRVphUU5XZDZlaEo5Z3d3NXBvd2g4VGg2MTV2SDZJLWo2OS1wRDNUbEMyVVZvRlNHbmwyOVkyX09iVldicXhiemZTRA?oc=5",
       "fecha": "2026-12-22T16:08:49.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Capitalización bursátil de Shenzhen Leadshine Technology Co., Ltd. Class A: SZSE:002979",
+      "medio": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OLWs2d3BqaWpjT01iQnQ1LW5ieGN5VGczUzU1UGVkOXlZazl5WlRTUUtBYTU2c3V2WnprZVRGLWpCeS1Sei1OZWtlMjk4RGhVQ3dMaUpSaTVtamt5c0RFX3pmUUZIMzVxZl95Qm5hYkgzajZQMVIzZw?oc=5",
+      "fecha": "2026-12-22T16:06:49.000Z",
       "auto": true
     },
     {
@@ -752,6 +815,13 @@
       "auto": true
     },
     {
+      "titulo": "Numerous Chinese businesses are thriving thanks to APEC Shenzhen.",
+      "medio": "Vietnam.vn",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDVnZ2NKcnRuWmdVV3ZqNUhMYTliNGM0RXlYMmo0aXlsOExHTTU1WXhJQ1lZQTY2ZGh5aGttSk5TUGtOdDJUQWI4ZFpFdWVmSzg4TTFjUjdFcHZ4Tkd3a3prcnBKd3ZTZU5zeV9xQ0JBR3NGSWJLaHh2TnZuNmJfcEFCemVObWV3LVNDSTJVX1lRSy1rbTE0TQ?oc=5",
+      "fecha": "2026-12-19T06:34:30.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Numerous Chinese businesses have thrived thanks to APEC Shenzhen.",
       "medio": "Vietnam.vn",
       "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDVnZ2NKcnRuWmdVV3ZqNUhMYTliNGM0RXlYMmo0aXlsOExHTTU1WXhJQ1lZQTY2ZGh5aGttSk5TUGtOdDJUQWI4ZFpFdWVmSzg4TTFjUjdFcHZ4Tkd3a3prcnBKd3ZTZU5zeV9xQ0JBR3NGSWJLaHh2TnZuNmJfcEFCemVObWV3LVNDSTJVX1lRSy1rbTE0TQ?oc=5",
@@ -980,76 +1050,6 @@
       "medio": "Xinhua",
       "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY1U4VU5MaTVuQzdfbUpXUlZ4VkRKTUZwZ3oydGNVOXNwSkpPTlh0UmhwN09uV1l4V3Q1czNxbjN1ZDlBTlQtN0dMLVpXdVZsSC11RFRlM2NjZnBseEdpT0VNMHIyTFA5LU1QaWFKVWRNQzRtckM1R0RCWUo?oc=5",
       "fecha": "2026-12-17T11:29:17.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Russia hopes it will no longer be pushed out of oil and energy markets following Shenzhen and Miami summits",
-      "medio": "Apa.az",
-      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVTRTZ3dmWHVKMVc2S09Xc05GSU91T01XTl83ckZqbHEzaXIwS1dPWEdILS1QbDUxdUlTVmFaRnItaWJRaHowVENaTFptWXN2UHBQZU5KcnJOekd2UTd4bFd1bmk5Z0F5cFliVFlUelBPRG00WlN5Y1ljM3pESWpSWE9CbHptTDhxMFliNy1QNE0yeWVrRnk0clFsSUpnRnd3eEN4WG5pVUFsYWoxbjNaWWFzMERQcWI5eUx3R2NIMFJnRUxsUUl1VmZzNHlTOG10dHo0NGY2TTdkOWdJbzBZ?oc=5",
-      "fecha": "2026-12-17T11:10:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "HK, Kazakhstan extend mutual visa-free period to 30 days",
-      "medio": "chinadailyhk",
-      "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HX0tncm1sZEM3dVJ1QUhRZEgyTDZzaFVXc09ISVcxT3NVRlZLRHlXRlB5NmVEWVpGZEFtTmE0dXo5eWNGZHJXQ3lrM3kxQnBlcFkySWs0bVdWQQ?oc=5",
-      "fecha": "2026-12-17T10:42:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "China extends visa-free entry to Hainan to citizens of 20 more countries from tomorrow",
-      "medio": "联合早报",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ0xqRlRQbllKOWhvZ01UQ3I3SzBsTml0Qll6alhUREEyck8xVWMtdGRhekFib0Y1S2t5RXpSZEtjWUc5ZGhiOVFNUUFuWlJ2dWtrUVZZbHFtcEJ3WGVZZnozektBeDNYTUh5WG5DajczbmpMU1E2aFlCTW1nTm5mTDQzZWtidGI5OUNGNFlUblRFX1p0S0QyWHZORnpqSnF2ZkVtem91X2RESjdndWtqZTRB?oc=5",
-      "fecha": "2026-12-17T10:01:07.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "La Facultad de Ciencias Naturales y la Escuela de Posgrado de la Universidad de Tsinghua - Campus de Shenzhen intercambiaron puntos de vista sobre las líneas de cooperación en la formación e investigación de posgrado.",
-      "medio": "Vietnam.vn",
-      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT1lnR19KWi1VMnUteTh0a1hqZFEzS3BoNWtvR0lleDRiMlo3djZhM1ZfU1JhY1dsdkFGdFgtazNPc0RodlZsUVdoUy1jdFNRQndyakZTSjFScm5kNzd0T3dKRmloU2pjMWQxaF96aU92X0RfWng1UWN6OXlib3djN0hJZGwydXhReXZMZmtfaTQ1Q1NpOTZDTVFrNVlOTjVBMDdzVG1VaFEzbFhqZzY5V2Z6QWhkOWNvclUyRlAzNGZFakRNeHdEbV84dFljRWg5MHdRSzNoRzdRYzBVN2FjTmFQVjVEMWxhNU9lVmJYQjJBMXptX0psT3gyY3N5OTZDNUhUYUhEUGo?oc=5",
-      "fecha": "2026-12-17T09:37:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "China: Hainan Island expands visa-free entry to 20 more countries",
-      "medio": "VisasNews",
-      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWDNQRHRxRzdUc3RfNk5zLTBENGRDVlRHYzBEZXVHd0FldUVqallOX2ZQZGdFcGdzc2ZPSGdoLXhBY3ViYTA3VFFzbnB2OEdmbk1wZjFUMGlXX3Z2T1g5bG9iWG1rMDBGd3JDN09SaURCZlpTRnVrWV9EVU5icUlZd2tnZW5JaDA4M1lpMTNQWmdWdWxq?oc=5",
-      "fecha": "2026-12-17T09:32:38.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "China adds 20 countries to visa-free program for Hainan",
-      "medio": "chinadailyhk",
-      "enlace": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OaVp0NmFncUdkYkNqY05WVERQcTdoRnFFaXR6c0xneTg3cjg4dUx3VUZMdnlsN0VxZlFCYW9HQy15aFZaVHRKTzR2T3RRc05ZYVRtb09GUE4?oc=5",
-      "fecha": "2026-12-17T09:04:50.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El índice Shenzhen Composite cierra con un alza del 0,1% en 2.050,16 puntos",
-      "medio": "MarketScreener España",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYWJSRExlUjlIN0YxeUx2OG41QnlHTzNwTXdPb25tZklobW1yaWo0MHZMUFZIN214T29sdUVUclVqUEI4VWN6RjVNaFVoZldmdWNVeWgza09vTXhwSlVabmdwQ2g5cmtxQkRaenNNOEY3SUl6OGFFNDFBamw4RW1QazY5TWUyQ1VtekgxRUwzNlRtdkhWaDFKcjl4eFJTU3BadHNUSVZlamtTZ1kwa1BaNmdRVXY3aEJqOHYyN1d3MEJOb3B0SzYxaQ?oc=5",
-      "fecha": "2026-12-17T07:03:19.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "660,000 Young People Flood In! Shenzhen Takes Lead as 2026’s Fastest-Growing Population City in China",
-      "medio": "eu.36kr.com",
-      "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9iUWJUV2ozZXBfdmFURlJaUE5LNGJiT09lakRTMEdULXlFUE5lQVVaNFMxN19FWFFIdVZDd1FYM2c4aGM5UUhVdmtGQkhYaG10dkgw?oc=5",
-      "fecha": "2026-12-17T04:22:50.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Bruneian Young Entrepreneurs Visit Shenzhen to Explore Future Industry Opportunities",
-      "medio": "联合日报",
-      "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PcDNPelM4QThEMUlUYVVRT1F0U0NGUENJTk42eWNmZDltMUhGS2FfRkZnYm55cHZIS0dkc3VtNXU3V1FQYTBQNnl2NHc0VWdTdmZrNGstVzdLbDYyTDEyMkRqbzdFbDZMamtQcVgxRQ?oc=5",
-      "fecha": "2026-12-17T03:20:18.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El Shenzhen Composite Index abre con un alza del 0,35% en 2.054,41 puntos",
-      "medio": "MarketScreener España",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEVoenNoUG1PZEloQk85UWY2VDJGUDd2cnh0ZXZmeXVTQUM3cGFtSkxCaHdhYmcxZjhrZkliWGNTTUpMQzVfU1BEVlUwb0V1eVNJZTBMeUFHYklLdlBVZGxheHFqdXc1NG1KNkNaQVQxaFotWkdoVW9iRjZVZ1VxU081LU9qTVdqVTE1TW0xb2tXZTdoekFlMUNHVDhKblJKWDBxZXdxTXByZmJ0djZXSHhKbUhXYlhmQURvNVRiQndBM0tvRTk4?oc=5",
-      "fecha": "2026-12-17T01:28:29.000Z",
       "auto": true
     }
   ]
